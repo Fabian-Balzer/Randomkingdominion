@@ -1,3 +1,32 @@
+2026-12-02---lighthouse, fishing_village, lookout, menagerie, tide_pools, treasure_map, bazaar, hunting_party, jester, pirate
+2026-12-01---faithful_hound, guardian, bard, necromancer, shepherd, cobbler, pooka, sacred_grove, tragic_hero, vampire
+2026-11-30---harbinger, merchant, gardens, militia, remake, remodel, throne_room, bandit, council_room, hunting_party
+2026-11-29---search, procession, barge, mastermind, paddock, pooka, ronin, specialist, wharf, wine_merchant, citadel, friendly(procession) -x replace_estate(overgrown_estate), replace_estate(overgrown_estate), replace_estate(overgrown_estate)
+2026-11-28---crossroads, grotto, squire, village, warehouse, monument, necromancer, contract, falconer, silver_mine, plateau_shepherds, wall, shelters
+2026-11-27---forager, storeroom, armory, marauder, baker, catacombs, counterfeit, inn, junk_dealer, knights, shelters
+2026-11-26---vineyard, herbalist, native_village, scrying_pool, astrolabe, fishing_village, warehouse, philosophers_stone, sailor, treasury
+2026-11-25---royal_blacksmith, catapult, shanty_town, steward, baron, conspirator, temple, replace, upgrade, wild_hunt, ritual, salt_the_earth
+2026-11-24---daimyo, snake_witch, riverboat(tanuki), alley, rustic_village, gold_mine, imperial_envoy, kitsune, ronin, tea_house, enlightenment, foresight
+2026-11-23---cellar, lookout, village, gardens, island, corsair, merchant_ship, outpost, treasury, wharf
+2026-11-22---patrician, clashes, cavalry, mapmaker, quarry, coven, mastermind, seer, fisherman, wayfarer, inspiring(seer), cheap(mastermind), colonies
+2026-11-21---lighthouse, native_village, gladiator, secret_cave, sentinel, wizards, bard, livery, wealthy_village, artisan, silos, way_of_the_monkey, cave_dwellers
+2026-11-20---jewelled_egg, moat, shaman, castles, siren, harbor_village, council_room, cutthroat, pendant, artisan, advance, mountain_pass
+2026-11-19---vineyard, encampment, herbalist, farmers_market, familiar, sacrifice, golem, apprentice, capital, charm, keep, tower
+2026-11-18---royal_blacksmith, chariot_race, jack_of_all_trades, spice_merchant, trader, cartographer, forum, inn, souk, wild_hunt, windfall, annex
+2026-11-17---artist, craftsman, riverboat(imperial_envoy), root_cellar, change, river_shrine, rustic_village, rice_broker, ronin, samurai, enlightenment, kintsugi
+2026-11-16---harbinger, improve, inventor, research, silk_merchant, bandit, laboratory, market, spices, witch, canal, sinister_plot
+2026-11-15---overlord, cage, lackeys, poacher, treasure_map, cobbler, junk_dealer, merchant_guild, quartermaster, vampire, pilgrimage -x start_double_pile(province), stamp_fawning_service(pilgrimage)
+2026-11-14---patrician, conclave, courier, investment, rustic_village, bandit, highway, laboratory, mine, treasure_trove, prosper, windfall, panic, colonies
+2026-11-11---monastery, pixie, ghost_town, secret_cave, plaza, herald, cobbler, pooka, tormentor, werewolf
+2026-11-10---black_cat, goatherd, scrap, sheepdog, cardinal, hostelry, falconer, hunting_lodge, kiln, livery, enclave, way_of_the_worm
+2026-11-09---chapel, moat, courier, gardens, royal_galley, smithy, throne_room, contract, council_room, artisan, peaceful_cult
+2026-11-08---candlestick_maker, changeling, clashes, night_watchman, alchemist, cobbler, kitsune, litter, pilgrim, raider, wedding, kind_emperor, way_of_the_rat -x twist_sale, start_replace_copper(fortune)
+2026-11-07---grotto, lurker, craftsman, caravan, gondola, plaza, charlatan, jester, merchant_ship, tea_house, biding_time, cursed(jester)
+2026-11-06---coin_of_the_realm, pixie, devils_workshop, spice_merchant, trader, highway, royal_carriage, storyteller, wine_merchant, farmland, pathfinding
+2026-11-05---experiment, menagerie, shop, flag_bearer, inventor, patron, silk_merchant, hunting_party, scholar, treasurer, crop_rotation, cathedral
+2026-11-04---artist, vineyard, snake_witch, aristocrat, familiar, change, rustic_village, tanuki, tea_house, samurai, bureaucracy, gather
+2026-11-03---courtyard, lurker, pawn, steward, bridge, duke, minion, trading_post, upgrade, farm
+2026-11-02---farrier, merchant, vassal, village, workshop, infirmary, plaza, throne_room, journeyman, market
 2026-11-01---daimyo, clashes, fool, secluded_shrine, change, spice_merchant, highwayman, lost_city, mining_road, tea_house, kind_emperor, scrounge, banquet -x start_replace_estate(ruined_market), start_replace_estate(abandoned_mine), start_replace_estate(ruined_village), start_replace_copper(ruined_library), start_replace_copper(survivors)
 2026-10-31---experiment, warehouse, cabin_boy, flag_bearer, hideout, rats, guildmaster, kitsune, merchant_guild, altar, fountain, good_harvest, mountain_folk, shelters
 2026-10-30---castles, changeling, leprechaun, cemetery, temple, crown, forum, idol, replace, nobles, colonnade, aqueduct
@@ -12,7 +41,7 @@
 2026-10-21---lighthouse, farrier, blockade, plaza, sailor, tide_pools, treasure_map, baker, merchant_guild, soothsayer
 2026-10-20---develop, guard_dog, weaver, cartographer, haggler, highway, inn, margrave, stables, witchs_hut
 2026-10-19---moneylender, poacher, charlatan, collection, council_room, festival, library, mint, rabble, peddler
-2026-10-18---nearby(engineer), daimyo, artist, overlord, search, abundance, rustic_village, capital, imperial_envoy, kitsune, rush, nearby(imperial_envoy), sickness 
+2026-10-18---nearby(engineer), daimyo, artist, overlord, search, abundance, rustic_village, capital, imperial_envoy, kitsune, rush, nearby(imperial_envoy), sickness
 2026-10-17---bauble, pixie, siren, sacrifice, tools, bandit_camp, quartermaster, tea_house, artisan, fairgrounds, tax, fawning(pixie), peaceful_cult, kind_emperor
 2026-10-16---engineer, city_quarter, hamlet, pawn, diplomat, farmhands, mill, villa, duke, torturer, basilica, baths
 2026-10-15---vineyard, farrier, university, familiar, philosophers_stone, advisor, plaza, golem, butcher, merchant_guild

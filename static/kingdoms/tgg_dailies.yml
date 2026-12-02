@@ -1,3 +1,1315 @@
+- cards:
+  - bazaar
+  - fishing_village
+  - hunting_party
+  - jester
+  - lighthouse
+  - lookout
+  - menagerie
+  - pirate
+  - tide_pools
+  - treasure_map
+  expansions:
+  - Cornucopia & Guilds, 2E
+  - Seaside, 2E
+  idx: 172220773054076912314150295423243692212
+  name: '2026-12-02'
+  notes:
+    crucial_cards:
+    - jester
+    - pirate
+    - lookout
+    - hunting_party
+    ending:
+    - Province
+    link: https://youtu.be/EKVNbABoDKw
+    name: Jesting Pirates
+    openings:
+    - grade: C+
+      t1: Fishing Village
+      t1_csos:
+      - fishing_village
+      t2: Lookout
+      t2_csos:
+      - lookout
+      type: 4/3|3/4
+    - grade: C+
+      t1: Jester
+      t1_csos:
+      - jester
+      t2: Lighthouse, or skip turn
+      t2_csos:
+      - lighthouse
+      type: 5/2|2/5
+    points:
+    - 35
+    - 34
+    subtitle: Almost Losing To A Simple Money Strat
+    turns:
+    - 18
+    - 17
+- cards:
+  - bard
+  - cobbler
+  - faithful_hound
+  - guardian
+  - necromancer
+  - pooka
+  - sacred_grove
+  - shepherd
+  - tragic_hero
+  - vampire
+  expansions:
+  - Nocturne
+  idx: 295075132610072032933741937492813147390
+  name: '2026-12-01'
+- cards:
+  - bandit
+  - council_room
+  - gardens
+  - harbinger
+  - hunting_party
+  - merchant
+  - militia
+  - remake
+  - remodel
+  - throne_room
+  expansions:
+  - Base, 2E
+  - Cornucopia & Guilds, 2E
+  idx: 160262372858179093378611667447301937696
+  name: '2026-11-30'
+- campaign_effects:
+  - replace_estate
+  cards:
+  - barge
+  - mastermind
+  - paddock
+  - pooka
+  - procession
+  - ronin
+  - search
+  - specialist
+  - wharf
+  - wine_merchant
+  expansions:
+  - Adventures
+  - Allies
+  - Dark Ages
+  - Menagerie
+  - Nocturne
+  - Plunder
+  - Renaissance
+  - Rising Sun
+  - Seaside, 2E
+  idx: 136558169182029697496003895969799594398
+  is_campaign: true
+  landscapes:
+  - citadel
+  - friendly
+  name: '2026-11-29'
+  notes:
+    crucial_cards:
+    - Procession
+    - Wharf
+    - Cursed Gold
+    - Curse
+    ending:
+    - Curse
+    - Search
+    - Procession
+    link: https://youtu.be/1oswrrma1OU
+    name: Cursed Search
+    openings:
+    - grade: D+
+      t1: Silver, or Procession
+      t1_csos:
+      - silver
+      t2: Search
+      t2_csos:
+      - search
+      type: 4/2|2/4
+    - grade: B-
+      t1: Wharf, or Paddock, or Barge
+      t1_csos:
+      - wharf
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
+      type: 5/1|1/5
+    points:
+    - 16
+    - 7
+    subtitle: Frantically Having To Buy Curses. Yikes.
+    turns:
+    - 16
+    - 15
+  stamps_and_effects:
+  - - replace_estate
+    - overgrown_estate
+  - - replace_estate
+    - overgrown_estate
+  - - replace_estate
+    - overgrown_estate
+  traits:
+  - - friendly
+    - procession
+- cards:
+  - contract
+  - crossroads
+  - falconer
+  - grotto
+  - monument
+  - necromancer
+  - silver_mine
+  - squire
+  - village
+  - warehouse
+  expansions:
+  - Allies
+  - Base, 2E
+  - Dark Ages
+  - Empires
+  - Hinterlands, 2E
+  - Menagerie
+  - Nocturne
+  - Plunder
+  - Prosperity, 2E
+  - Seaside, 2E
+  idx: 317988692367553599260636015874626157108
+  landscapes:
+  - plateau_shepherds
+  - wall
+  name: '2026-11-28'
+  notes:
+    crucial_cards:
+    - Wall
+    - Necromancer
+    - Plateau Shepherds
+    - Grotto
+    ending:
+    - Province
+    - Estate
+    - Grotto
+    link: https://youtu.be/MQ59cuRXko8
+    name: Necro Grotto
+    openings:
+    - grade: C+
+      t1: Necromancer
+      t1_csos:
+      - necromancer
+      t2: Grotto
+      t2_csos:
+      - grotto
+      type: 4/3|3/4
+    - grade: C+
+      t1: Necromancer, or Falconer
+      t1_csos:
+      - necromancer
+      t2: Grotto
+      t2_csos:
+      - grotto
+      type: 5/2|2/5
+    points:
+    - 44
+    - 32
+    subtitle: A Really Fun And Tricky One Where Building Is Rewarded
+    turns:
+    - 14
+    - 13
+  use_shelters: true
+- cards:
+  - armory
+  - baker
+  - catacombs
+  - counterfeit
+  - forager
+  - inn
+  - junk_dealer
+  - knights
+  - marauder
+  - storeroom
+  expansions:
+  - Cornucopia & Guilds, 2E
+  - Dark Ages
+  - Hinterlands, 2E
+  idx: 88901550474582782672893450209807466923
+  name: '2026-11-27'
+  use_shelters: true
+- cards:
+  - astrolabe
+  - fishing_village
+  - herbalist
+  - native_village
+  - philosophers_stone
+  - sailor
+  - scrying_pool
+  - treasury
+  - vineyard
+  - warehouse
+  expansions:
+  - Alchemy
+  - Seaside, 2E
+  idx: 203650851032530871341013727474617199020
+  name: '2026-11-26'
+  notes:
+    crucial_cards:
+    - Sailor
+    - Vineyard
+    - Scrying Pool
+    - Astrolabe
+    ending:
+    - Vineyard
+    - Sailor
+    - Scrying Pool
+    link: https://youtu.be/6OeR0_a9z_k
+    name: Vineyard 101
+    openings:
+    - grade: B-
+      t1: Sailor
+      t1_csos:
+      - sailor
+      t2: Fishing Village, or Astrolabe, or Silver
+      t2_csos:
+      - Fishing Village
+      type: 4/3|3/4
+    - grade: C
+      t1: Sailor
+      t1_csos:
+      - sailor
+      t2: Native Village, or nothing
+      t2_csos:
+      - native_village
+      type: 5/2|2/5
+    points:
+    - 101
+    - 33
+    subtitle: Running Circles Around A Clueless AI Here
+    turns:
+    - 17
+    - 16
+- cards:
+  - baron
+  - catapult/rocks
+  - conspirator
+  - replace
+  - royal_blacksmith
+  - shanty_town
+  - steward
+  - temple
+  - upgrade
+  - wild_hunt
+  expansions:
+  - Empires
+  - Intrigue, 2E
+  idx: 56073031421093473045168535754564480247
+  landscapes:
+  - ritual
+  - salt_the_earth
+  name: '2026-11-25'
+- cards:
+  - alley
+  - daimyo
+  - gold_mine
+  - imperial_envoy
+  - kitsune
+  - riverboat
+  - ronin
+  - rustic_village
+  - snake_witch
+  - tea_house
+  expansions:
+  - Rising Sun
+  idx: 59960097950329721213603106601731288292
+  landscapes:
+  - enlightenment
+  - foresight
+  name: '2026-11-24'
+  notes:
+    crucial_cards:
+    - Riverboat
+    - Ronin
+    - Daimyo
+    - Enlightenment
+    ending:
+    - Province
+    - Curse
+    link: https://youtu.be/iFfmBk62ri0
+    name: Rustic Ronin
+    openings:
+    - grade: B-
+      t1: Alley, or Riverboat
+      t1_csos:
+      - alley
+      t2: Riverboat, or Foresight
+      t2_csos:
+      - riverboat
+      type: 4/3|3/4
+    - grade: B+
+      t1: Kitsune
+      t1_csos:
+      - kitsune
+      t2: Snake Witch, or Foresight on t2
+      t2_csos:
+      - snake witch
+      type: 5/2|2/5
+    points:
+    - 36
+    - 12
+    subtitle: Left Off With A Neat One, Back With A Neat One
+    turns:
+    - 14
+    - 13
+  riverboat_card: tanuki
+- cards:
+  - cellar
+  - corsair
+  - gardens
+  - island
+  - lookout
+  - merchant_ship
+  - outpost
+  - treasury
+  - village
+  - wharf
+  expansions:
+  - Base, 2E
+  - Seaside, 2E
+  idx: 261318651111450181977962388419804978544
+  name: '2026-11-23'
+- cards:
+  - cavalry
+  - clashes
+  - coven
+  - fisherman
+  - mapmaker
+  - mastermind
+  - patrician/emporium
+  - quarry
+  - seer
+  - wayfarer
+  expansions:
+  - Allies
+  - Empires
+  - Menagerie
+  - Plunder
+  - Prosperity, 2E
+  - Renaissance
+  idx: 179309734223190451997671226790742332451
+  is_campaign: true
+  landscapes:
+  - cheap
+  - inspiring
+  name: '2026-11-22'
+  traits:
+  - - cheap
+    - mastermind
+  - - inspiring
+    - seer
+  use_colonies: true
+- cards:
+  - artisan
+  - bard
+  - gladiator/fortune
+  - lighthouse
+  - livery
+  - native_village
+  - secret_cave
+  - sentinel
+  - wealthy_village
+  - wizards
+  expansions:
+  - Allies
+  - Base, 2E
+  - Empires
+  - Menagerie
+  - Nocturne
+  - Plunder
+  - Renaissance
+  - Seaside, 2E
+  idx: 131549395702162338160571409959055728847
+  landscapes:
+  - cave_dwellers
+  - silos
+  - way_of_the_monkey
+  name: '2026-11-21'
+- cards:
+  - artisan
+  - castles
+  - council_room
+  - cutthroat
+  - harbor_village
+  - jewelled_egg
+  - moat
+  - pendant
+  - shaman
+  - siren
+  expansions:
+  - Base, 2E
+  - Empires
+  - Plunder
+  idx: 20219329992435111253609098669202130131
+  landscapes:
+  - advance
+  - mountain_pass
+  name: '2026-11-20'
+- cards:
+  - apprentice
+  - capital
+  - charm
+  - encampment/plunder
+  - familiar
+  - farmers_market
+  - golem
+  - herbalist
+  - sacrifice
+  - vineyard
+  expansions:
+  - Alchemy
+  - Empires
+  idx: 63115991739688357613923909002998789988
+  landscapes:
+  - keep
+  - tower
+  name: '2026-11-19'
+- cards:
+  - cartographer
+  - chariot_race
+  - forum
+  - inn
+  - jack_of_all_trades
+  - royal_blacksmith
+  - souk
+  - spice_merchant
+  - trader
+  - wild_hunt
+  expansions:
+  - Empires
+  - Hinterlands, 2E
+  idx: 145687136393350635639579246253959547498
+  landscapes:
+  - annex
+  - windfall
+  name: '2026-11-18'
+- cards:
+  - artist
+  - change
+  - craftsman
+  - rice_broker
+  - river_shrine
+  - riverboat
+  - ronin
+  - root_cellar
+  - rustic_village
+  - samurai
+  expansions:
+  - Rising Sun
+  idx: 230232600283668483889091900305552393235
+  landscapes:
+  - enlightenment
+  - kintsugi
+  name: '2026-11-17'
+  notes:
+    crucial_cards:
+    - Craftsman
+    - Rustic Village
+    - Enlightenment
+    - Duchy
+    ending:
+    - craftsman
+    - rustic_village
+    - duchy
+    link: https://youtu.be/XfR6ARHOGN8
+    name: Rustic Craftsmen
+    openings:
+    - grade: B
+      t1: Change, or River Shrine
+      t1_csos:
+      - change
+      t2: Kintsugi, trashing Estate
+      t2_csos:
+      - kintsugi
+      - estate
+      type: 4/3|3/4
+    - grade: B-
+      t1: Rice Broker
+      t1_csos:
+      - rice_broker
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
+      type: 5/2|2/5
+    points:
+    - 25
+    - 12
+    subtitle: A Kingdom Lending Itself To A Rush
+    turns:
+    - 10
+    - 9
+  riverboat_card: imperial_envoy
+- cards:
+  - bandit
+  - harbinger
+  - improve
+  - inventor
+  - laboratory
+  - market
+  - research
+  - silk_merchant
+  - spices
+  - witch
+  expansions:
+  - Base, 2E
+  - Renaissance
+  idx: 12857470564954096572409608386542902775
+  landscapes:
+  - canal
+  - sinister_plot
+  name: '2026-11-16'
+  notes:
+    crucial_cards:
+    - Improve
+    - Research
+    - Spices
+    - sinister_plot
+    ending:
+    - Province
+    - Spices
+    link: https://youtu.be/G4WeUONruZ0
+    name: Spicy Improves
+    openings:
+    - grade: B-
+      t1: Sinister Plot
+      t1_csos:
+      - sinister_plot
+      t2: Improve
+      t2_csos:
+      - improve
+      type: 4/3|3/4
+    - grade: B-
+      t1: Witch
+      t1_csos:
+      - witch
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
+      type: 5/2|2/5
+    points:
+    - 39
+    - 27
+    subtitle: Clutching It Out In A 33-VP Final Turn
+    turns:
+    - 12
+    - 11
+- campaign_effects:
+  - double_pile
+  - fawning_service
+  cards:
+  - cage
+  - cobbler
+  - junk_dealer
+  - lackeys
+  - merchant_guild
+  - overlord
+  - poacher
+  - quartermaster
+  - treasure_map
+  - vampire
+  expansions:
+  - Adventures
+  - Base, 2E
+  - Cornucopia & Guilds, 2E
+  - Dark Ages
+  - Empires
+  - Nocturne
+  - Plunder
+  - Renaissance
+  - Seaside, 2E
+  idx: 191978386713554780803201159830471160991
+  is_campaign: true
+  landscapes:
+  - pilgrimage
+  name: '2026-11-15'
+  notes:
+    crucial_cards:
+    - quartermaster
+    - overlord
+    - lackeys
+    - merchant_guild
+    ending:
+    - Estate
+    - Lackeys
+    - quartermaster
+    link: ''
+    name: Quartermaster Cage Match
+    openings:
+    - grade: C
+      t1: Silver
+      t1_csos:
+      - silver
+      t2: cage
+      t2_csos:
+      - cage
+      type: 4/3
+    - grade: C
+      t1: Cage, or Silver
+      t1_csos:
+      - cage
+      t2: Overlord, or Cage
+      t2_csos:
+      - overlord
+      type: 3/4
+    - grade: B+
+      t1: Quartermaster, or Vampire
+      t1_csos:
+      - quartermaster
+      t2: Cage
+      t2_csos:
+      - cage
+      type: 5/2|2/5
+    points:
+    - 44
+    - 39
+    subtitle: Replaying After An Oopsie In A Messier Fashion
+    turns:
+    - 16
+    - 15
+  stamps_and_effects:
+  - - double_pile
+    - province
+  - - fawning_service
+    - pilgrimage
+- cards:
+  - bandit
+  - conclave
+  - courier
+  - highway
+  - investment
+  - laboratory
+  - mine
+  - patrician/emporium
+  - rustic_village
+  - treasure_trove
+  expansions:
+  - Adventures
+  - Allies
+  - Base, 2E
+  - Empires
+  - Hinterlands, 2E
+  - Nocturne
+  - Plunder
+  - Prosperity, 2E
+  - Rising Sun
+  idx: 220781052619362255752554139858394806596
+  landscapes:
+  - panic
+  - prosper
+  - windfall
+  name: '2026-11-14'
+  notes:
+    crucial_cards:
+    - Panic
+    - Highway
+    - Investment
+    - Laboratory
+    ending:
+    - Duchy
+    - Highway
+    - Patrician
+    link: https://youtu.be/NTjt6TJV5ZU
+    name: Highway Panic
+    openings:
+    - grade: B
+      t1: Investment
+      t1_csos:
+      - investment
+      t2: Silver, or Patrician
+      t2_csos:
+      - silver
+      type: 4/3|3/4
+    - grade: C+
+      t1: Investment, or Lab
+      t1_csos:
+      - investment
+      t2: Patrician
+      t2_csos:
+      - patrician
+      type: 5/2|2/5
+    points:
+    - 53
+    - 6
+    subtitle: A Really Fun One With Interesting Considerations
+    turns:
+    - 13
+    - 12
+  use_colonies: true
+- cards:
+  - cobbler
+  - ghost_town
+  - herald
+  - monastery
+  - pixie
+  - plaza
+  - pooka
+  - secret_cave
+  - tormentor
+  - werewolf
+  expansions:
+  - Cornucopia & Guilds, 2E
+  - Nocturne
+  idx: 274480790386486706051256591948242301164
+  name: '2026-11-11'
+  notes:
+    crucial_cards:
+    - Magic Lamp
+    - Cobbler
+    - Tormentor
+    - Cursed Gold
+    ending:
+    - Curse
+    - Pixie
+    - Herald
+    link: https://youtu.be/rHsdlreff5A
+    name: Heirlooming Doom
+    points:
+    - 19
+    - 16
+    subtitle: Lucking Out After What Felt Like A Mostly Controlled Game
+    turns:
+    - 12
+    - 11
+- cards:
+  - black_cat
+  - cardinal
+  - falconer
+  - goatherd
+  - hostelry
+  - hunting_lodge
+  - kiln
+  - livery
+  - scrap
+  - sheepdog
+  expansions:
+  - Menagerie
+  idx: 8238315894511364431429903125370870992
+  landscapes:
+  - enclave
+  - way_of_the_worm
+  name: '2026-11-10'
+  notes:
+    crucial_cards:
+    - Black Cat
+    - Scrap
+    - Falconer
+    - Livery
+    ending:
+    - Estate
+    - Hostelry
+    - Scrap
+    link: https://youtu.be/zZebE6nwEzs
+    name: Way of the Scrap
+    openings:
+    - grade: B-
+      t1: Scrap
+      t1_csos:
+      - scrap
+      t2: Scrap
+      t2_csos:
+      - scrap
+      type: 4/3|3/4
+    - grade: C+
+      t1: Falconer
+      t1_csos:
+      - falconer
+      t2: Black Cat, or nothing
+      t2_csos:
+      - black_cat
+      type: 5/2|2/5
+    points:
+    - 19
+    - 7
+    subtitle: Horsing Around As So Frequently On Menagerie Tuesday
+    turns:
+    - 13
+    - 12
+- cards:
+  - artisan
+  - chapel
+  - contract
+  - council_room
+  - courier
+  - gardens
+  - moat
+  - royal_galley
+  - smithy
+  - throne_room
+  expansions:
+  - Allies
+  - Base, 2E
+  idx: 4274484211223713610840051276515814378
+  landscapes:
+  - peaceful_cult
+  name: '2026-11-09'
+  notes:
+    crucial_cards:
+    - Chapel
+    - Contract
+    - Artisan
+    - Throne Room
+    ending:
+    - Throne Room
+    - Contract
+    - Gardens
+    link: https://youtu.be/14rY2-rA9QE
+    name: Peaceful Gardens
+    openings:
+    - grade: B
+      t1: Trash Estate, buy Silver, or Smithy (if not going for Chapel)
+      t1_csos:
+      - peaceful_cult
+      - estate
+      - Silver
+      t2: Buy Chapel, or Silver
+      t2_csos:
+      - chapel
+      type: 4/3|3/4
+    - grade: A-
+      t1: Buy Contract
+      t1_csos:
+      - contract
+      t2: Trash Estate, buy Chapel
+      t2_csos:
+      - peaceful_cult
+      - estate
+      - chapel
+      type: 5/2|2/5
+    points:
+    - 38
+    - 12
+    subtitle: Clean Run Apart From A Dumb Contract Gain
+    turns:
+    - 12
+    - 11
+- campaign_effects:
+  - replace_copper
+  - sale
+  cards:
+  - alchemist
+  - candlestick_maker
+  - changeling
+  - clashes
+  - cobbler
+  - kitsune
+  - litter
+  - night_watchman
+  - pilgrim
+  - raider
+  expansions:
+  - Alchemy
+  - Allies
+  - Cornucopia & Guilds, 2E
+  - Empires
+  - Menagerie
+  - Nocturne
+  - Plunder
+  - Rising Sun
+  idx: 242335465119378400689981225886650231080
+  is_campaign: true
+  landscapes:
+  - kind_emperor
+  - way_of_the_rat
+  - wedding
+  name: '2026-11-08'
+  notes:
+    crucial_cards:
+    - Kitsune
+    - Fortune
+    - Night watchman
+    - clashes
+    ending:
+    - Province
+    - Curse
+    link: https://youtu.be/DNDuZOL9TeQ
+    name: Marking Territories
+    points: []
+    subtitle: Almost Getting Outpaced By Kind-Emperor-Fueled AI
+    turns:
+    - 11
+    - 10
+  stamps_and_effects:
+  - - replace_copper
+    - fortune
+- cards:
+  - caravan
+  - charlatan
+  - craftsman
+  - gondola
+  - grotto
+  - jester
+  - lurker
+  - merchant_ship
+  - plaza
+  - tea_house
+  expansions:
+  - Cornucopia & Guilds, 2E
+  - Intrigue, 2E
+  - Plunder
+  - Prosperity, 2E
+  - Rising Sun
+  - Seaside, 2E
+  idx: 180808050873285488207008442481749479269
+  landscapes:
+  - biding_time
+  - cursed
+  name: '2026-11-07'
+  notes:
+    crucial_cards:
+    - Jester
+    - Caravan
+    - Biding Time
+    - Grotto
+    ending:
+    - Province
+    link: ''
+    name: Jesting Time
+    openings:
+    - grade: C
+      t1: Caravan, or Silver
+      t1_csos:
+      - caravan
+      t2: Grotto, or Craftsman
+      t2_csos:
+      - grotto
+      type: 4/3|3/4
+    - grade: B-
+      t1: Charlatan, or Tea House
+      t1_csos:
+      - charlatan
+      t2: grotto
+      t2_csos:
+      - grotto
+      type: 5/2|2/5
+    points:
+    - 30
+    - 19
+    subtitle: Sort Of Smooth Sailing In A Messy Kingdom
+    turns:
+    - 12
+    - 11
+  traits:
+  - - cursed
+    - jester
+- cards:
+  - coin_of_the_realm
+  - devils_workshop
+  - farmland
+  - highway
+  - pixie
+  - royal_carriage
+  - spice_merchant
+  - storyteller
+  - trader
+  - wine_merchant
+  expansions:
+  - Adventures
+  - Hinterlands, 2E
+  - Nocturne
+  idx: 172967147847436049110616736364677140405
+  landscapes:
+  - pathfinding
+  name: '2026-11-06'
+  notes:
+    crucial_cards:
+    - Wine Merchant
+    - Highway
+    - Goat
+    - Spice Merchant
+    ending:
+    - Province
+    - Pixie
+    link: https://youtu.be/LAP6HOkZNRw
+    name: Spicy Wine
+    openings:
+    - grade: B+
+      t1: Trash Estate, buy Spice Merchant
+      t1_csos:
+      - goat
+      - estate
+      - spice_merchant
+      t2: Buy Pixie, or Silver
+      t2_csos:
+      - pixie
+      type: 4/3|3/4
+    - grade: C
+      t1: Trash Copper (unless you're lucky enough to have the Goat in the other hand),
+        then maybe just by Wine Merchant, buy Spice Merchant
+      t1_csos:
+      - Goat
+      - Copper
+      - spice_merchant
+      t2: Buy Pixie
+      t2_csos:
+      - pixie
+      type: 5/2|2/5
+    points:
+    - 47
+    - 12
+    subtitle: Speeding Through With Favorable Boons
+    turns:
+    - 11
+    - 10
+- cards:
+  - experiment
+  - flag_bearer
+  - hunting_party
+  - inventor
+  - menagerie
+  - patron
+  - scholar
+  - shop
+  - silk_merchant
+  - treasurer
+  expansions:
+  - Cornucopia & Guilds, 2E
+  - Renaissance
+  idx: 312269712887764718771688157983929114551
+  landscapes:
+  - cathedral
+  - crop_rotation
+  name: '2026-11-05'
+  notes:
+    crucial_cards:
+    - Silk Merchant
+    - Cathedral
+    - Patron
+    - Menagerie
+    ending:
+    - Province
+    - Silk Merchant
+    link: ''
+    name: Slippery Silk
+    openings:
+    - grade: B-
+      t1: Cathedral
+      t1_csos:
+      - cathedral
+      t2: Trash Estate, buy Experiment or Shop
+      t2_csos:
+      - estate
+      - experiment
+      - experiment
+      type: 4/3
+    - grade: A-
+      t1: Cathedral
+      t1_csos:
+      - cathedral
+      t2: Trash Estate, buy Silk Merchant, or Patron, or Inventor, or Flag Bearer
+      t2_csos:
+      - estate
+      - silk_merchant
+      type: 3/4
+    - grade: C
+      t1: Buy Cathedral and cry, or Treasurer
+      t1_csos:
+      - cathedral
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
+      type: 5/2
+    - grade: D
+      t1: Skip turn and cry.
+      t1_csos:
+      - tragic_hero
+      t2: Treasurer, or Cathedral
+      t2_csos:
+      - treasurer
+      type: 2/5
+    points:
+    - 37
+    - 32
+    subtitle: In Which Our Plan Is Halted By Silks Avoiding Our Starting Cards
+    turns:
+    - 15
+    - 14
+- cards:
+  - aristocrat
+  - artist
+  - change
+  - familiar
+  - rustic_village
+  - samurai
+  - snake_witch
+  - tanuki
+  - tea_house
+  - vineyard
+  expansions:
+  - Alchemy
+  - Rising Sun
+  idx: 278339207837284303882083331678085898559
+  landscapes:
+  - bureaucracy
+  - gather
+  name: '2026-11-04'
+  notes:
+    crucial_cards:
+    - Change
+    - Familiar
+    - Artist
+    - Vineyard
+    ending:
+    - Province
+    - curse
+    - snake_witch
+    link: https://youtu.be/PpTCt7TKBDM
+    name: Familiar Bureaucracy
+    openings:
+    - grade: B
+      t1: Change
+      t1_csos:
+      - change
+      t2: Silver
+      t2_csos:
+      - silver
+      type: 4/3|3/4
+    - grade: B
+      t1: Change, or Tanuki
+      t1_csos:
+      - change
+      t2: Snake Witch
+      t2_csos:
+      - snake_witch
+      type: 5/2|2/5
+    points:
+    - 50
+    - 29
+    subtitle: Vineyards Pulling Through In A Sloggy Mess
+    turns:
+    - 22
+    - 21
+- cards:
+  - bridge
+  - courtyard
+  - duke
+  - farm
+  - lurker
+  - minion
+  - pawn
+  - steward
+  - trading_post
+  - upgrade
+  expansions:
+  - Intrigue, 2E
+  idx: 255404636808170821866866162379191750168
+  name: '2026-11-03'
+  notes:
+    crucial_cards:
+    - Minion
+    - Steward
+    - Lurker
+    - Pawn
+    ending:
+    - Lurker
+    - Minion
+    - Pawn
+    link: https://youtu.be/6Ynwgq62Uiw
+    name: Minion Stew
+    openings:
+    - grade: B-
+      t1: Steward
+      t1_csos:
+      - steward
+      t2: Lurker, or Pawn, or Steward
+      t2_csos:
+      - lurker
+      type: 4/3|3/4
+    - grade: B
+      t1: Upgrade, or Steward
+      t1_csos:
+      - upgrade
+      t2: Lurker, or Pawn
+      t2_csos:
+      - lurker
+      type: 5/2|2/5
+    points:
+    - 6
+    - 2
+    subtitle: Win The Minion Split, Win The Game
+    turns:
+    - 13
+    - 12
+- cards:
+  - farrier
+  - infirmary
+  - journeyman
+  - market
+  - merchant
+  - plaza
+  - throne_room
+  - vassal
+  - village
+  - workshop
+  expansions:
+  - Base, 2E
+  - Cornucopia & Guilds, 2E
+  idx: 84578602419748166132854706734434930641
+  name: '2026-11-02'
+  notes:
+    crucial_cards:
+    - Infirmary
+    - Throne Room
+    - Workshop
+    - Vassal
+    ending:
+    - farrier
+    - throne_room
+    - vassal
+    link: https://youtu.be/gy4uabqwlrc
+    name: Throne Workshop
+    openings:
+    - grade: B
+      t1: Infirmary, overpaying $1, trashing Estate
+      t1_csos:
+      - Infirmary
+      - estate
+      t2: Workshop, or a Farrier overpay
+      t2_csos:
+      - workshop
+      type: 4/3
+    - grade: C
+      t1: Workshop
+      t1_csos:
+      - workshop
+      t2: Infirmary, overpaying $1, trashing Estate, praying to not find Workshop
+      t2_csos:
+      - infirmary
+      - estate
+      type: 3/4
+    - grade: B+
+      t1: Buy Infirmary, overpaying $2, trash Estates if possible
+      t1_csos:
+      - Infirmary
+      - Estate
+      - Estate
+      t2: Workshop, Farrier overpay, or plain Farrier on $2
+      t2_csos:
+      - workshop
+      type: 5/2
+    - grade: C+
+      t1: Skip turn, or Farrier
+      t1_csos: []
+      t2: Infirmary, overpaying $2
+      t2_csos:
+      - infirmary
+      - estate
+      - estate
+      type: 2/5
+    points:
+    - 13
+    - 6
+    subtitle: Might Have Prematurely Clicked Past A Win
+    turns:
+    - 11
+    - 10
 - campaign_effects:
   - replace_copper
   - replace_estate
@@ -27,32 +1339,59 @@
   - scrounge
   name: '2026-11-01'
   notes:
-    crucial_cards: [Daimyo, Tea House, Mining Road, Banquet]
-    ending: [Daimyo, Highwayman, Tea House]
-    link: 'https://youtu.be/3vKalXREsFQ'
-    name: 'This Tea Is Ruined'
+    crucial_cards:
+    - Daimyo
+    - Tea House
+    - Mining Road
+    - Banquet
+    ending:
+    - Daimyo
+    - Highwayman
+    - Tea House
+    link: https://youtu.be/3vKalXREsFQ
+    name: This Tea Is Ruined
     openings:
-    - grade: 'B+'
-      t1: 'Scrounge, trashing Ruined Village > Survivors > Ruined Market'
-      t1_csos: [Scrounge, Ruined Village, lucky coin, silver]
-      t2: 'Scrounge, trashing Ruined Village > Survivors > Ruined Market'
-      t2_csos: [abandoned_mine, scrounge, Survivors]
+    - grade: B+
+      t1: Scrounge, trashing Ruined Village > Survivors > Ruined Market
+      t1_csos:
+      - Scrounge
+      - Ruined Village
+      - lucky coin
+      - silver
+      t2: Scrounge, trashing Ruined Village > Survivors > Ruined Market
+      t2_csos:
+      - abandoned_mine
+      - scrounge
+      - Survivors
       type: 3/3
-    - grade: 'C'
-      t1: 'Scrounge, trashing the Ruin, or Change'
-      t1_csos: [Scrounge, Ruined Village, lucky coin, silver]
-      t2: 'Skip turn'
-      t2_csos: [tragic_hero]
+    - grade: C
+      t1: Scrounge, trashing the Ruin, or Change
+      t1_csos:
+      - Scrounge
+      - Ruined Village
+      - lucky coin
+      - silver
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
       type: 4/2|2/4
-    - grade: 'B'
-      t1: 'Tea House, or Highwayman'
-      t1_csos: [tea_house, lucky coin, silver]
-      t2: 'Skip turn'
-      t2_csos: [tragic_hero]
+    - grade: B
+      t1: Tea House, or Highwayman
+      t1_csos:
+      - tea_house
+      - lucky coin
+      - silver
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
       type: 5/1|1/5
-    points: [19, 6]
-    subtitle: 'With The Double-Scrounge Start, We Quickly Arrive At A Crazy Deck'
-    turns: [10, 9]
+    points:
+    - 19
+    - 6
+    subtitle: With The Double-Scrounge Start, We Quickly Arrive At A Crazy Deck
+    turns:
+    - 10
+    - 9
   stamps_and_effects:
   - - replace_copper
     - ruined_library
@@ -31166,7 +32505,8 @@
   - tower
   name: '2024-03-21'
   winrate: 0.2463
-- cards:
+- bane_pile: black_cat
+  cards:
   - barge
   - bounty_hunter
   - camel_train
@@ -31181,9 +32521,8 @@
   expansions:
   - Cornucopia & Guilds, 2E
   - Menagerie
-  idx: 99625143679831341343805143555431351684
-  bane_pile: black_cat
   ferryman_pile: young_witch
+  idx: 99625143679831341343805143555431351684
   name: '2024-03-20'
   winrate: 0.1474
 - cards:

@@ -171,11 +171,12 @@ city_gate;piazza;City Gate provides reliable setup for Piazza hitting the cards 
 city_quarter;enlightenment;As soon as Enlightenment is active, City Quarter can draw cards more easily.;Synergy;;
 city_quarter;mirror;With Mirror, you can gain additional City Quarters for $3 each without the need for extra buys.;Synergy;;
 city_quarter;patron;Revealing your hand with a few Patrons in it generates Coffers while drawing you cards.;Combo;;
+city_quarter;swamp_shacks;As soon as Enlightenment is active, Swamp Shacks can draw cards more easily.;Synergy;;
 clerk;piazza;Getting hit by Clerk's attack provides reliable setup for Piazza hitting an Action card.;Counter;;
 cobbler;haunted_woods;Night cards are heavily disincentivized with Haunted Woods around, as you will have to topdeck your hand whenever buying cards, which happens before you would be able to play any Night cards.;Counter;;
 cobbler;prepare;Preparing a Night card such as Cobbler will prevent you from being able to play it during your Night phase, and at the start of your next turn, it will just be discarded.;Nombo;;
 cobbler;shepherd;Cobblers are great flexible start-of-turn gainers that allow you to pick up Shepherds or Estates as needed to kick off your turns.;Synergy;Fabi: Daily playthrough;https://youtu.be/iKT1IgYlqrw
-collection;enlightenment;As soon as Enlightenment is active, it becomes even more attractive to get more Collections, as all Treasures will also be Actions. Don't forget to then use your spare buys for Coppers as they'll yield points and are neutral within your deck.;Synergy;;
+collection;enlightenment;As soon as Enlightenment is active, it becomes even more attractive to get more Collections, as all Treasures will also be Actions. Don't forget to then use your spare buys for Coppers as they'll yield points and are neutral within your deck.;Combo;;
 collection;stampede;Securing at least 5 Collections should be a priority, as you can indefinitely rack up 50 VP/turn by just playing those, and double Stampeding.;Rush;;
 collection;supplies;Playing Collections before Supplies will give you VP tokens for each Horse gain.;Synergy;Fabi: Daily playthrough;https://youtu.be/n1mcatCIA2o
 colonnade;enlightenment;As soon as Enlightenment is active, buying Coppers can yield Colonnade points.;Weak Synergy;;
