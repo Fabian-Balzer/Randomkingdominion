@@ -171,7 +171,6 @@ city_gate;piazza;City Gate provides reliable setup for Piazza hitting the cards 
 city_quarter;enlightenment;As soon as Enlightenment is active, City Quarter can draw cards more easily.;Synergy;;
 city_quarter;mirror;With Mirror, you can gain additional City Quarters for $3 each without the need for extra buys.;Synergy;;
 city_quarter;patron;Revealing your hand with a few Patrons in it generates Coffers while drawing you cards.;Combo;;
-city_quarter;swamp_shacks;As soon as Enlightenment is active, Swamp Shacks can draw cards more easily.;Synergy;;
 clerk;piazza;Getting hit by Clerk's attack provides reliable setup for Piazza hitting an Action card.;Counter;;
 cobbler;haunted_woods;Night cards are heavily disincentivized with Haunted Woods around, as you will have to topdeck your hand whenever buying cards, which happens before you would be able to play any Night cards.;Counter;;
 cobbler;prepare;Preparing a Night card such as Cobbler will prevent you from being able to play it during your Night phase, and at the start of your next turn, it will just be discarded.;Nombo;;
@@ -294,6 +293,7 @@ enlightenment;sea_trade;As soon as Enlightenment is active, Sea Trade will benef
 enlightenment;shanty_town;As soon as Enlightenment is active, Shanty Town will be even harder to activate (although you can of course Cantrip away your Treasures).;Nombo;;
 enlightenment;siren;As soon as Enlightenment is active, Coppers are easy targets to trash while gaining Sirens.;Weak Synergy;;
 enlightenment;storyteller;Storyteller becomes a Village with Enlightenment active, but its draw capabilities will be limited.;Synergy;;
+enlightenment;swamp_shacks;As soon as Enlightenment is active, Swamp Shacks can draw cards more easily.;Synergy;;
 enlightenment;swap;As soon as Enlightenment is active, Treasures can be swapped around easily. Especially great for Coppers.;Synergy;;
 enlightenment;triumphal_arch;Treasures will count as Actions for scoring purposes, making keeping Coppers attractive if the Prophecy is likely to unfold.;Combo;;
 enlightenment;vineyard;As soon as Enlightenment has been activated, Vineyards will count Treasures towards their VP for scoring.;Combo;;

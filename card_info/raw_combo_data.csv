@@ -149,7 +149,6 @@ City Gate/Piazza;City Gate provides reliable setup for Piazza hitting the cards 
 City Quarter/Enlightenment;As soon as Enlightenment is active, City Quarter can draw cards more easily.;Synergy;;
 City Quarter/Mirror;With Mirror, you can gain additional City Quarters for $3 each without the need for extra buys.;Synergy;;
 City Quarter/Patron;Revealing your hand with a few Patrons in it generates Coffers while drawing you cards.;Combo;;
-City Quarter/Swamp Shacks;As soon as Enlightenment is active, Swamp Shacks can draw cards more easily.;Synergy;;
 City-State/Guildmaster;Strong synergy, especially with gainers. It allows to play each Action on gain if you manage to get two Guildmasters played.;Combo;;
 City-State/Siren;If you gain a Siren and use City-State to play it, it no longer requires you to trash an Action card from your hand in order to not trash the Siren.;Weak Synergy;;
 Clerk/Piazza;Getting hit by Clerk's attack provides reliable setup for Piazza hitting an Action card.;Counter;;
@@ -244,6 +243,7 @@ Enlightenment/Sea Trade;As soon as Enlightenment is active, Sea Trade will benef
 Enlightenment/Shanty Town;As soon as Enlightenment is active, Shanty Town will be even harder to activate (although you can of course Cantrip away your Treasures).;Nombo;;
 Enlightenment/Siren;As soon as Enlightenment is active, Coppers are easy targets to trash while gaining Sirens.;Weak Synergy;;
 Enlightenment/Storyteller;Storyteller becomes a Village with Enlightenment active, but its draw capabilities will be limited.;Synergy;;
+Enlightenment/Swamp Shacks;As soon as Enlightenment is active, Swamp Shacks can draw cards more easily.;Synergy;;
 Enlightenment/Swap;As soon as Enlightenment is active, Treasures can be swapped around easily. Especially great for Coppers.;Synergy;;
 Enlightenment/Triumphal Arch;Treasures will count as Actions for scoring purposes, making keeping Coppers attractive if the Prophecy is likely to unfold.;Combo;;
 Enlightenment/Vineyard;As soon as Enlightenment has been activated, Vineyards will count Treasures towards their VP for scoring.;Combo;;
