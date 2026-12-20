@@ -211,6 +211,9 @@ class KingdomManager:
             has_added_kingdoms = True
             k = Kingdom.from_dombot_csv_string(kingdom_str)
             k.name = name
+            # The parser's notes (e.g. unknown names) would be overwritten below
+            if k.notes.strip() != "":
+                LOGGER.warning(f"Parser notes for '{name}' ({ftype}):\n{k.notes}")
             may_use_campaign_rules = ftype == "campaigns" or (
                 ftype == "tgg_dailies" and is_campaign_daily(name)
             )

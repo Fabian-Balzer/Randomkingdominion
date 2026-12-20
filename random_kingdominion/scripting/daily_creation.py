@@ -40,6 +40,26 @@ def _parse_existing_kingdoms_in_txt(txt_path: Path) -> dict[str, str]:
     return existing_kingdoms
 
 
+def _add_missing_dates(kingdoms: dict[str, str]) -> None:
+    """Add an empty entry for every day without a Daily between the first and the
+    last one, so the txt file shows which Dailies still need to be pasted in.
+
+    Examples
+    --------
+    >>> kingdoms = {"2026-12-16": "village", "2026-12-18": "smithy"}
+    >>> _add_missing_dates(kingdoms)
+    >>> sorted(kingdoms.items())
+    [('2026-12-16', 'village'), ('2026-12-17', ''), ('2026-12-18', 'smithy')]
+    """
+    if len(kingdoms) == 0:
+        return
+    dates = sorted(datetime.strptime(d, "%Y-%m-%d").date() for d in kingdoms)
+    day = dates[0]
+    while day < dates[-1]:
+        kingdoms.setdefault(day.strftime("%Y-%m-%d"), "")
+        day += timedelta(days=1)
+
+
 def _validate_kingdom_string(kingdom_str: str, date: str):
     k = Kingdom.from_dombot_csv_string(kingdom_str)
     if is_campaign_daily(date) and not k.is_campaign:
@@ -71,6 +91,7 @@ def register_daily_kingdom(
     if validate:
         _validate_kingdom_string(kingdom_str, date)
     existing_kingdoms[date] = kingdom_str.strip()
+    _add_missing_dates(existing_kingdoms)
     new_text = "\n".join(
         f"{d}---{ks}" for d, ks in sorted(existing_kingdoms.items())[::-1]
     )
