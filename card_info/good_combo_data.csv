@@ -102,9 +102,11 @@ black_market;tactician;Playing Black Market before Tactician allows you to get y
 bonfire;jack_of_all_trades;Bonfire can trash your Coppers rather quickly while Jack of all Trades can take care of the Estates while adding Silver payload, making for a fast moneyish strategy. You might want to supplement it with other kingdom cards though.;Synergy;;
 bridge;capitalism;With Capitalism active, you can play Bridges nonterminally, which quickly scales up.;Weak Synergy;;
 bridge;flagship;Monolithically just getting 6 Flagships in play and then playing a single Bridge will enable you to pile Provinces in about 12 turns if uncontested.;Combo;;
+bridge;poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards. This works best with Village support.;Weak Synergy;;
 bridge;practice;With lots of draw, it might be worth gunning for just having 4 Bridges and $6 in hand. Just make sure you have extra Buys and you'll easily be able to pile Provinces.;Combo;Fabi: Daily playthrough with find-the-win;https://youtu.be/9bxlW5IFlEM
 bridge;royal_carriage;Getting 6 Royal Carriages on the mat an pairing that with a single Bridge will enable you to pile Provinces in about 12 turns if uncontested.;Combo;;
 bridge;way_of_the_turtle;Playing Bridges as Way of the Turtle can lead to a megaturn, but might take a while to set up, so usually some support is needed.;Weak Synergy;;
+bridge_troll;poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Synergy;;
 broker;league_of_shopkeepers;Racking up 10 Favors can make Brokers pretty strong, providing Actions, Buys, and flexibility when trashing stuff.;Weak Synergy;Fabi: Daily playthrough;https://youtu.be/Nfj0YxBQ8Tg
 bureaucracy;cavalry;Horse gainers such as Cavalry are much worse with Bureaucracy active, as each Horse gain comes with a Copper (bar cost reduction active).;Nombo;;
 bureaucracy;demand;Horse gainers such as Demand are much worse with Bureaucracy active, as each Horse gain comes with a Copper (bar cost reduction active).;Nombo;;
@@ -121,6 +123,7 @@ bureaucracy;stampede;Horse gainers such as Stampede are much worse with Bureaucr
 bureaucracy;supplies;Horse gainers such as Supplies are much worse with Bureaucracy active, as each Horse gain comes with a Copper (bar cost reduction active).;Nombo;;
 cabin_boy;shaman;Playing Cabin Boys becomes very attractive with Shaman around, as you can trash it at the start of your turn to gain another Cabin Boy or stronger Duration, and immediately regain it from the trash (also circumventing having to gain a junk card). Having at least a pair of them is recommended.;Combo;Fabi: Daily playthrough;https://youtu.be/CIU-wdDhHEM
 cage;deliver;Don't miss out on the Deliver/Cage  opening, especially powerful on the 4/3 or 5/2 as you'll get to set aside a bunch on t2 already.;Weak Synergy;;
+canal;poet;Reducing the cost of cards enables Poets to draw each other, and also other $4 cards.;Synergy;;
 capital;crypt;As long as you stash away your Capitals in Crypts, you never have to take the 6D.;Combo;;
 capital;herbalist;Even if you topdeck a Capital via Herbalist, you still have to take the debt.;Nombo;;
 capital;highwayman;Even if the on-play effect of Capital is nullified by an opponent's Highwayman attack, you will still need to take 6D upon discarding it from play.;Nombo;;
@@ -206,6 +209,7 @@ crypt;haunted_woods;Night cards are heavily disincentivized with Haunted Woods a
 crypt;journey;Since they are still in play, you may stash away your non-Journey-turn Treasures in Crypts on your Journey turn.;Weak Synergy;;
 crypt;panic;Stashing away Treasures in Crypts will prevent them from being affected by Panic, yielding lots of buys.;Synergy;;
 crypt;prepare;Preparing a Night card such as Crypt will prevent you from being able to play it during your Night phase, and at the start of your next turn, it will just be discarded.;Nombo;;
+crypt;sinister_plot;Sinister Plot may allow you to hit $5 early on and then soon after set up a nice Crypt stash-away.;Weak Synergy;;
 cultist;maroon;Ruins with their dual type are great targets for Maroon. Thus, you might want to reconsider getting Cultists in the kingdom.;Counter;;
 cultist;rice_broker;Ruins are great targets for Rice Broker. Thus, you might want to reconsider getting Cultists in the kingdom.;Counter;;
 cultist;way_of_the_frog;With Way of the Frog, you can chain your Cultists and play the last one non-terminally.;Weak Synergy;;
@@ -276,8 +280,10 @@ enlightenment;fellowship_of_scribes;With Enlightenment active, Scribes might all
 enlightenment;flagship;As soon as Enlightenment is active, playing a Flagship before ending your Action phase will let you double-play Treasures for their Treasure effect.;Synergy;;
 enlightenment;fools_gold;As soon as Enlightenment is active, you can Cantrip the first Fool's Gold and then play further ones for +$4 during your Buy phase.;Weak Synergy;;
 enlightenment;graverobber;As soon as Enlightenment is active, Graverobber will be able to Trash and retrieve Treasures - turn those Golds into Provinces.;Weak Synergy;;
+enlightenment;groom;Once Enlightenment is active, upon gaining Coppers or Silvers, you will gain both a Horse and an additional Silver.;Weak Synergy;;
 enlightenment;highwayman;With Enlightenment active, when playing a Treasure during your Action phase while under Highwayman attack, you get to choose which effect applies first, so you can still get +1 Card, +1 Action and Highwayman's attack essentially does not have any effect.;Counter;;
 enlightenment;hunter;As soon as Enlightenment is active, the double-types will help Hunter draw as you'll be able to choose the type to draw them for.;Weak Synergy;;
+enlightenment;ironworks;Once Enlightenment is active, upon gaining Coppers or Silvers, you will both get an Action and +$1.;Weak Synergy;;
 enlightenment;landing_party;Great way to topdeck the Landing Parties each turn and draw into them easily as soon as Enlightenment is active. Once Enlightenment is active, it will be easy to to topdeck your Landing Parties each turn and then draw into them with another Treasure immediately.;Combo;;
 enlightenment;magpie;As soon as Enlightenment is active, Magpies will usually breed super quickly, so it pays off to be the one triggering.;Weak Synergy;;
 enlightenment;mountain_shrine;As soon as Enlightenment is active, Coppers in the trash will be Actions and Mountain Shrine will draw you cards.;Synergy;Fabi: Daily playthrough;https://youtu.be/eJEdtWTF01g
@@ -287,7 +293,7 @@ enlightenment;practice;Once Enlightenment is active, you can Practice Treasures 
 enlightenment;procession;As soon as Enlightenment is active, non-Duration Treasures will be viable Procession targets, and you can also Process $5s into Golds.;Weak Synergy;;
 enlightenment;quarry;As soon as Enlightenment is active, Quarries will also reduce the cost of formerly Treasures-only.;Weak Synergy;;
 enlightenment;rice_broker;As soon as Enlightenment is active, Trashing Coppers to Rice Broker will draw you 7 cards!;Combo;;
-enlightenment;sacrifice;Coppers become pretty neat Sacrifice targets once Enlightenment is active.;Weak Synergy;;
+enlightenment;sacrifice;Coppers become pretty neat Sacrifice targets once Enlightenment is active. Once Enlightenment is active, Sacrificing Coppers is a Village that gives +2$ in the process.;Weak Synergy;;
 enlightenment;scrying_pool;As soon as Enlightenment is active, Scrying Pool draw becomes supercharged;Combo;;
 enlightenment;sea_trade;As soon as Enlightenment is active, Sea Trade will benefit from all of these Action-Treasures in play. You might not need the thinning at that point anymore, but sometimes this might be relevant.;Weak Synergy;;
 enlightenment;shanty_town;As soon as Enlightenment is active, Shanty Town will be even harder to activate (although you can of course Cantrip away your Treasures).;Nombo;;
@@ -319,7 +325,7 @@ fellowship_of_scribes;wizards;Trashing Coppers with Student and redrawing it wit
 feodum;groom;Rushing for Grooms early on you will be able to then gobble up both Feoda and Silvers later on, quickly depleting piles.;Rush;;
 feodum;salt_the_earth;Get Silvers in deck quickly if needed.;Weak Synergy;;
 feodum;watchtower;With Watchtower in hand, you can immediately trash any Feoda you gain, which is sometimes nice to give you a boost in payload.;Weak Synergy;;
-ferry;poet;Reducing the cost of Poet with Ferry enables them to draw each other.;Synergy;;
+ferry;poet;Reducing the cost of Poet with Ferry enables them to draw each other.;Weak Synergy;;
 ferry;quartermaster;Reducing the cost of Quartermaster with Ferry enables them to gain each other, and access them easily. Games might end in some sort of QM rush.;Rush;;
 ferry;rebuild;Usually, the problem with Rebuild can be getting enough of them into your deck quickly - if you manage to put Ferry on Rebuild t1, throwing loads of Rebuilds into the deck and hoping for the best can empty Provinces with ~18 points by t11. Just be aware that strong engines also might be sped up by Ferry being around.;Combo;Sharur: League match;https://youtu.be/kw0jN_b40rU
 ferry;seer;Reducing the cost of Seer with Ferry enables them to draw each other.;Synergy;;
@@ -331,6 +337,7 @@ fishmonger;way_of_the_mule;Playing Fishmongers from your deck using Way of the M
 fishmonger;way_of_the_otter;Playing Fishmongers from your deck using Way of the Otter essentially turns them into flexible, reliable Smithies that are available whenever you shuffle.;Synergy;;
 fishmonger;way_of_the_ox;Playing Fishmongers from your deck using Way of the Ox essentially turns them into flexible, reliable Villages that are available whenever you shuffle.;Combo;;
 fishmonger;way_of_the_pig;Playing Fishmongers from your deck using Way of the Pig essentially turns them into flexible, reliable Laboratories that are available whenever you shuffle.;Combo;;
+flourishing_trade;poet;Once Flouishing Trade is active, Poets can draw each other and other $4 cards.;Synergy;;
 fools_gold;growth;Be aware that once Growth is active, opponents with Fool's Golds in their hand might trash them in response to Province gains, enabling them to also gain Duchies.;Weak Synergy;;
 footpad;ironworks;With Footpad around, Ironworks becomes super strong, and with an empty deck and discard pile, Ironworks autopiles, easily threatening pileouts.;Synergy;tracer: Dailyish playthrough;https://youtu.be/gNYrnf-JVxE
 footpad;magpie;Gaining Magpies just became even more attractive.;Weak Synergy;;
@@ -412,8 +419,10 @@ haunted_woods;summon;Summon gets around Haunted Woods' attack, which is great as
 haunted_woods;vampire;Night cards are heavily disincentivized with Haunted Woods around, as you will have to topdeck your hand whenever buying cards, which happens before you would be able to play any Night cards.;Counter;;
 herald;secret_passage;With SP, you can set up reliable Herald reveals.;Weak Synergy;;
 herbalist;panic;With Herbalist, you may save Treasures from Panic. This can be relevant with kingdom Treasures or Loot you might want to keep in deck.;Weak Synergy;;
+hermit;launch;"Launching after having played a Hermit lets you gain Madman rather easily, as you exchange Hermits after *any* buy phase; if you don't buy any cards before Launching, you are set.";Combo;;
 hermit;market_square;Used to be even more potent, but building for a megaturn after stashing a bunch of Gold, Market Squares and Madmen into your deck is still a viable strategy.;Combo;tracer: Showcase video;https://www.youtube.com/watch?v=CX_BPab6Ydw
 hideout;watchtower;Hideout trashing Estates would gain you Curses which you may trash with Watchtower in hand. On top of that, Hideout also is a handsize-decreasing Village, nice for playing Watchtower afterwards.;Weak Synergy;;
+highway;poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Weak Synergy;;
 hostelry;monkey;With Monkey around, gaining Horses with Hostelry will usually be much less attractive.;Counter;;
 hostelry;procession;Horses are insane Procession targets. Whatever you do, using Hostelry to stuff Horses and Processions into the deck as soon as possible is usually a winning move.;Combo;;
 hunter;patron;Minor reveal synergy - revealing Patrons from your deck generates Coffers, and when revealing multiple, you can even discard them and reveal them again.;Weak Synergy;;
@@ -432,6 +441,7 @@ invasion;museum;Any unique Loot you manage to pull will be worth 2 VP at the end
 invasion;panic;Once Panic is active, Loots will return to the top of their pile (so the next Loot gain will pick them up) when discarded from play, so unless you pull Endless Chalice, Spell Scroll or Jewels, they are usually not worth going for if Panic is likely to activate.;Nombo;;
 invasion;siren;If you pull Insignia from the Loots pile, you can use it to topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
 invasion;treasurer;Pulling Spell Scroll from the Loots can autopile Treasurers.;Combo;;
+inventor;poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards. This works best with Village support.;Weak Synergy;;
 ironworks;island;Gaining Islands with Ironworks is a great way to cantrip your Ironworks while gaining Islands, although you maybe shouldn't prioritize this.;Weak Synergy;;
 ironworks;mill;Gaining Mills with Ironworks is a great way to cantrip your Ironworks while gaining Mills.;Weak Synergy;;
 ironworks;procession;With a $5 cost draw card, there is an autopile you can set up by Procession/Procession/Ironworks/draw card.;Combo;tracer: Showcase video;https://www.youtube.com/watch?v=3H3Bdbi7xYI
@@ -494,6 +504,7 @@ merchant_camp;reckless;[Only if Merchant Camp is Reckless] You may topdeck your 
 merchant_camp;ronin;Guaranteed draw-to-7 with Ronins becomes especially good draw if you get to start it off with handsize-decreasing Villages at the start of each turn. Just be careful not to topdeck 5, prohibiting a new shuffle trigger to be able to play more Ronins.;Synergy;;
 merchant_camp;way_of_the_owl;With two or more Merchant Camps topdecked every turn, you can essentially start every turn with an extra card of draw and 1 extra coin for every Merchant Camp you have - 1. You even get to topdeck the Merchant Camp you owled.;Synergy;;
 merchant_guild;panic;You can easily buy a load of Coppers to get a load of Coffers with Panic active.;Weak Synergy;;
+merchant_guild;sinister_plot;With Village support, Sinister Plot may allow you to set up a strong turn on which you may play lots of Merchant Guilds for a heap of coffers.;Weak Synergy;;
 merchant_guild;stampede;With two Villages and three Merchant Guilds, buying Stampedes can ramp up really quickly.;Combo;JNails: League match;https://www.youtube.com/watch?v=WH6HBbo4zrw
 merchant_guild;supplies;Since Supplies typically gains you Horses during your Buy phase, playing Merchant Guild before that can generate quite a few Coffers.;Weak Synergy;Fabi: Daily playthrough;https://www.youtube.com/watch?v=xZP3lNLCXN0
 merchant_guild;watchtower;A Watchtower in hand can enable you to buy and immediately trash extra Coppers with your spare buys for more Merchant Guild coinage.;Weak Synergy;;
@@ -545,6 +556,7 @@ necropolis;way_of_the_turtle;You can play Necropolis as Way of the Turtle to rem
 necropolis;way_of_the_worm;You can play Necropolis as Way of the Worm.;Weak Synergy;;
 necropolis;woodworkers_guild;With Woodworkers' Guild, you can trash your Necropolis into something more useful right in the opening.;Synergy;;
 night_watchman;prepare;Preparing a Night card such as Night Watchman will prevent you from being able to play it during your Night phase, and at the start of your next turn, it will just be discarded.;Nombo;;
+night_watchman;weaver;Sometimes, this can enable a rush as Weavers can gain more Night Watchmen to your hand. Look for cost reduction (like Canal or Flourishing Trade) or cheap Victory cards to go along with it, otherwise it's usually not that impressive.;Weak Synergy;;
 ninja;way_of_the_mule;Playing Ninjas from your deck using Way of the Mule essentially turns them into flexible, reliable Peddlers (+1 Card, +1 Action, +1$) that are available whenever you shuffle.;Synergy;;
 ninja;way_of_the_otter;Playing Ninjas from your deck using Way of the Otter essentially turns them into flexible, reliable Smithies that are available whenever you shuffle.;Synergy;;
 ninja;way_of_the_ox;Playing Ninjas from your deck using Way of the Ox essentially turns them into flexible, reliable Villages that are available whenever you shuffle.;Combo;;

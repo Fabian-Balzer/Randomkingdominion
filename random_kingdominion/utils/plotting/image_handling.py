@@ -44,8 +44,14 @@ def get_square_cutout(cso_key: str) -> Image.Image:
         and not "Loot" in entry["Types"]
     ):  # type: ignore
         crop_rect = [0.31, 0.13, 0.69, 0.71]
+    # The cutout is shown at a fixed zoom, so a tighter crop is scaled up to
+    # the usual size to show its subject larger instead of a smaller picture.
+    scale_to_rect = None
     if cso_key in ["way_of_the_squirrel", "wolf_den"]:
         crop_rect = [0.16, 0.13, 0.54, 0.71]
+    if cso_key in ["way_of_the_mouse"]:
+        scale_to_rect = crop_rect
+        crop_rect = [0.17, 0.15, 0.51, 0.67]
     if cso_key in ["way_of_the_chameleon"]:
         crop_rect = [0.48, 0.13, 0.86, 0.71]
     if cso_key in [
@@ -62,8 +68,15 @@ def get_square_cutout(cso_key: str) -> Image.Image:
     ]:
         crop_rect = [0.15, 0.15, 0.85, 0.55]
     img = load_cso_img_by_key(cso_key)
-
-    return crop_img_by_percentage(img, crop_rect)
+    cutout = crop_img_by_percentage(img, crop_rect)
+    if scale_to_rect is not None:
+        w, h = img.size
+        size = (
+            round((scale_to_rect[2] - scale_to_rect[0]) * w),
+            round((scale_to_rect[3] - scale_to_rect[1]) * h),
+        )
+        cutout = cutout.resize(size, Image.Resampling.LANCZOS)
+    return cutout
 
 
 def crop_img_symmetrically(

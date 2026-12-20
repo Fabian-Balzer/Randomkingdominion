@@ -93,8 +93,10 @@ Black Market/Keep;Keep heavily incentivizes going for Treasures from the Black M
 Black Market/Museum;Each unique card from the Black Market will be worth an additional 2 VP with Museum around.;Synergy;;
 Black Market/Tactician;Playing Black Market before Tactician allows you to get your Treasures into play before discarding your hand. Just remember to keep a card in hand to discard for Tactician.;Synergy;;
 Bonfire/Jack of all Trades;Bonfire can trash your Coppers rather quickly while Jack of all Trades can take care of the Estates while adding Silver payload, making for a fast moneyish strategy. You might want to supplement it with other kingdom cards though.;Synergy;;
+Bridge Troll/Poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Synergy;;
 Bridge/Capitalism;With Capitalism active, you can play Bridges nonterminally, which quickly scales up.;Weak Synergy;;
 Bridge/Flagship;Monolithically just getting 6 Flagships in play and then playing a single Bridge will enable you to pile Provinces in about 12 turns if uncontested.;Combo;;
+Bridge/Poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards. This works best with Village support.;Weak Synergy;;
 Bridge/Practice;With lots of draw, it might be worth gunning for just having 4 Bridges and $6 in hand. Just make sure you have extra Buys and you'll easily be able to pile Provinces.;Combo;https://youtu.be/9bxlW5IFlEM;Fabi: Daily playthrough with find-the-win
 Bridge/Royal Carriage;Getting 6 Royal Carriages on the mat an pairing that with a single Bridge will enable you to pile Provinces in about 12 turns if uncontested.;Combo;;
 Bridge/Way of the Turtle;Playing Bridges as Way of the Turtle can lead to a megaturn, but might take a while to set up, so usually some support is needed.;Weak Synergy;;
@@ -106,6 +108,7 @@ Bureaucracy/Peddler;Even with Bureaucracy active, you don't gain Coppers off of 
 Bureaucracy/Quarry;With Quarries reducing the cost of Action cards to 0, you can circumvent having to gain Coppers when buying them once Bureaucracy is active.;Weak Synergy;;
 Cabin Boy/Shaman;Playing Cabin Boys becomes very attractive with Shaman around, as you can trash it at the start of your turn to gain another Cabin Boy or stronger Duration, and immediately regain it from the trash (also circumventing having to gain a junk card). Having at least a pair of them is recommended.;Combo;https://youtu.be/CIU-wdDhHEM;Fabi: Daily playthrough
 Cage/Deliver;Don't miss out on the Deliver/Cage  opening, especially powerful on the 4/3 or 5/2 as you'll get to set aside a bunch on t2 already.;Weak Synergy;;
+Canal/Poet;Reducing the cost of cards enables Poets to draw each other, and also other $4 cards.;Synergy;;
 Capital/Crypt;As long as you stash away your Capitals in Crypts, you never have to take the 6D.;Combo;;
 Capital/Herbalist;Even if you topdeck a Capital via Herbalist, you still have to take the debt.;Nombo;;
 Capital/Highwayman;Even if the on-play effect of Capital is nullified by an opponent's Highwayman attack, you will still need to take 6D upon discarding it from play.;Nombo;;
@@ -226,8 +229,10 @@ Enlightenment/Fellowship of Scribes;With Enlightenment active, Scribes might all
 Enlightenment/Flagship;As soon as Enlightenment is active, playing a Flagship before ending your Action phase will let you double-play Treasures for their Treasure effect.;Synergy;;
 Enlightenment/Fool's Gold;As soon as Enlightenment is active, you can Cantrip the first Fool's Gold and then play further ones for +$4 during your Buy phase.;Weak Synergy;;
 Enlightenment/Graverobber;As soon as Enlightenment is active, Graverobber will be able to Trash and retrieve Treasures - turn those Golds into Provinces.;Weak Synergy;;
+Enlightenment/Groom;Once Enlightenment is active, upon gaining Coppers or Silvers, you will gain both a Horse and an additional Silver.;Weak Synergy;;
 Enlightenment/Highwayman;With Enlightenment active, when playing a Treasure during your Action phase while under Highwayman attack, you get to choose which effect applies first, so you can still get +1 Card, +1 Action and Highwayman's attack essentially does not have any effect.;Counter;;
 Enlightenment/Hunter;As soon as Enlightenment is active, the double-types will help Hunter draw as you'll be able to choose the type to draw them for.;Weak Synergy;;
+Enlightenment/Ironworks;Once Enlightenment is active, upon gaining Coppers or Silvers, you will both get an Action and +$1.;Weak Synergy;;
 Enlightenment/Landing Party;Great way to topdeck the Landing Parties each turn and draw into them easily as soon as Enlightenment is active.;Combo;;
 Enlightenment/Magpie;As soon as Enlightenment is active, Magpies will usually breed super quickly, so it pays off to be the one triggering.;Weak Synergy;;
 Enlightenment/Mountain Shrine;As soon as Enlightenment is active, Coppers in the trash will be Actions and Mountain Shrine will draw you cards.;Synergy;https://youtu.be/eJEdtWTF01g;Fabi: Daily playthrough
@@ -238,6 +243,7 @@ Enlightenment/Procession;As soon as Enlightenment is active, non-Duration Treasu
 Enlightenment/Quarry;As soon as Enlightenment is active, Quarries will also reduce the cost of formerly Treasures-only.;Weak Synergy;;
 Enlightenment/Rice Broker;As soon as Enlightenment is active, Trashing Coppers to Rice Broker will draw you 7 cards!;Combo;;
 Enlightenment/Sacrifice;Coppers become pretty neat Sacrifice targets once Enlightenment is active.;Weak Synergy;;
+Enlightenment/Sacrifice;Once Enlightenment is active, Sacrificing Coppers is a Village that gives +2$ in the process.;Synergy;;
 Enlightenment/Scrying Pool;As soon as Enlightenment is active, Scrying Pool draw becomes supercharged;Combo;;
 Enlightenment/Sea Trade;As soon as Enlightenment is active, Sea Trade will benefit from all of these Action-Treasures in play. You might not need the thinning at that point anymore, but sometimes this might be relevant.;Weak Synergy;;
 Enlightenment/Shanty Town;As soon as Enlightenment is active, Shanty Town will be even harder to activate (although you can of course Cantrip away your Treasures).;Nombo;;
@@ -268,7 +274,7 @@ Fellowship of Scribes/Wizards;Trashing Coppers with Student and redrawing it wit
 Feodum/Groom;Rushing for Grooms early on you will be able to then gobble up both Feoda and Silvers later on, quickly depleting piles.;Rush;;
 Feodum/Salt the Earth;Get Silvers in deck quickly if needed.;Weak Synergy;;
 Feodum/Watchtower;With Watchtower in hand, you can immediately trash any Feoda you gain, which is sometimes nice to give you a boost in payload.;Weak Synergy;;
-Ferry/Poet;Reducing the cost of Poet with Ferry enables them to draw each other.;Synergy;;
+Ferry/Poet;Reducing the cost of Poet with Ferry enables them to draw each other.;Weak Synergy;;
 Ferry/Quartermaster;Reducing the cost of Quartermaster with Ferry enables them to gain each other, and access them easily. Games might end in some sort of QM rush.;Rush;;
 Ferry/Rebuild;Usually, the problem with Rebuild can be getting enough of them into your deck quickly - if you manage to put Ferry on Rebuild t1, throwing loads of Rebuilds into the deck and hoping for the best can empty Provinces with ~18 points by t11. Just be aware that strong engines also might be sped up by Ferry being around.;Combo;https://youtu.be/kw0jN_b40rU;Sharur: League match
 Ferry/Seer;Reducing the cost of Seer with Ferry enables them to draw each other.;Synergy;;
@@ -276,6 +282,7 @@ Ferry/Souk;Reducing the cost of Souk with Ferry allows to trash two cards in a 3
 Ferry/Stonemason;Reducing the cost of Stonemason to 0 with Ferry allows to overpay for Actions easily.;Synergy;;
 Festival/Way of the Chameleon;With Way of the Chameleon, Festivals become flexible Lost City-variants with +Buy slapped on.;Synergy;;
 Fisherman/Travelling Fair;With an empty discard pile, you may gobble up lots of Fishermen for $2 using the TFair topdecking;Weak Synergy;;
+Flourishing Trade/Poet;Once Flouishing Trade is active, Poets can draw each other and other $4 cards.;Synergy;;
 Fool's Gold/Growth;Be aware that once Growth is active, opponents with Fool's Golds in their hand might trash them in response to Province gains, enabling them to also gain Duchies.;Weak Synergy;;
 Footpad/Ironworks;With Footpad around, Ironworks becomes super strong, and with an empty deck and discard pile, Ironworks autopiles, easily threatening pileouts.;Synergy;https://youtu.be/gNYrnf-JVxE;tracer: Dailyish playthrough
 Footpad/Magpie;Gaining Magpies just became even more attractive.;Weak Synergy;;
@@ -331,6 +338,7 @@ Herald/Secret Passage;With SP, you can set up reliable Herald reveals.;Weak Syne
 Herbalist/Panic;With Herbalist, you may save Treasures from Panic. This can be relevant with kingdom Treasures or Loot you might want to keep in deck.;Weak Synergy;;
 Hermit/Market Square;Used to be even more potent, but building for a megaturn after stashing a bunch of Gold, Market Squares and Madmen into your deck is still a viable strategy.;Combo;https://www.youtube.com/watch?v=CX_BPab6Ydw & https://www.youtube.com/watch?v=BK1NUq82CDc&t=1129;tracer: Showcase video & VRSmith vs catstealer DOC match
 Hideout/Watchtower;Hideout trashing Estates would gain you Curses which you may trash with Watchtower in hand. On top of that, Hideout also is a handsize-decreasing Village, nice for playing Watchtower afterwards.;Weak Synergy;;
+Highway/Poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Weak Synergy;;
 Horse/Monkey;With Monkey around, gaining Horses with {Horse} will usually be much less attractive.;Counter;;
 Horse/Procession;Horses are insane Procession targets. Whatever you do, using {Horse} to stuff Horses and Processions into the deck as soon as possible is usually a winning move.;Combo;;
 Hunter/Patron;Minor reveal synergy - revealing Patrons from your deck generates Coffers, and when revealing multiple, you can even discard them and reveal them again.;Weak Synergy;;
@@ -342,6 +350,7 @@ Infirmary/Way of the Sheep;When overpaying for and playing Infirmary, you can pl
 Infirmary/Way of the Squirrel;When overpaying for and playing Infirmary, you can play it as Way of the Squirrel, functioning as a $3-cost Farrier with doubled overpay benefits.;Synergy;;
 Innovation/Joust;Once you have Innovation, sometimes going for Province before Joust becomes viable.;Weak Synergy;;
 Innovation/Tactician;Being able to play your first Tacticians after having played Treasures is strong.;Weak Synergy;;
+Inventor/Poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards. This works best with Village support.;Weak Synergy;;
 Ironworks/Island;Gaining Islands with Ironworks is a great way to cantrip your Ironworks while gaining Islands, although you maybe shouldn't prioritize this.;Weak Synergy;;
 Ironworks/Mill;Gaining Mills with Ironworks is a great way to cantrip your Ironworks while gaining Mills.;Weak Synergy;;
 Ironworks/Procession;With a $5 cost draw card, there is an autopile you can set up by Procession/Procession/Ironworks/draw card.;Combo;https://www.youtube.com/watch?v=3H3Bdbi7xYI;tracer: Showcase video
@@ -359,6 +368,7 @@ Landing Party/Launch;You get to play Treasures to topdeck the Landing Parties, a
 Landing Party/Patient;[Only if Patient is on a Treasure] - By setting aside a Patient Treasure, you can ensure that you topdeck Landing Parties at the beginning of the next turn.;Synergy;;
 Landing Party/Reap;By buying Reap, you can ensure that you topdeck Landing Parties at the beginning of the next turn.;Synergy;;
 Landing Party/Villa;You get to play Treasures to topdeck the Landing Parties, and can then buy Villa to return to your Action phase and possibly play them.;Synergy;;
+Launch/Hermit;"Launching after having played a Hermit lets you gain Madman rather easily, as you exchange Hermits after *any* buy phase; if you don't buy any cards before Launching, you are set.";Combo;;
 Launch/Leprechaun;Launch can help you set up the 7-card-requirement for Leprechaun by putting a few Treasures in play. Also, with Launch, the first Gold you play essentially becomes a Cantrip.;Synergy;;
 League of Shopkeepers/Underling;Underlings can quickly rack up Favors, becoming a cantrip after just 5 plays, and a Market-Village after 10 plays.;Synergy;https://youtu.be/urL8FU_7K_g;Fabi: Daily playthrough
 Leprechaun/Sheepdog;Playing Sheepdog by reacting to the Gold gain can sometimes help hit the 7 card requirement (but also mess it up, so be careful and only react the other ones to the wish gain).;Weak Synergy;;
@@ -501,6 +511,8 @@ Sheepdog/Way of the Rat;Reacting Sheepdogs with Way of the Rat allows you to gai
 Sheepdog/Way of the Sheep;Reacting Sheepdogs with Way of the Sheep allows you to generate extra $ in your buy phase even if you otherwise didn't have the Actions to play them.;Synergy;;
 Sheepdog/Way of the Squirrel;Reacting Sheepdogs with Way of the Squirrel allows you to generate extra $ in your buy phase even if you otherwise didn't have the Actions to play them.;Synergy;;
 Shepherd/Way of the Frog;Triggering a shuffle full of green and then topdecking excess Shepherds via Frog can feel great! Just watch out for those discard attacks.;Weak Synergy;https://youtu.be/Q2l01TcnMxM;Fabi: Daily playthrough
+Sinister Plot/Crypt;Sinister Plot may allow you to hit $5 early on and then soon after set up a nice Crypt stash-away.;Weak Synergy;;
+Sinister Plot/Merchant Guild;With Village support, Sinister Plot may allow you to set up a strong turn on which you may play lots of Merchant Guilds for a heap of coffers.;Weak Synergy;;
 Siren/Bauble;Having played a Bauble for the topdecking option, you can topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
 Siren/Royal Seal;Having played a Royal Seal, you can topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
 Siren/Sleigh;With Sleigh in hand, you can topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
@@ -531,6 +543,7 @@ Village Green/Way of the Mole;Discarding a Village Green with Way of the Mole al
 Warrior/Trail;Having a Trail trashed from the top of your deck will allow you to draw a card.;Counter;;
 Way of the Turtle/Werewolf;You can play Werewolf as Way of the Turtle in your Night phase to set it aside for the next turn without needing to spend an Action.;Weak Synergy;;
 Way of the Turtle/Wizards;Playing Conjurer as Way of the Turtle will make you unable to play it normally again (as Duration cards that leave play will cease to function on future turns).;Nombo;;
+Weaver/Night Watchman;Sometimes, this can enable a rush as Weavers can gain more Night Watchmen to your hand. Look for cost reduction (like Canal or Flourishing Trade) or cheap Victory cards to go along with it, otherwise it's usually not that impressive.;Weak Synergy;;
 Weaver/Rebuild;Clearing your deck of green can sometimes enable you to discard lots of Weavers, gaining lots of cards in the process.;Weak Synergy;;
 Weaver/Way of the Mole;Discarding a Weaver with Way of the Mole allows you to play it either for its usual effects, or as another Mole, allowing you to draw 6 cards in total, and giving you an extra Action.;Combo;https://www.youtube.com/watch?v=r7SIq4upuFg;JNails: League match
 band_of_nomads/siren;If you gain a Siren and somehow trigger a shuffle (e.g. on t2) by drawing a card using Band of Nomads, you are no longer required to trash an Action card for the Siren to stay in your deck.;Weak Synergy;;

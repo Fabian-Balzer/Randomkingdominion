@@ -18,6 +18,8 @@ from .config import KingdomDisplayConfig
 if TYPE_CHECKING:
     from ....kingdom import Kingdom
 
+CAMPAIGN_EFFECT_TYPES = {"Stamp", "Twist", "Setup Effect"}
+
 
 def save_temporary_kingdom_plot(k: "Kingdom", fc="none", fc_ax=DOM_BEIGE) -> Path:
     """Save the kingdom qualities plot temporarily and return the path."""
@@ -111,10 +113,12 @@ def annotate_single_crucial_cso(
     ax.add_artist(ab)
     if len(stamps_traits) == 0:
         return
+    # The Mouse card's cutout is wider than the Trait and effect icons
+    text_dx = 0.034 if cso_key == "way_of_the_mouse" else 0.028
     for i, stamp_or_trait in enumerate(stamps_traits):
         s = ALL_CSOS.loc[stamp_or_trait]
         ax.text(
-            position[0] + 0.028,
+            position[0] + text_dx,
             position[1] - 0.27 + i * 0.07,
             "  " + s["Name"],  # type: ignore
             ha="left",
@@ -127,7 +131,9 @@ def annotate_single_crucial_cso(
                 "linewidth": 2,
             },
         )
-        if "Trait" in s["Types"]:
+        # Campaign effects come with small icons; card art (Traits, Way of the
+        # Mouse and the Mouse card) needs a square cutout to fit the icon slot.
+        if not CAMPAIGN_EFFECT_TYPES.intersection(s["Types"]):  # type: ignore
             t_icon = get_square_cutout(stamp_or_trait)
             t_pos = position[0] + 0.005, position[1] - 0.231 + i * 0.07
             ab = AnnotationBbox(
@@ -227,6 +233,10 @@ def annotate_cards_landscapes(ax: Axes, k: "Kingdom", config: KingdomDisplayConf
     crucial_cards = sanitize_cso_list(crucial_cards, sort=False)
     for i, cso in enumerate(crucial_cards):
         stamps_traits = k.get_effects_on(cso) + k.get_traits_on(cso)
+        if cso == k.mouse_card:
+            stamps_traits.append("way_of_the_mouse")
+        elif cso == "way_of_the_mouse" and k.mouse_card != "":
+            stamps_traits.append(k.mouse_card)
         annotate_single_crucial_cso(
             ax,
             cso,

@@ -1,3 +1,899 @@
+- campaign_effects:
+  - action_way
+  - delayed_joy
+  - two_for_one
+  cards:
+  - camel_train
+  - carpenter
+  - city
+  - druid
+  - guard_dog
+  - quartermaster
+  - royal_carriage
+  - tracker
+  - treasurer
+  - vineyard
+  druid_boons:
+  - the_earths_gift
+  - the_moons_gift
+  - the_suns_gift
+  expansions:
+  - Adventures
+  - Alchemy
+  - Allies
+  - Cornucopia & Guilds, 2E
+  - Hinterlands, 2E
+  - Menagerie
+  - Nocturne
+  - Plunder
+  - Prosperity, 2E
+  - Renaissance
+  idx: 28173586858690188631955851802783466862
+  is_campaign: true
+  landscapes:
+  - invest
+  - way_of_the_mouse
+  mouse_card: infirmary
+  name: '2026-12-20'
+  notes:
+    crucial_cards:
+    - Druid
+    - Way of the Mouse
+    - Carpenter
+    - Vineyard
+    ending:
+    - Druid
+    - Vineyard
+    - Carpenter
+    link: https://youtu.be/sW_qoKzrau0
+    name: Double Druid Carpentry
+    openings:
+    - grade: B
+      t1: Invest in Quartermaster, or Carpenter, or Druid
+      t1_csos:
+      - Invest
+      - Quartermaster
+      t2: Druid
+      t2_csos:
+      - Druid
+      - druid
+      type: 4/3|3/4
+    - grade: B
+      t1: Quartermaster, or Druid/Tracker, or Treasurer
+      t1_csos:
+      - quartermaster
+      t2: Tracker
+      t2_csos:
+      - tracker
+      type: 5/2|2/5
+    points:
+    - 65
+    - 10
+    subtitle: Click, Click, Click, Boom
+    turns:
+    - 12
+    - 11
+  stamps_and_effects:
+  - - action_way
+    - way_of_the_mouse
+  - - two_for_one
+    - druid
+- cards:
+  - bridge
+  - butcher
+  - crown
+  - crucible
+  - duplicate
+  - forager
+  - herald
+  - secret_cave
+  - squire
+  - upgrade
+  expansions:
+  - Adventures
+  - Cornucopia & Guilds, 2E
+  - Dark Ages
+  - Empires
+  - Intrigue, 2E
+  - Menagerie
+  - Nocturne
+  - Plunder
+  - Rising Sun
+  idx: 92015561284177125234743910653307642069
+  landscapes:
+  - banish
+  - sea_trade
+  name: '2026-12-19'
+  notes:
+    crucial_cards:
+    - crown
+    - magic_lamp
+    - bridge
+    - herald
+    ending:
+    - Province
+    link: https://youtu.be/22vmAQvlJTQ
+    name: Heralding Bridges
+    openings:
+    - grade: B
+      t1: Banish with Hovel, else Bridge
+      t1_csos:
+      - banish
+      t2: Forager
+      t2_csos:
+      - forager
+      type: 4/3|3/4
+    - grade: B
+      t1: Upgrade, or Butcher
+      t1_csos:
+      - upgrade
+      t2: Squire, or skip turn
+      t2_csos:
+      - squire
+      type: 5/2|2/5
+    points:
+    - 54
+    - -1
+    subtitle: Finding A Funny Ending Score
+    turns:
+    - 10
+    - 9
+  use_shelters: true
+- cards:
+  - animal_fair
+  - cardinal
+  - catacombs
+  - destrier
+  - displace
+  - kiln
+  - moneylender
+  - sheepdog
+  - village_green
+  - wayfarer
+  expansions:
+  - Base, 2E
+  - Dark Ages
+  - Menagerie
+  idx: 45225674679545348967156762322792868228
+  landscapes:
+  - pursue
+  - toil
+  name: '2026-12-18'
+- cards:
+  - carpenter
+  - charlatan
+  - grand_market
+  - hoard
+  - rabble
+  - royal_galley
+  - tiara
+  - vault
+  - war_chest
+  - watchtower
+  expansions:
+  - Allies
+  - Prosperity, 2E
+  idx: 48747621685732298013849913964769910355
+  name: '2026-12-17'
+  notes:
+    crucial_cards: []
+    ending: []
+    link: ''
+    name: ''
+    openings:
+    - grade: ''
+      t1: ''
+      t1_csos: []
+      t2: ''
+      t2_csos: []
+      type: 4/3|3/4
+    - grade: ''
+      t1: ''
+      t1_csos: []
+      t2: ''
+      t2_csos: []
+      type: 5/2|2/5
+    points: []
+    subtitle: ''
+    turns: []
+  use_colonies: true
+- cards:
+  - buried_treasure
+  - crew
+  - enlarge
+  - harbor_village
+  - mapmaker
+  - quartermaster
+  - rope
+  - scrying_pool
+  - shaman
+  - silver_mine
+  expansions:
+  - Alchemy
+  - Plunder
+  idx: 56718882499955372462941303830531855915
+  landscapes:
+  - fated
+  - tireless
+  name: '2026-12-16'
+  notes:
+    crucial_cards:
+    - Shaman
+    - Mapmaker
+    - Enlarge
+    - Silver Mine
+    ending:
+    - Province
+    - Mapmaker
+    link: https://youtu.be/5BW5niVTHZk
+    name: Enlarged ShaMapmaking
+    openings:
+    - grade: B
+      t1: Rope
+      t1_csos:
+      - rope
+      t2: Shaman, or Silver
+      t2_csos:
+      - shaman
+      type: 4/3|3/4
+    - grade: A-
+      t1: Enlarge, or Quartermaster, or Silver Mine
+      t1_csos:
+      - enlarge
+      t2: Shaman
+      t2_csos:
+      - shaman
+      type: 5/2|2/5
+    points:
+    - 30
+    - 12
+    subtitle: Clean Victory In A Tricky Kingdom
+    turns:
+    - 12
+    - 11
+  traits:
+  - - fated
+    - buried_treasure
+  - - tireless
+    - shaman
+- cards:
+  - blockade
+  - cutpurse
+  - haven
+  - island
+  - lookout
+  - merchant_ship
+  - sea_witch
+  - treasure_map
+  - warehouse
+  - wharf
+  expansions:
+  - Seaside, 2E
+  idx: 157088369551266863521917337204364796632
+  name: '2026-12-15'
+- cards:
+  - band_of_misfits
+  - catacombs
+  - counterfeit
+  - gardens
+  - hermit
+  - mystic
+  - sage
+  - sentry
+  - squire
+  - vagrant
+  expansions:
+  - Base, 2E
+  - Dark Ages
+  idx: 275677921702724542453323985797069498287
+  name: '2026-12-14'
+  use_shelters: true
+- campaign_effects:
+  - replace_copper
+  - replace_estate
+  - victorified
+  cards:
+  - clashes
+  - daimyo
+  - gatekeeper
+  - gold_mine
+  - guard_dog
+  - importer
+  - inn
+  - mill
+  - odysseys
+  - pawn
+  expansions:
+  - Allies
+  - Empires
+  - Hinterlands, 2E
+  - Intrigue, 2E
+  - Menagerie
+  - Renaissance
+  - Rising Sun
+  idx: 3474490501863682550533985040958952881
+  is_campaign: true
+  landscapes:
+  - crafters_guild
+  - fair
+  - fountain
+  name: '2026-12-13'
+  notes:
+    crucial_cards:
+    - Sibyl
+    - Inn
+    - Daimyo
+    - Guard Dog
+    ending:
+    - Daimyo
+    - Guard Dog
+    - Inn
+    link: https://youtu.be/DOtlVqZef2U
+    name: Inn-porting Victory
+    points:
+    - 33
+    - 9
+    subtitle: Crazy One To Start Off The Sunday
+    turns:
+    - 9
+    - 8
+  stamps_and_effects:
+  - - replace_copper
+    - inn
+  - - replace_estate
+    - sibyl
+  - - victorified
+    - inn
+- cards:
+  - alley
+  - broker
+  - crucible
+  - familiar
+  - graverobber
+  - rats
+  - royal_blacksmith
+  - salvager
+  - smithy
+  - tunnel
+  expansions:
+  - Alchemy
+  - Allies
+  - Base, 2E
+  - Dark Ages
+  - Empires
+  - Hinterlands, 2E
+  - Menagerie
+  - Plunder
+  - Rising Sun
+  - Seaside, 2E
+  idx: 302076612060003837591473433915764349107
+  landscapes:
+  - conquest
+  - market_towns
+  - way_of_the_ox
+  name: '2026-12-12'
+  notes:
+    crucial_cards:
+    - Rats
+    - Salvager
+    - Royal Blacksmith
+    - Way of the Ox
+    ending:
+    - Province
+    link: https://youtu.be/wE4FEbm0TW4
+    name: Tunnel of Rats
+    openings:
+    - grade: B-
+      t1: Rats
+      t1_csos:
+      - rats
+      t2: Silver
+      t2_csos:
+      - silver
+      type: 4/3|3/4
+    - grade: D+
+      t1: Rats? Or Broker
+      t1_csos:
+      - rats
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
+      type: 5/2|2/5
+    points:
+    - 44
+    - 6
+    subtitle: Really Fun Maneuvering
+    turns:
+    - 13
+    - 12
+  use_shelters: true
+- cards:
+  - buried_treasure
+  - cabin_boy
+  - cutthroat
+  - kiln
+  - mastermind
+  - old_witch
+  - scrap
+  - shaman
+  - spices
+  - treasurer
+  expansions:
+  - Menagerie
+  - Plunder
+  - Renaissance
+  idx: 264084242062752044180799595416834373581
+  landscapes:
+  - reckless
+  - toil
+  name: '2026-12-11'
+  traits:
+  - - reckless
+    - treasurer
+- cards:
+  - capital_city
+  - flagship
+  - frigate
+  - hunter
+  - importer
+  - mining_road
+  - secluded_shrine
+  - skirmisher
+  - trickster
+  - wizards
+  expansions:
+  - Allies
+  - Plunder
+  idx: 299373118088880739759141174725756658517
+  landscapes:
+  - cave_dwellers
+  - maelstrom
+  name: '2026-12-10'
+- cards:
+  - beggar
+  - catacombs
+  - fortress
+  - hideout
+  - patron
+  - priest
+  - sage
+  - squire
+  - villain
+  - wandering_minstrel
+  expansions:
+  - Dark Ages
+  - Renaissance
+  idx: 81505823931532470065861370131659336307
+  landscapes:
+  - barracks
+  - cathedral
+  name: '2026-12-09'
+  notes:
+    crucial_cards:
+    - Cathedral
+    - Priest
+    - Fortress
+    - Squire
+    ending:
+    - Province
+    link: https://youtu.be/_PFQHdtMOs8
+    name: Priest's Cathedral
+    openings:
+    - grade: B+
+      t1: Cathedral
+      t1_csos:
+      - cathedral
+      t2: Trash Estate, Silver
+      t2_csos:
+      - estate
+      - silver
+      type: 4/3
+    - grade: A-
+      t1: Cathedral
+      t1_csos:
+      - cathedral
+      t2: Trash Estate, Priest, or Patron
+      t2_csos:
+      - estate
+      - priest
+      type: 3/4
+    - grade: B-
+      t1: Cathedral
+      t1_csos:
+      - cathedral
+      t2: Trash Estate, Squire
+      t2_csos:
+      - estate
+      - squire
+      type: 5/2
+    - grade: C-
+      t1: Squire, or nothing
+      t1_csos:
+      - squire
+      t2: Cathedral
+      t2_csos:
+      - cathedral
+      type: 2/5
+    points:
+    - 37
+    - 22
+    subtitle: Some Awkward Turns In A Powerful Kingdom
+    turns:
+    - 15
+    - 14
+- cards:
+  - band_of_misfits
+  - catacombs
+  - feodum
+  - fortress
+  - junk_dealer
+  - marauder
+  - market_square
+  - poor_house
+  - sage
+  - wandering_minstrel
+  expansions:
+  - Dark Ages
+  idx: 16358209524660340098078080809571092749
+  name: '2026-12-08'
+  notes:
+    crucial_cards:
+    - Band of Misfits
+    - Catacombs
+    - Wandering Minstrel
+    - Junk Dealer
+    ending:
+    - Province
+    - Duchy
+    link: https://youtu.be/Mecdwys-xZk
+    name: Band of Minstrels
+    openings:
+    - grade: C
+      t1: Silver
+      t1_csos:
+      - silver
+      t2: Sage, or Silver
+      t2_csos:
+      - Sage
+      type: 4/3|3/4
+    - grade: B+
+      t1: Junk Dealer
+      t1_csos:
+      - junk_dealer
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
+      type: 5/2|2/5
+    points:
+    - 38
+    - 37
+    subtitle: AI Playing Well Leads To A Clutch Endgame
+    turns:
+    - 14
+    - 13
+  use_shelters: true
+- cards:
+  - alchemist
+  - festival
+  - harbinger
+  - herbalist
+  - laboratory
+  - moneylender
+  - philosophers_stone
+  - sentry
+  - university
+  - vassal
+  expansions:
+  - Alchemy
+  - Base, 2E
+  idx: 324484245179580563422675763966209452244
+  name: '2026-12-07'
+  notes:
+    crucial_cards:
+    - Sentry
+    - Vassal
+    - University
+    - Laboratory
+    ending:
+    - Festival
+    - Laboratory
+    - Vassal
+    link: https://youtu.be/eyt3ud8dd_A
+    name: Vassal Studies
+    openings:
+    - grade: C
+      t1: Moneylender
+      t1_csos:
+      - moneylender
+      t2: Silver
+      t2_csos:
+      - silver
+      type: 4/3|3/4
+    - grade: B+
+      t1: Sentry
+      t1_csos:
+      - sentry
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
+      type: 5/2|2/5
+    points:
+    - 13
+    - 9
+    subtitle: Building A Pretty Basic Engine
+    turns:
+    - 13
+    - 12
+- campaign_effects:
+  - double_pile
+  - incoming
+  - plus_buy
+  cards:
+  - cutthroat
+  - encampment/plunder
+  - experiment
+  - forts
+  - highwayman
+  - poor_house
+  - remake
+  - royal_galley
+  - sack_of_loot
+  - storyteller
+  expansions:
+  - Adventures
+  - Allies
+  - Cornucopia & Guilds, 2E
+  - Dark Ages
+  - Empires
+  - Menagerie
+  - Plunder
+  - Renaissance
+  idx: 100054614383584330956858942672806793523
+  is_campaign: true
+  landscapes:
+  - alliance
+  - maelstrom
+  name: '2026-12-06'
+  notes:
+    crucial_cards:
+    - Storyteller
+    - Sack of Loot
+    - Remake
+    - Experiment
+    ending:
+    - Estate
+    - Encampment
+    - Poor House
+    link: https://youtu.be/9U9AqGFe17E
+    name: Sack of Stories
+    openings:
+    - grade: A-
+      t1: Buy and topdeck Remake
+      t1_csos:
+      - remake
+      t2: Remake Estate -> Experiments, Estate->Silver or Copper->PH, buy Encampment
+      t2_csos:
+      - remake
+      - estate
+      - experiment
+      - copper
+      - poor_house
+      - encampment
+      type: 4/3
+    - grade: B-
+      t1: Buy Silver
+      t1_csos:
+      - silver
+      t2: Buy Highwayman
+      t2_csos:
+      - highwayman
+      type: 3/4
+    - grade: B+
+      t1: Remake
+      t1_csos:
+      - remake
+      t2: Remake Estate -> Experiments, Estate->Silver, buy Encampment if possible
+      t2_csos:
+      - remake
+      - estate
+      - experiment
+      - estate
+      - silver
+      - encampment
+      type: 5/2
+    - grade: D
+      t1: Buy Encampment
+      t1_csos:
+      - encampment
+      t2: Leave Encampment unplayed, buy and topdeck Remake
+      t2_csos:
+      - remake
+      type: 2/5
+    points:
+    - 18
+    - 0
+    subtitle: Playing A Fun Treasure-Heavy Deck
+    turns:
+    - 10
+    - 9
+  stamps_and_effects:
+  - - double_pile
+    - royal_galley
+  - - plus_buy
+    - royal_galley
+- cards:
+  - feodum
+  - fisherman
+  - groundskeeper
+  - haggler
+  - harbinger
+  - importer
+  - market_square
+  - river_shrine
+  - stockpile
+  - tide_pools
+  expansions:
+  - Allies
+  - Base, 2E
+  - Dark Ages
+  - Empires
+  - Hinterlands, 2E
+  - Menagerie
+  - Rising Sun
+  - Seaside, 2E
+  idx: 241361492905321718601243364616168563779
+  landscapes:
+  - coastal_haven
+  - delve
+  - good_harvest
+  - way_of_the_chameleon
+  name: '2026-12-05'
+  notes:
+    crucial_cards:
+    - River Shrine
+    - Good Harvest
+    - Groundskeeper
+    - Fisherman
+    ending:
+    - Estate
+    - Groundskeeper
+    - Fisherman
+    link: https://youtu.be/Um7WyP8-QFQ
+    name: River Keepers
+    openings:
+    - grade: B
+      t1: River Shrine
+      t1_csos:
+      - river_shrine
+      t2: Stockpile, set aside two Estates
+      t2_csos:
+      - stockpile
+      - coastal_haven
+      - estate
+      - estate
+      type: 4/3
+    - grade: B
+      t1: Stockpile
+      t1_csos:
+      - stockpile
+      t2: River Shrine, set aside Estate
+      t2_csos:
+      - river_shrine
+      - coastal_haven
+      - estate
+      type: 3/4
+    - grade: C
+      t1: River Shrine, set aside Copper
+      t1_csos:
+      - river_shrine
+      - coastal_haven
+      - copper
+      t2: Stockpile, set aside two Estates
+      t2_csos:
+      - stockpile
+      - coastal_haven
+      - estate
+      - estate
+      type: 5/2
+    - grade: D
+      t1: Skip turn
+      t1_csos:
+      - tragic_hero
+      t2: River Shrine, set aside Copper
+      t2_csos:
+      - river_shrine
+      - coastal_haven
+      - copper
+      type: 2/5
+    points:
+    - 50
+    - 12
+    subtitle: Certainly An Interesting One
+    turns:
+    - 12
+    - 11
+- cards:
+  - band_of_misfits
+  - conclave
+  - courtier
+  - graverobber
+  - leprechaun
+  - pixie
+  - procession
+  - sacred_grove
+  - sage
+  - vampire
+  expansions:
+  - Dark Ages
+  - Intrigue, 2E
+  - Nocturne
+  idx: 124134703447196328578228482229296666580
+  name: '2026-12-04'
+  use_shelters: true
+- cards:
+  - flag_bearer
+  - forager
+  - hunting_grounds
+  - knights
+  - pillage
+  - poor_house
+  - research
+  - spices
+  - vagrant
+  - wandering_minstrel
+  expansions:
+  - Dark Ages
+  - Renaissance
+  idx: 178651361799217504352699636989596569954
+  landscapes:
+  - academy
+  - guildhall
+  name: '2026-12-03'
+  notes:
+    crucial_cards:
+    - Flag
+    - Spices
+    - Academy
+    - Hunting Grounds
+    ending:
+    - Estate
+    - Hunting Grounds
+    - Spices
+    link: https://youtu.be/vWmw7lUvOzM
+    name: Spice Bearer
+    openings:
+    - grade: B
+      t1: Research, or Flag Bearer on 3/4
+      t1_csos:
+      - research
+      t2: Forager
+      t2_csos:
+      - forager
+      type: 4/3|3/4
+    - grade: C
+      t1: Spices, or Academy
+      t1_csos:
+      - spices
+      t2: Forager, or Vagrant
+      t2_csos:
+      - forager
+      type: 5/2
+    - grade: C
+      t1: Vagrant
+      t1_csos:
+      - vagrant
+      t2: Academy, or Spices, or Research
+      t2_csos:
+      - academy
+      type: 5/2|2/5
+    points:
+    - 26
+    - 6
+    subtitle: Cruising Through Due To A Generous AI
+    turns:
+    - 13
+    - 12
+  use_shelters: true
 - cards:
   - bazaar
   - fishing_village
@@ -743,6 +1639,50 @@
     - 13
     - 12
   use_colonies: true
+- cards:
+  - advisor
+  - forager
+  - grotto
+  - kings_cache
+  - pillage
+  - quartermaster
+  - sack_of_loot
+  - secluded_shrine
+  - stonemason
+  - vagrant
+  expansions:
+  - Cornucopia & Guilds, 2E
+  - Dark Ages
+  - Plunder
+  idx: 229199521195269029287985628740191020129
+  landscapes:
+  - hasty
+  - shy
+  name: '2026-11-13'
+  traits:
+  - - hasty
+    - secluded_shrine
+  - - shy
+    - vagrant
+- cards:
+  - caravan_guard
+  - coin_of_the_realm
+  - distant_lands
+  - guide
+  - kings_cache
+  - ranger
+  - rope
+  - swamp_hag
+  - treasure_trove
+  - wealthy_village
+  expansions:
+  - Adventures
+  - Plunder
+  idx: 233278644953128743990093686294701200509
+  landscapes:
+  - pilgrimage
+  - training
+  name: '2026-11-12'
 - cards:
   - cobbler
   - ghost_town
