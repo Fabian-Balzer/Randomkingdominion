@@ -564,3 +564,11 @@ sailor/siren;If you gain a Siren and use Sailor to play the Siren, Siren no long
 siren/trappers_lodge;If you gain a Siren and topdeck it using Trapper's Lodge, you don't need to trash an Action card in order for it to stay in your deck.;Weak Synergy;;
 siren/travelling_fair;If you gain a Siren and topdeck it using Travelling Fair, you don't need to trash an Action card in order for it to stay in your deck.;Weak Synergy;;
 siren/way_of_the_seal;If you gain a Siren and topdeck it using Way of the Seal, you don't need to trash an Action card in order for it to stay in your deck.;Weak Synergy;;
+Cobbler/Scribe;Gaining a card at the beginning of your turn immediately triggers Scribes' conditional +Card, turning them into strong Laboratories you can gain to hand.;Synergy;;
+Cairn/Procession;Drawing extra cards after trashing your Actions can enable powerful chains.;Weak Synergy;;
+Witch's Apprentice/Duration Attack;Both Witch's Apprentice and Witch's Tower mildly benefit from having {Duration Attack} in play at the start of your turn.;Weak Synergy;;
+Witch's Apprentice/Clerk;Both Witch's Apprentice and Witch's Tower mildly benefit from playing Clerk at the start of your turn.;Weak Synergy;;
+Cairn/Survey;With Cairn, you'll draw an extra card for each Survey played, enabling this to be a monolithic rush.;Rush;;
+Lurker/Lab Rats;You can trash Lab Rats from the supply to instantly play it (which also pseudo-gains it), turning Lurker into a flexible Laboratory variant. However, be careful not to over-Rats.;Synergy;;
+Lurker/Survey;You can play Survey and then gain it back from the trash via Lurker, which turns Survey into Laboratory in terms of draw/deck size. Also, if there are no Surveys in the trash and you are likely to gain a Victory card this turn, you can Lurk one into the trash to gain it for free later.;Synergy;;
+Lab Rats/Cathedral;Trashing Lab Rats at the start of your turn allows you to play them non-terminally, and with a few of them in deck get a chain going. Just be careful to leave a bit of junk in your deck.;Combo;;

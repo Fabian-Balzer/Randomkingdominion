@@ -4,7 +4,7 @@ from ...constants import ALL_CSOS, PATH_CARD_INFO
 from ...cso_frame_utils import listlike_contains
 from ...logger import LOGGER
 from .. import get_cso_name, sanitize_cso_name
-from .constants import ALL_LOOT_GIVERS
+from .constants import ALL_DURATION_ATTACKS, ALL_LOOT_GIVERS
 
 
 def _set_up_replacements_for_combos(
@@ -78,6 +78,9 @@ def _set_up_replacements_for_combos(
 
 def set_up_all_replacements(df: pd.DataFrame, verbose: bool = False) -> pd.DataFrame:
     df = _set_up_replacements_for_combos(df, "Loot", ALL_LOOT_GIVERS, verbose)
+    df = _set_up_replacements_for_combos(
+        df, "Duration Attack", ALL_DURATION_ATTACKS, verbose
+    )
     shadows = ALL_CSOS[listlike_contains(ALL_CSOS["Types"], "Shadow")].index.tolist()
     df = _set_up_replacements_for_combos(df, "Shadow", shadows, verbose)
     horse_gainers = ALL_CSOS[

@@ -1,0 +1,28 @@
+# Thumbnail config for scripts/create_preview_thumbnail.py
+picture_dir: other/youtube/one_shots/Arcana previews # relative to static/
+output: arcana_previews_day1_thumbnail.png # saved in picture_dir
+title: "Dominion - Arcana: Previews Day 1"
+# title_fontsize: 28 # optional; by default as large as fits, at most 28
+subtitle: New Expansion Excitement (plus 2 Fakes, 1 Preview)
+color: "#9FD3E0" # title boxes; light teal, after the banner on the box art
+box_art: arcana.jpg
+banner: New Expansion!
+
+# The illustrations shown, row by row
+rows:
+  - [Lab Rats, Scribe, Witch's Apprentice]
+  - [Cairn, Expertise]
+
+# Pixel boxes [left, upper, right, lower] of the illustrations in the
+# screenshots; kind (card or project) sets the colour of the name tag.
+art_crops:
+  Lab Rats: { file: A_MON_1.PNG, box: [147, 50, 350, 196] }
+  Scribe: { file: A_MON_1.PNG, box: [400, 50, 603, 196] }
+  Survey: { file: A_MON_1.PNG, box: [22, 432, 226, 578] }
+  Settlement: { file: A_MON_1.PNG, box: [276, 432, 482, 578] }
+  Witch's Apprentice: { file: A_MON_1.PNG, box: [526, 432, 730, 578] }
+  Witch's Tower: { file: A_MON_2.PNG, box: [22, 52, 242, 200] }
+  Herb Garden: { file: A_MON_2.PNG, box: [282, 52, 500, 200] }
+  Cairn: { file: A_MON_3.PNG, box: [48, 42, 318, 168], kind: project }
+  Expertise: { file: A_MON_3.PNG, box: [420, 42, 690, 168], kind: project }
+  Geology: { file: A_MON_3.PNG, box: [234, 276, 504, 402], kind: project }

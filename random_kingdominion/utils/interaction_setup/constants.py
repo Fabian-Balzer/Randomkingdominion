@@ -1,7 +1,7 @@
 import numpy as np
 
 from ...constants import ALL_CSOS
-from ...cso_frame_utils import listlike_contains
+from ...cso_series_utils import listlike_contains, listlike_contains_all
 
 # First, define specific card types
 CAN_PLAY_CARD_ON_GAIN = "Innovation, City-State, Rush, Spell Scroll, Gondola".split(
@@ -68,6 +68,9 @@ ALL_TRAITS = ALL_CSOS[ALL_CSOS["IsTrait"]]["Name"].tolist()
 ALL_LOOTS = ALL_CSOS[listlike_contains(ALL_CSOS["Types"], "Loot")]["Name"].tolist()
 ALL_LOOT_GIVERS = ALL_CSOS[
     listlike_contains(ALL_CSOS["gain_types"], "Loot")
+].index.tolist()
+ALL_DURATION_ATTACKS = ALL_CSOS[
+    listlike_contains_all(ALL_CSOS["Types"], ["Duration", "Attack"])
 ].index.tolist()
 
 KNIGHTS = ALL_CSOS[listlike_contains(ALL_CSOS["Types"], "Knight")]["Name"].tolist()

@@ -836,7 +836,8 @@ def test_share_summary_has_plain_labels_and_a_bounded_name() -> None:
     summary = share_image._get_share_summary(run_state, "  " + "x" * 50 + " ")
 
     # The font has no emoji and no middle dot
-    assert summary.settings == "Hard | Random | 16 expansions"
+    num_exps = len(QUIZ_DEFAULT_EXPANSIONS)
+    assert summary.settings == f"Hard | Random | {num_exps} expansions"
     assert summary.title == "2 Kingdom Run"
     assert summary.player_name == "x" * MAX_PLAYER_NAME_LENGTH
     assert summary.total_score == 15

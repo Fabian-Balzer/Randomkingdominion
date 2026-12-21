@@ -2,7 +2,6 @@
 
 from typing import Sequence
 
-import numpy as np
 import pandas as pd
 
 
@@ -47,7 +46,35 @@ def listlike_contains_any(series: pd.Series, value_list: Sequence) -> pd.Series:
         >>> series.list.contains_any(["Bread", "Nothing"])
     This would return pd.Series([True, True]).
     """
-    return series.apply(lambda entries: np.intersect1d(entries, value_list).size > 0)
+    # A set instead of np.intersect1d, which took ~19 ms instead of ~0.5 ms on
+    # ALL_CSOS.Types; the entries have to be list-likes, not single strings
+    values = set(value_list)
+    return series.apply(lambda entries: not values.isdisjoint(entries)).astype(bool)
+
+
+def listlike_contains_all(series: pd.Series, value_list: Sequence) -> pd.Series:
+    """Check whether the list values of the column contain all values in value_list.
+
+    Parameters
+    ----------
+    value_list : Same type as the entries of the list
+        The values to check for
+
+    Returns
+    -------
+    pd.Series
+        A boolean Series
+
+    Examples
+    --------
+        >>> series = pd.Series([["Butter", "Bread"], ["Butter", "Nothing"]])
+        >>> listlike_contains_all(series, ["Bread", "Butter"]).tolist()
+        [True, False]
+    """
+    # A set instead of np.intersect1d, which drops repeated values (so ["Attack",
+    # "Attack"] never matched) and took ~19 ms instead of ~0.5 ms on ALL_CSOS.Types
+    values = set(value_list)
+    return series.apply(values.issubset).astype(bool)
 
 
 def listlike_is_empty(series: pd.Series) -> pd.Series:

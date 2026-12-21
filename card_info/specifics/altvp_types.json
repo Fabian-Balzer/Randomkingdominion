@@ -143,5 +143,7 @@
   "Victorified": ["Plain"],
   "Double VP Tokens": ["VP Chips"],
   "Plus 2 VP Tokens": ["VP Chips"],
-  "Plus 8 VP Tokens": ["VP Chips"]
+  "Plus 8 VP Tokens": ["VP Chips"],
+"Herb Garden": ["Plain"],
+"Witch's Apprentice": ["Plain", "Cursing"]
 }

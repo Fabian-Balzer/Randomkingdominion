@@ -36,10 +36,13 @@ Code to read the table data and save it as CSV
 
 import argparse
 
+import pandas as pd
+
 import random_kingdominion as rk
 from random_kingdominion.utils.data_setup import (
     add_image_paths,
     build_card_df,
+    find_new_wiki_cards,
     perform_full_yt_processing,
     read_wiki_card_list,
 )
@@ -56,7 +59,7 @@ def parse_args():
         "-w",
         type=str,
         default=None,
-        help="Path to a copy of the wiki's List of cards page saved in a browser (https://wiki.dominionstrategy.com/index.php/List_of_cards, 'Save page as', HTML only). Its card table is parsed and written to the raw data file; missing card images are listed, they have to be added by hand.",
+        help="Path to a copy of the wiki's List of cards page saved in a browser (https://wiki.dominionstrategy.com/index.php/List_of_cards, 'Save page as'). Cards that aren't in the raw data file yet are appended to it (existing rows stay as they are); missing card images are listed, they have to be added by hand.",
     )
     parser.add_argument(
         "--overwrite",
@@ -103,6 +106,25 @@ def parse_args():
     return parser.parse_args()
 
 
+def add_new_wiki_cards(html_path: str):
+    """Append the cards of the saved wiki page that aren't in the raw data file yet.
+    Only the new rows are written, so the existing ones stay byte for byte.
+    """
+    # As strings, so that the comparison doesn't depend on guessed column types
+    raw_df = pd.read_csv(rk.FPATH_RAW_DATA, sep=";", dtype=str)
+    new = find_new_wiki_cards(raw_df, read_wiki_card_list(html_path))
+    if new.empty:
+        rk.LOGGER.info("No new cards on the wiki.")
+        return
+    new = add_image_paths(new)
+    with open(rk.FPATH_RAW_DATA, "a", encoding="utf-8", newline="") as f:
+        new.to_csv(f, sep=";", index=False, header=False, lineterminator="\n")
+    rk.LOGGER.info(
+        f"Appended {len(new)} new cards to '{rk.FPATH_RAW_DATA}': "
+        f"{new['Name'].tolist()}"
+    )
+
+
 def main():
     """Main function to (re)build the data files in card_info from their sources.
     Without --overwrite, asks before replacing an existing file.
@@ -121,10 +143,7 @@ def main():
         return
     overwrite, verbose = args.overwrite, args.verbose
     if args.wiki_html:
-        df = add_image_paths(read_wiki_card_list(args.wiki_html))
-        rk.write_dataframe_to_file(
-            df, rk.FPATH_RAW_DATA, overwrite=overwrite, verbose=verbose
-        )
+        add_new_wiki_cards(args.wiki_html)
     if args.main_db:
         rk.write_dataframe_to_file(
             build_card_df(), rk.FPATH_CARD_DATA, overwrite=overwrite, verbose=verbose

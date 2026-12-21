@@ -42,7 +42,7 @@ def test_in_supply(df):
     """Creates a mask of all cards that are not kingdom cards.
     These things are:
         spirits, heirlooms, prizes, Spoils, Ruins, Shelters, Knights,
-        Mercenary, Bat, Wish, Horse,
+        Mercenary, Bat, Wish, Horse, Witch's Tower, Herb Garden,
         Travellers (except page and peasant), Zombies, Allies, Split Piles,
         Rotating split piles, Prophecies
     """
@@ -70,6 +70,8 @@ def test_in_supply(df):
         "Madman",
         "Teacher",
         "Champion",
+        "Witch's Tower",  # Start cards from Witch's Apprentice
+        "Herb Garden",
         "Estate",  # You could argue about the base cards, but this makes randomization easier.
         "Duchy",
         "Province",

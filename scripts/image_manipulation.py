@@ -52,8 +52,36 @@ def crop_recent_images(last_date: datetime):
             cropped_img.save(fpath)
 
 
+def shrink_images(folder: Path, card_height: int = 600, landscape_width: int = 800):
+    """Shrink the pictures in ``folder`` to the size of the other card pictures
+    (cards 375x600, landscapes 800x500; the wiki's full-size ones are 800x1280 and
+    1920x1200, about three times as large as files). The originals are kept as
+    ``*.old.jpg`` (gitignored); pictures that already have one, or that are small
+    enough, are skipped.
+    """
+    for fpath in sorted(folder.glob("*.jpg")):
+        old_path = fpath.with_suffix(".old.jpg")
+        if fpath.name.endswith(".old.jpg") or old_path.exists():
+            continue
+        img = Image.open(fpath)
+        width, height = img.size
+        if height > width:
+            scale = card_height / height
+        else:
+            scale = landscape_width / width
+        if scale >= 1:
+            continue
+        new_size = (round(width * scale), round(height * scale))
+        small = img.convert("RGB").resize(new_size, Image.Resampling.LANCZOS)
+        img.close()
+        fpath.rename(old_path)
+        small.save(fpath, quality=85)
+        rk.LOGGER.info(f"Shrunk '{fpath.name}' from {width}x{height} to {new_size}.")
+
+
 if __name__ == "__main__":
     # crop_recent_images(datetime(2024, 8, 11))
+    # shrink_images(rk.PATH_CARD_PICS / "Arcana")
 
     pass
 # %%

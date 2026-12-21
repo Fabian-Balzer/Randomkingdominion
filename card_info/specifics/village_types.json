@@ -144,5 +144,6 @@
   "Busy Busy": ["Single"],
   "Fast Track": ["On-gain"],
   "From the Throne": ["Single", "Throne"],
-  "10 Villagers": ["Villagers"]
+  "10 Villagers": ["Villagers"],
+"Settlement": ["Special", "Handsize-neutral"]
 }

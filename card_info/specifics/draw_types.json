@@ -213,5 +213,11 @@
   "Fast Track": ["Special"],
   "Landfill": ["On-trash"],
   "From the Throne": ["Special"],
-  "Typhoon": ["Special"]
+  "Typhoon": ["Special"],
+  "Cairn": ["Special"],
+"Expertise": ["Special"],
+"Lab Rats": ["Lab*"],
+"Scribe": ["Lab*"],
+"Survey": ["Lab"],
+"Witch's Apprentice": ["Moat", "Special"]
 }

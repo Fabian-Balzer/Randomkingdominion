@@ -340,5 +340,9 @@
   "Penny Party": ["Specific"],
   "Shoppers": ["Buys"],
   "So Much Stuff": ["Specific"],
-  "Typhoon": ["Buys*"]
+  "Typhoon": ["Buys*"],
+"Geology": ["Specific"],
+"Scribe": ["Buys"],
+"Survey": ["Specific"],
+"Witch's Apprentice": ["Buys"]
 }

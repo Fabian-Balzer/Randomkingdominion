@@ -207,61 +207,61 @@ Wheelwright;Hinterlands, 2E;Action;$5;+1 Card +1 Action You may discard a card t
 Witch's Hut;Hinterlands, 2E;Action - Attack;$5;+4 Cards Discard 2 cards, revealed. If they're both Actions, each other player gains a Curse.;;+4, -2;;;;;!1;;;Hinterlands_2E/Witch's_Hut.jpg
 Border Village;Hinterlands;Action;$6;+1 Card +2 ActionsWhen you gain this, gain a cheaper card.;+2;+1;;;;;;*1;;Hinterlands/Border_Village.jpg
 Farmland;Hinterlands;Victory;$6;2 When you gain this, trash a card from your hand and gain a non-Farmland card costing exactly $2 more than it.;;;;;*1;;;*1;2;Hinterlands/Farmland.jpg
-Poor House;Dark Ages;Action;$1;+$4 Reveal your hand. –$1 per Treasure card in your hand. (You can't go below $0.);;;;+$4, -$X;;;;;;Dark Ages/Poor_House.jpg
-Beggar;Dark Ages;Action - Reaction;$2;Gain 3 Coppers to your hand.When another player plays an Attack card, you may first discard this to gain 2 Silvers, putting one onto your deck.;;(+3);;(+$3);;;3Self;3 *2;;Dark Ages/Beggar.jpg
-Squire;Dark Ages;Action;$2;"+$1 Choose one: +2 Actions; or +2 Buys; or gain a Silver.When you trash this, gain an Attack card.";+2?;;+2?;+$1;;;;1? *1;;Dark Ages/Squire.jpg
-Vagrant;Dark Ages;Action;$2;+1 Card +1 Action Reveal the top card of your deck. If it’s a Curse, Ruins, Shelter, or Victory card, put it into your hand.;+1;+1, !+1;;;;;;;;Dark Ages/Vagrant.jpg
-Forager;Dark Ages;Action;$3;+1 Action +1 Buy Trash a card from your hand, then +$1 per differently named Treasure in the trash.;+1;;+1;+$X;1;;;;;Dark Ages/Forager.jpg
-Hermit;Dark Ages;Action;$3;Look through your discard pile. You may trash a non-Treasure from it or from your hand. Gain a card costing up to $3. At the end of your Buy phase this turn, if you didn't gain any cards in it, exchange this for a Madman.;;;;;1?, !*Self;;;1, !1;;Dark Ages/Hermit.jpg
-Market Square;Dark Ages;Action - Reaction;$3;+1 Card +1 Action +1 BuyWhen one of your cards is trashed, you may discard this from your hand to gain a Gold.;+1;+1;+1;;;;;*1;;Dark Ages/Market_Square.jpg
-Sage;Dark Ages;Action;$3;+1 Action Reveal cards from the top of your deck until you reveal one costing $3 or more. Put that card into your hand and discard the rest.;+1;+1;;;;;;;;Dark Ages/Sage.jpg
-Storeroom;Dark Ages;Action;$3;+1 Buy Discard any number of cards, then draw that many. Then discard any number of cards for +$1 each.;;-Y, +Y, -X;+1;+$X;;;;;;Dark Ages/Storeroom.jpg
-Urchin;Dark Ages;Action - Attack;$3;+1 Card +1 Action Each other player discards down to 4 cards in hand.When you play another Attack card with this in play, you may first trash this, to gain a Mercenary.;+1;+1;;;!Self?;;;!1;;Dark Ages/Urchin.jpg
-Armory;Dark Ages;Action;$4;Gain a card onto your deck costing up to $4.;;;;;;;;1;;Dark Ages/Armory.jpg
-Death Cart;Dark Ages;Action - Looter;$4;You may trash this or an Action card from your hand, for +$5.When you gain this, gain 2 Ruins.;;;;+$5;1 or Self?;;2Self;2;;Dark Ages/Death_Cart.jpg
-Feodum;Dark Ages;Victory;$4;Worth 1 per 3 Silvers you have (round down).When you trash this, gain 3 Silvers.;;;;;;;;*3;X;Dark Ages/Feodum.jpg
-Fortress;Dark Ages;Action;$4;+1 Card +2 ActionsWhen you trash this, put it into your hand.;+2;+1 *(+Self);;;;;;*(1);;Dark Ages/Fortress.jpg
-Ironmonger;Dark Ages;Action;$4;"+1 Card +1 Action Reveal the top card of your deck; you may discard it. Either way, if it is an... Action card, +1 Action Treasure card, +$1 Victory card, +1 Card";+1, !+1;+1, !+1;;!+$1;;;;;;Dark Ages/Ironmonger.jpg
-Marauder;Dark Ages;Action - Attack - Looter;$4;Gain a Spoils. Each other player gains a Ruins.;;;;;;;1;1;;Dark Ages/Marauder.jpg
-Procession;Dark Ages;Action;$4;You may play a non-Duration Action card from your hand twice. Trash it. Gain an Action card costing exactly $1 more than it.;P2?;;;;!1;;;!1;;Dark Ages/Procession.jpg
-Rats;Dark Ages;Action;$4;+1 Card +1 Action Gain a Rats. Trash a card from your hand other than a Rats (or reveal a hand of all Rats).When you trash this, +1 Card.;+1;+1 *1;;;1;;;1;;Dark Ages/Rats.jpg
-Scavenger;Dark Ages;Action;$4;+$2 You may put your deck into your discard pile. Look through your discard pile and put one card from it onto your deck.;;;;+$2;;;;;;Dark Ages/Scavenger.jpg
-Wandering Minstrel;Dark Ages;Action;$4;+1 Card +2 Actions Reveal the top 3 cards of your deck. Put the Action cards back in any order and discard the rest.;+2;+1;;;;;;;;Dark Ages/Wandering_Minstrel.jpg
-Band of Misfits;Dark Ages;Action - Command;$5;Play a non-Command non-Duration Action card from the Supply that costs less than this, leaving it there.;(P1);;;;;;;;;Dark Ages/Band_of_Misfits.jpg
-Bandit Camp;Dark Ages;Action;$5;+1 Card +2 Actions Gain a Spoils.;+2;+1;;;;;;1;;Dark Ages/Bandit_Camp.jpg
-Catacombs;Dark Ages;Action;$5;"Look at the top 3 cards of your deck. Choose one: Put them into your hand; or discard them and +3 Cards.When you trash this, gain a cheaper card.";;+3;;;;;;*1;;Dark Ages/Catacombs.jpg
-Count;Dark Ages;Action;$5;"Choose one: Discard 2 cards; or put a card from your hand onto your deck; or gain a Copper. Choose one: +$3; or trash your hand; or gain a Duchy.";;-1?, -2?;;+$3?;X?;;Self?;1?, 1?;(3 ?);Dark Ages/Count.jpg
-Counterfeit;Dark Ages;Treasure;$5;$1 +1 Buy You may play a non-Duration Treasure from your hand twice. Trash it.;;;+1;+$1, P2?;!1;;;;;Dark Ages/Counterfeit.jpg
-Cultist;Dark Ages;Action - Attack - Looter;$5;+2 Cards Each other player gains a Ruins. You may play a Cultist from your hand.When you trash this, +3 Cards.;P1?;+2 *+3;;;;;1;;;Dark Ages/Cultist.jpg
-Graverobber;Dark Ages;Action;$5;"Choose one: Gain a card from the trash costing from $3 to $6, onto your deck; or trash an Action card from your hand and gain a card costing up to $3 more than it.";;;;;1?;;;1?;;Dark Ages/Graverobber.jpg
-Junk Dealer;Dark Ages;Action;$5;+1 Card +1 Action +$1 Trash a card from your hand.;+1;+1;;+$1;1;;;;;Dark Ages/Junk_Dealer.jpg
-Mystic;Dark Ages;Action;$5;+1 Action +$2 Name a card, then reveal the top card of your deck. If you named it, put it into your hand.;+1;!+1;;+$2;;;;;;Dark Ages/Mystic.jpg
-Pillage;Dark Ages;Action - Attack;$5;Trash this. If you did, gain 2 Spoils, and each other player with 5 or more cards in hand reveals their hand and discards a card that you choose.;;;;;Self;;;2;;Dark Ages/Pillage.jpg
-Rebuild;Dark Ages;Action;$5;+1 Action  Name a card. Reveal cards from your deck until you reveal a Victory card you did not name. Discard the rest, trash the Victory card, and gain a Victory card costing up to $3 more than it.;+1;;;;1;;;1;;Dark Ages/Rebuild.jpg
-Rogue;Dark Ages;Action - Attack;$5;+$2 If there are any cards in the trash costing from $3 to $6, gain one of them. Otherwise, each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest.;;;;+$2;;;;!1;;Dark Ages/Rogue.jpg
-Altar;Dark Ages;Action;$6;Trash a card from your hand. Gain a card costing up to $5.;;;;;1;;;1;;Dark Ages/Altar.jpg
-Hunting Grounds;Dark Ages;Action;$6;+4 CardsWhen you trash this, gain a Duchy or 3 Estates.;;+4;;;;;;*1 or 3;*(3 );Dark Ages/Hunting_Grounds.jpg
-Abandoned Mine;Dark Ages;Action - Ruins;$0;+$1;;;;+$1;;;;;;Dark Ages/Abandoned_Mine.jpg
-Ruined Library;Dark Ages;Action - Ruins;$0;+1 Card;;+1;;;;;;;;Dark Ages/Ruined_Library.jpg
-Ruined Market;Dark Ages;Action - Ruins;$0;+1 Buy;;;+1;;;;;;;Dark Ages/Ruined_Market.jpg
-Ruined Village;Dark Ages;Action - Ruins;$0;+1 Action;+1;;;;;;;;;Dark Ages/Ruined_Village.jpg
-Survivors;Dark Ages;Action - Ruins;$0;Look at the top 2 cards of your deck. Discard them or put them back in any order.;;;;;;;;;;Dark Ages/Survivors.jpg
-Dame Anna;Dark Ages;Action - Attack - Knight;$5;You may trash up to 2 cards from your hand. Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;;;0-2?, !Self;;;;;Dark Ages/Dame_Anna.jpg
-Dame Josephine;Dark Ages;Action - Attack - Victory - Knight;$5;Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.2;;;;;!Self;;;;2;Dark Ages/Dame_Josephine.jpg
-Dame Molly;Dark Ages;Action - Attack - Knight;$5;+2 Actions Each other player discards the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;+2;;;;!Self;;;;;Dark Ages/Dame_Molly.jpg
-Dame Natalie;Dark Ages;Action - Attack - Knight;$5;You may gain a card costing up to $3. Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;;;!Self;;;1?;;Dark Ages/Dame_Natalie.jpg
-Dame Sylvia;Dark Ages;Action - Attack - Knight;$5;+$2 Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;;+$2;!Self;;;;;Dark Ages/Dame_Sylvia.jpg
-Sir Bailey;Dark Ages;Action - Attack - Knight;$5;+1 Card +1 Action Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;+1;+1;;;!Self;;;;;Dark Ages/Sir_Bailey.jpg
-Sir Destry;Dark Ages;Action - Attack - Knight;$5;+2 Cards Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;+2;;;!Self;;;;;Dark Ages/Sir_Destry.jpg
-Sir Martin;Dark Ages;Action - Attack - Knight;$4;+2 Buys Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;+2;;!Self;;;;;Dark Ages/Sir_Martin.jpg
-Sir Michael;Dark Ages;Action - Attack - Knight;$5;Each other player discards down to 3 cards in hand. Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;;;!Self;;;;;Dark Ages/Sir_Michael.jpg
-Sir Vander;Dark Ages;Action - Attack - Knight;$5;Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.When you trash this, gain a Gold.;;;;;!Self;;;*1;;Dark Ages/Sir_Vander.jpg
-Madman;Dark Ages;Action;$0*;+2 Actions Return this to the Madman pile. If you do, +1 Card per card in your hand. (This is not in the Supply.);+2;+X;;;Self;;;;;Dark Ages/Madman.jpg
-Mercenary;Dark Ages;Action - Attack;$0*;You may trash 2 cards from your hand. If you did, +2 Cards, +$2, and each other player discards down to 3 cards in hand. (This is not in the Supply.);;!+2;;!+$2;2?;;;;;Dark Ages/Mercenary.jpg
-Spoils;Dark Ages;Treasure;$0*;$3 When you play this, return it to the Spoils pile. (This is not in the Supply.);;;;+$3;Self;;;;;Dark Ages/Spoils.jpg
-Hovel;Dark Ages;Reaction - Shelter;$1;When you gain a Victory card, you may trash this from your hand.;;;;;*Self;;;;;Dark Ages/Hovel.jpg
-Necropolis;Dark Ages;Action - Shelter;$1;+2 Actions;+2;;;;;;;;;Dark Ages/Necropolis.jpg
-Overgrown Estate;Dark Ages;Victory - Shelter;$1;0 When you trash this, +1 Card.;;*+1;;;;;;;;Dark Ages/Overgrown_Estate.jpg
+Poor House;Dark Ages;Action;$1;+$4 Reveal your hand. –$1 per Treasure card in your hand. (You can't go below $0.);;;;+$4, -$X;;;;;;Dark_Ages/Poor_House.jpg
+Beggar;Dark Ages;Action - Reaction;$2;Gain 3 Coppers to your hand.When another player plays an Attack card, you may first discard this to gain 2 Silvers, putting one onto your deck.;;(+3);;(+$3);;;3Self;3 *2;;Dark_Ages/Beggar.jpg
+Squire;Dark Ages;Action;$2;"+$1 Choose one: +2 Actions; or +2 Buys; or gain a Silver.When you trash this, gain an Attack card.";+2?;;+2?;+$1;;;;1? *1;;Dark_Ages/Squire.jpg
+Vagrant;Dark Ages;Action;$2;+1 Card +1 Action Reveal the top card of your deck. If it’s a Curse, Ruins, Shelter, or Victory card, put it into your hand.;+1;+1, !+1;;;;;;;;Dark_Ages/Vagrant.jpg
+Forager;Dark Ages;Action;$3;+1 Action +1 Buy Trash a card from your hand, then +$1 per differently named Treasure in the trash.;+1;;+1;+$X;1;;;;;Dark_Ages/Forager.jpg
+Hermit;Dark Ages;Action;$3;Look through your discard pile. You may trash a non-Treasure from it or from your hand. Gain a card costing up to $3. At the end of your Buy phase this turn, if you didn't gain any cards in it, exchange this for a Madman.;;;;;1?, !*Self;;;1, !1;;Dark_Ages/Hermit.jpg
+Market Square;Dark Ages;Action - Reaction;$3;+1 Card +1 Action +1 BuyWhen one of your cards is trashed, you may discard this from your hand to gain a Gold.;+1;+1;+1;;;;;*1;;Dark_Ages/Market_Square.jpg
+Sage;Dark Ages;Action;$3;+1 Action Reveal cards from the top of your deck until you reveal one costing $3 or more. Put that card into your hand and discard the rest.;+1;+1;;;;;;;;Dark_Ages/Sage.jpg
+Storeroom;Dark Ages;Action;$3;+1 Buy Discard any number of cards, then draw that many. Then discard any number of cards for +$1 each.;;-Y, +Y, -X;+1;+$X;;;;;;Dark_Ages/Storeroom.jpg
+Urchin;Dark Ages;Action - Attack;$3;+1 Card +1 Action Each other player discards down to 4 cards in hand.When you play another Attack card with this in play, you may first trash this, to gain a Mercenary.;+1;+1;;;!Self?;;;!1;;Dark_Ages/Urchin.jpg
+Armory;Dark Ages;Action;$4;Gain a card onto your deck costing up to $4.;;;;;;;;1;;Dark_Ages/Armory.jpg
+Death Cart;Dark Ages;Action - Looter;$4;You may trash this or an Action card from your hand, for +$5.When you gain this, gain 2 Ruins.;;;;+$5;1 or Self?;;2Self;2;;Dark_Ages/Death_Cart.jpg
+Feodum;Dark Ages;Victory;$4;Worth 1 per 3 Silvers you have (round down).When you trash this, gain 3 Silvers.;;;;;;;;*3;X;Dark_Ages/Feodum.jpg
+Fortress;Dark Ages;Action;$4;+1 Card +2 ActionsWhen you trash this, put it into your hand.;+2;+1 *(+Self);;;;;;*(1);;Dark_Ages/Fortress.jpg
+Ironmonger;Dark Ages;Action;$4;"+1 Card +1 Action Reveal the top card of your deck; you may discard it. Either way, if it is an... Action card, +1 Action Treasure card, +$1 Victory card, +1 Card";+1, !+1;+1, !+1;;!+$1;;;;;;Dark_Ages/Ironmonger.jpg
+Marauder;Dark Ages;Action - Attack - Looter;$4;Gain a Spoils. Each other player gains a Ruins.;;;;;;;1;1;;Dark_Ages/Marauder.jpg
+Procession;Dark Ages;Action;$4;You may play a non-Duration Action card from your hand twice. Trash it. Gain an Action card costing exactly $1 more than it.;P2?;;;;!1;;;!1;;Dark_Ages/Procession.jpg
+Rats;Dark Ages;Action;$4;+1 Card +1 Action Gain a Rats. Trash a card from your hand other than a Rats (or reveal a hand of all Rats).When you trash this, +1 Card.;+1;+1 *1;;;1;;;1;;Dark_Ages/Rats.jpg
+Scavenger;Dark Ages;Action;$4;+$2 You may put your deck into your discard pile. Look through your discard pile and put one card from it onto your deck.;;;;+$2;;;;;;Dark_Ages/Scavenger.jpg
+Wandering Minstrel;Dark Ages;Action;$4;+1 Card +2 Actions Reveal the top 3 cards of your deck. Put the Action cards back in any order and discard the rest.;+2;+1;;;;;;;;Dark_Ages/Wandering_Minstrel.jpg
+Band of Misfits;Dark Ages;Action - Command;$5;Play a non-Command non-Duration Action card from the Supply that costs less than this, leaving it there.;(P1);;;;;;;;;Dark_Ages/Band_of_Misfits.jpg
+Bandit Camp;Dark Ages;Action;$5;+1 Card +2 Actions Gain a Spoils.;+2;+1;;;;;;1;;Dark_Ages/Bandit_Camp.jpg
+Catacombs;Dark Ages;Action;$5;"Look at the top 3 cards of your deck. Choose one: Put them into your hand; or discard them and +3 Cards.When you trash this, gain a cheaper card.";;+3;;;;;;*1;;Dark_Ages/Catacombs.jpg
+Count;Dark Ages;Action;$5;"Choose one: Discard 2 cards; or put a card from your hand onto your deck; or gain a Copper. Choose one: +$3; or trash your hand; or gain a Duchy.";;-1?, -2?;;+$3?;X?;;Self?;1?, 1?;(3 ?);Dark_Ages/Count.jpg
+Counterfeit;Dark Ages;Treasure;$5;$1 +1 Buy You may play a non-Duration Treasure from your hand twice. Trash it.;;;+1;+$1, P2?;!1;;;;;Dark_Ages/Counterfeit.jpg
+Cultist;Dark Ages;Action - Attack - Looter;$5;+2 Cards Each other player gains a Ruins. You may play a Cultist from your hand.When you trash this, +3 Cards.;P1?;+2 *+3;;;;;1;;;Dark_Ages/Cultist.jpg
+Graverobber;Dark Ages;Action;$5;"Choose one: Gain a card from the trash costing from $3 to $6, onto your deck; or trash an Action card from your hand and gain a card costing up to $3 more than it.";;;;;1?;;;1?;;Dark_Ages/Graverobber.jpg
+Junk Dealer;Dark Ages;Action;$5;+1 Card +1 Action +$1 Trash a card from your hand.;+1;+1;;+$1;1;;;;;Dark_Ages/Junk_Dealer.jpg
+Mystic;Dark Ages;Action;$5;+1 Action +$2 Name a card, then reveal the top card of your deck. If you named it, put it into your hand.;+1;!+1;;+$2;;;;;;Dark_Ages/Mystic.jpg
+Pillage;Dark Ages;Action - Attack;$5;Trash this. If you did, gain 2 Spoils, and each other player with 5 or more cards in hand reveals their hand and discards a card that you choose.;;;;;Self;;;2;;Dark_Ages/Pillage.jpg
+Rebuild;Dark Ages;Action;$5;+1 Action  Name a card. Reveal cards from your deck until you reveal a Victory card you did not name. Discard the rest, trash the Victory card, and gain a Victory card costing up to $3 more than it.;+1;;;;1;;;1;;Dark_Ages/Rebuild.jpg
+Rogue;Dark Ages;Action - Attack;$5;+$2 If there are any cards in the trash costing from $3 to $6, gain one of them. Otherwise, each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest.;;;;+$2;;;;!1;;Dark_Ages/Rogue.jpg
+Altar;Dark Ages;Action;$6;Trash a card from your hand. Gain a card costing up to $5.;;;;;1;;;1;;Dark_Ages/Altar.jpg
+Hunting Grounds;Dark Ages;Action;$6;+4 CardsWhen you trash this, gain a Duchy or 3 Estates.;;+4;;;;;;*1 or 3;*(3 );Dark_Ages/Hunting_Grounds.jpg
+Abandoned Mine;Dark Ages;Action - Ruins;$0;+$1;;;;+$1;;;;;;Dark_Ages/Abandoned_Mine.jpg
+Ruined Library;Dark Ages;Action - Ruins;$0;+1 Card;;+1;;;;;;;;Dark_Ages/Ruined_Library.jpg
+Ruined Market;Dark Ages;Action - Ruins;$0;+1 Buy;;;+1;;;;;;;Dark_Ages/Ruined_Market.jpg
+Ruined Village;Dark Ages;Action - Ruins;$0;+1 Action;+1;;;;;;;;;Dark_Ages/Ruined_Village.jpg
+Survivors;Dark Ages;Action - Ruins;$0;Look at the top 2 cards of your deck. Discard them or put them back in any order.;;;;;;;;;;Dark_Ages/Survivors.jpg
+Dame Anna;Dark Ages;Action - Attack - Knight;$5;You may trash up to 2 cards from your hand. Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;;;0-2?, !Self;;;;;Dark_Ages/Dame_Anna.jpg
+Dame Josephine;Dark Ages;Action - Attack - Victory - Knight;$5;Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.2;;;;;!Self;;;;2;Dark_Ages/Dame_Josephine.jpg
+Dame Molly;Dark Ages;Action - Attack - Knight;$5;+2 Actions Each other player discards the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;+2;;;;!Self;;;;;Dark_Ages/Dame_Molly.jpg
+Dame Natalie;Dark Ages;Action - Attack - Knight;$5;You may gain a card costing up to $3. Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;;;!Self;;;1?;;Dark_Ages/Dame_Natalie.jpg
+Dame Sylvia;Dark Ages;Action - Attack - Knight;$5;+$2 Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;;+$2;!Self;;;;;Dark_Ages/Dame_Sylvia.jpg
+Sir Bailey;Dark Ages;Action - Attack - Knight;$5;+1 Card +1 Action Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;+1;+1;;;!Self;;;;;Dark_Ages/Sir_Bailey.jpg
+Sir Destry;Dark Ages;Action - Attack - Knight;$5;+2 Cards Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;+2;;;!Self;;;;;Dark_Ages/Sir_Destry.jpg
+Sir Martin;Dark Ages;Action - Attack - Knight;$4;+2 Buys Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;+2;;!Self;;;;;Dark_Ages/Sir_Martin.jpg
+Sir Michael;Dark Ages;Action - Attack - Knight;$5;Each other player discards down to 3 cards in hand. Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.;;;;;!Self;;;;;Dark_Ages/Sir_Michael.jpg
+Sir Vander;Dark Ages;Action - Attack - Knight;$5;Each other player reveals the top 2 cards of their deck, trashes one of them costing from $3 to $6, and discards the rest. If a Knight is trashed by this, trash this.When you trash this, gain a Gold.;;;;;!Self;;;*1;;Dark_Ages/Sir_Vander.jpg
+Madman;Dark Ages;Action;$0*;+2 Actions Return this to the Madman pile. If you do, +1 Card per card in your hand. (This is not in the Supply.);+2;+X;;;Self;;;;;Dark_Ages/Madman.jpg
+Mercenary;Dark Ages;Action - Attack;$0*;You may trash 2 cards from your hand. If you did, +2 Cards, +$2, and each other player discards down to 3 cards in hand. (This is not in the Supply.);;!+2;;!+$2;2?;;;;;Dark_Ages/Mercenary.jpg
+Spoils;Dark Ages;Treasure;$0*;$3 When you play this, return it to the Spoils pile. (This is not in the Supply.);;;;+$3;Self;;;;;Dark_Ages/Spoils.jpg
+Hovel;Dark Ages;Reaction - Shelter;$1;When you gain a Victory card, you may trash this from your hand.;;;;;*Self;;;;;Dark_Ages/Hovel.jpg
+Necropolis;Dark Ages;Action - Shelter;$1;+2 Actions;+2;;;;;;;;;Dark_Ages/Necropolis.jpg
+Overgrown Estate;Dark Ages;Victory - Shelter;$1;0 When you trash this, +1 Card.;;*+1;;;;;;;;Dark_Ages/Overgrown_Estate.jpg
 Candlestick Maker;Guilds;Action;$2;+1 Action +1 Buy +1 Coffers;+1;;+1;+$1;;;;;;Guilds/Candlestick_Maker.jpg
 Stonemason;Guilds;Action;$2+;Trash a card from your hand. Gain 2 cards each costing less than it.Overpay: Gain 2 Action cards each costing the amount overpaid.;;;;;1;;;2 *2?;;Guilds/Stonemason.jpg
 Doctor;Guilds, 1E;Action;$3+;"Name a card. Reveal the top 3 cards of your deck. Trash the matches. Put the rest back in any order.Overpay: Per $1 overpaid, look at the top card of your deck; trash it, discard it, or put it back.";;;;;!0-3 *X;;;;;Guilds_1E/Doctor.jpg
@@ -275,20 +275,20 @@ Butcher;Guilds;Action;$5;+2 Coffers You may trash a card from your hand, to gain
 Journeyman;Guilds;Action;$5;Name a card. Reveal cards from your deck until you reveal 3 cards without that name. Put those cards into your hand and discard the rest.;;+3;;;;;;;;Guilds/Journeyman.jpg
 Merchant Guild;Guilds;Action;$5;+1 Buy +$1 At the end of your Buy phase this turn, +1 Coffers per card you gained in it.;;;+1;+$1 *+$X;;;;;;Guilds/Merchant_Guild.jpg
 Soothsayer;Guilds;Action - Attack;$5;Gain a Gold. Each other player gains a Curse, and if they did, draws a card.;;;;;;;1;1;;Guilds/Soothsayer.jpg
-Farrier;Cornucopia & Guilds, 2E;Action;$2+;+1 Card +1 Action +1 BuyOverpay: +1 Card at the end of this turn per $1 overpaid.;+1;+1, *+X;+1;;;;;;;Cornucopia & Guilds_2E/Farrier.jpg
-Shop;Cornucopia & Guilds, 2E;Action;$3;+1 Card +$1 You may play an Action card from your hand that you don't have a copy of in play.;P1?;+1;;+$1;;;;;;Cornucopia & Guilds_2E/Shop.jpg
-Infirmary;Cornucopia & Guilds, 2E;Action;$3+;+1 Card You may trash a card from your hand.Overpay: Play this once per $1 overpaid.;*PselfX;+1;;;1?;;;;;Cornucopia & Guilds_2E/Infirmary.jpg
-Farmhands;Cornucopia & Guilds, 2E;Action;$4;+1 Card +2 ActionWhen you gain this, you may set aside an Action or Treasure from your hand, and play it at the start of your next turn.;+2, N P1?;+1;;;;;;;;Cornucopia & Guilds_2E/Farmhands.jpg
-Carnival;Cornucopia & Guilds, 2E;Action;$5;Reveal the top 4 cards of your deck. Put one of each differently named card into your hand and discard the rest.;;+ 1-4;;;;;;;;Cornucopia & Guilds_2E/Carnival.jpg
-Ferryman;Cornucopia & Guilds, 2E;Action;$5;+2 Cards +1 Action Discard a card.Setup: Choose an unused Kingdom card pile costing $3 or $4. Gain one when you gain a Ferryman.;+1;+2, -1;;;;;;*1;;Cornucopia & Guilds_2E/Ferryman.jpg
-Footpad;Cornucopia & Guilds, 2E;Action - Attack;$5;+2 Coffers Each other player discards down to 3 cards in hand.In games using this, when you gain a card in an Action phase, +1 Card.;;N... **+X;;+$2;;;;;;Cornucopia & Guilds_2E/Footpad.jpg
-Joust;Cornucopia & Guilds, 2E;Action;$5;+1 Card +1 Action +$1 You may set aside a Province from your hand to gain any Reward to your hand. Discard the Province in Clean-up.;+1;+1, !+1;;+$1;;;;!1;;Cornucopia & Guilds_2E/Joust.jpg
-Coronet;Cornucopia & Guilds, 2E;Action - Treasure - Reward;$0*;You may play a non-Reward Action from your hand twice. You may play a non-Reward Treasure from your hand twice. (This is not in the Supply.);P2?;;;P2?;;;;;;Cornucopia & Guilds_2E/Coronet.jpg
-Courser;Cornucopia & Guilds, 2E;Action - Reward;$0*;"Choose two different options: +2 Cards; +2 Actions; +$2; gain 4 Silvers. (This is not in the Supply.)";+2?;+2?;;+$2?;;;;4?;;Cornucopia & Guilds_2E/Courser.jpg
-Demesne;Cornucopia & Guilds, 2E;Action - Victory - Reward;$0*;+2 Actions +2 Buys Gain a Gold.Worth 1 per Gold you have. (This is not in the Supply.);+2;;+2;;;;;1;X;Cornucopia & Guilds_2E/Demesne.jpg
-Housecarl;Cornucopia & Guilds, 2E;Action - Reward;$0*;+1 Card per differently named Action card you have in play. (This is not in the Supply.);;+X;;;;;;;;Cornucopia & Guilds_2E/Housecarl.jpg
-Huge Turnip;Cornucopia & Guilds, 2E;Treasure - Reward;$0*;+2 Coffers +$1 per Coffers you have. (This is not in the Supply.);;;;+$2, +$X;;;;;;Cornucopia & Guilds_2E/Huge_Turnip.jpg
-Renown;Cornucopia & Guilds, 2E;Action - Reward;$0*;+1 Buy This turn, cards cost $2 less. (This is not in the Supply.);;;+1;R2;;;;;;Cornucopia & Guilds_2E/Renown.jpg
+Farrier;Cornucopia & Guilds, 2E;Action;$2+;+1 Card +1 Action +1 BuyOverpay: +1 Card at the end of this turn per $1 overpaid.;+1;+1, *+X;+1;;;;;;;Cornucopia_&_Guilds_2E/Farrier.jpg
+Shop;Cornucopia & Guilds, 2E;Action;$3;+1 Card +$1 You may play an Action card from your hand that you don't have a copy of in play.;P1?;+1;;+$1;;;;;;Cornucopia_&_Guilds_2E/Shop.jpg
+Infirmary;Cornucopia & Guilds, 2E;Action;$3+;+1 Card You may trash a card from your hand.Overpay: Play this once per $1 overpaid.;*PselfX;+1;;;1?;;;;;Cornucopia_&_Guilds_2E/Infirmary.jpg
+Farmhands;Cornucopia & Guilds, 2E;Action;$4;+1 Card +2 ActionWhen you gain this, you may set aside an Action or Treasure from your hand, and play it at the start of your next turn.;+2, N P1?;+1;;;;;;;;Cornucopia_&_Guilds_2E/Farmhands.jpg
+Carnival;Cornucopia & Guilds, 2E;Action;$5;Reveal the top 4 cards of your deck. Put one of each differently named card into your hand and discard the rest.;;+ 1-4;;;;;;;;Cornucopia_&_Guilds_2E/Carnival.jpg
+Ferryman;Cornucopia & Guilds, 2E;Action;$5;+2 Cards +1 Action Discard a card.Setup: Choose an unused Kingdom card pile costing $3 or $4. Gain one when you gain a Ferryman.;+1;+2, -1;;;;;;*1;;Cornucopia_&_Guilds_2E/Ferryman.jpg
+Footpad;Cornucopia & Guilds, 2E;Action - Attack;$5;+2 Coffers Each other player discards down to 3 cards in hand.In games using this, when you gain a card in an Action phase, +1 Card.;;N... **+X;;+$2;;;;;;Cornucopia_&_Guilds_2E/Footpad.jpg
+Joust;Cornucopia & Guilds, 2E;Action;$5;+1 Card +1 Action +$1 You may set aside a Province from your hand to gain any Reward to your hand. Discard the Province in Clean-up.;+1;+1, !+1;;+$1;;;;!1;;Cornucopia_&_Guilds_2E/Joust.jpg
+Coronet;Cornucopia & Guilds, 2E;Action - Treasure - Reward;$0*;You may play a non-Reward Action from your hand twice. You may play a non-Reward Treasure from your hand twice. (This is not in the Supply.);P2?;;;P2?;;;;;;Cornucopia_&_Guilds_2E/Coronet.jpg
+Courser;Cornucopia & Guilds, 2E;Action - Reward;$0*;"Choose two different options: +2 Cards; +2 Actions; +$2; gain 4 Silvers. (This is not in the Supply.)";+2?;+2?;;+$2?;;;;4?;;Cornucopia_&_Guilds_2E/Courser.jpg
+Demesne;Cornucopia & Guilds, 2E;Action - Victory - Reward;$0*;+2 Actions +2 Buys Gain a Gold.Worth 1 per Gold you have. (This is not in the Supply.);+2;;+2;;;;;1;X;Cornucopia_&_Guilds_2E/Demesne.jpg
+Housecarl;Cornucopia & Guilds, 2E;Action - Reward;$0*;+1 Card per differently named Action card you have in play. (This is not in the Supply.);;+X;;;;;;;;Cornucopia_&_Guilds_2E/Housecarl.jpg
+Huge Turnip;Cornucopia & Guilds, 2E;Treasure - Reward;$0*;+2 Coffers +$1 per Coffers you have. (This is not in the Supply.);;;;+$2, +$X;;;;;;Cornucopia_&_Guilds_2E/Huge_Turnip.jpg
+Renown;Cornucopia & Guilds, 2E;Action - Reward;$0*;+1 Buy This turn, cards cost $2 less. (This is not in the Supply.);;;+1;R2;;;;;;Cornucopia_&_Guilds_2E/Renown.jpg
 Coin of the Realm;Adventures;Treasure - Reserve;$2;$1 Put this on your Tavern mat.After you playn an Action card, you may call this, for +2 Actions.;C+2;;;+$1;;;;;;Adventures/Coin_of_the_Realm.jpg
 Page;Adventures;Action - Traveller;$2;+1 Card +1 ActionWhen you discard this from play, you may exchange it for a Treasure Hunter.;+1;+1;;;Self?;;;;;Adventures/Page.jpg
 Peasant;Adventures;Action - Traveller;$2;+1 Buy +$1When you discard this from play, you may exchange it for a Soldier.;;;+1;+$1;Self?;;;;;Adventures/Peasant.jpg
@@ -772,56 +772,56 @@ Reckless;Plunder;Trait;;Follow the instructions of played Reckless cards twice. 
 Rich;Plunder;Trait;;When you gain a Rich card, gain a Silver.;;;;;;;;*1;;Plunder/Rich.jpg
 Shy;Plunder;Trait;;At the start of your turn, you may discard one Shy card for +2 Cards.;;-Self?, !+2;;;;;;;;Plunder/Shy.jpg
 Tireless;Plunder;Trait;;When you discard a Tireless card from play, set it aside, and put it onto your deck at end of turn.;;;;;;;;;;Plunder/Tireless.jpg
-Mountain Shrine;Rising Sun;Action - Omen;5D;+1Sun.png +$2 You may trash a card from your hand. Then if there are any Action cards in the trash, +2 Cards.;;!+2;;+$2;1?;;;;;Rising Sun/Mountain_Shrine.jpg
-Daimyo;Rising Sun;Action - Command;6D;+1 Card +1 Action The next time you play a non-Command Action card this turn, replay it afterwards.;+1,(P1);+1;;;;;;;;Rising Sun/Daimyo.jpg
-Artist;Rising Sun;Action;8D;+1 Action +1 Card per card you have exactly one copy of in play.;+1;+X;;;;;;;;Rising Sun/Artist.jpg
-Fishmonger;Rising Sun;Action - Shadow;$2;+1 Buy +$1You can play this from your deck as if in your hand.;;;+1;+$1;;;;;;Rising Sun/Fishmonger.jpg
-Snake Witch;Rising Sun;Action - Attack;$2;+1 Card +1 Action If your hand has no duplicate cards, you may reveal it and return this to its pile, to have each other play gain a Curse.;+1;+1;;;!Self;;!1;;;Rising Sun/Snake_Witch.jpg
-Aristocrat;Rising Sun;Action;$3;"If the number of Aristrocrats you have in play is: 1 or 5: +3 Actions; 2 or 6: +3 Cards; 3 or 7: +$3; 4 or 8: +3 Buys.";!+3;!+3;!+3;!+$3;;;;;;Rising Sun/Aristocrat.jpg
-Craftsman;Rising Sun;Action;$3;+ 2D Gain a card costing up to $5.;;;;+ 2D;;;;1;;Rising Sun/Craftsman.jpg
-Riverboat;Rising Sun;Action - Duration;$3;At the start of your next turn, play the set aside card, leaving it there.Setup: Set-aside an unused non-Duration Action card costing $5.;;;;;;;;;;Rising Sun/Riverboat.jpg
-Root Cellar;Rising Sun;Action;$3;+3 Cards +1 Action + 3D;+1;+3;;+ 3D;;;;;;Rising Sun/Root_Cellar.jpg
-Alley;Rising Sun;Action - Shadow;$4;+1 Card +1 Action Discard a card.You can play this from your deck as if in your hand.;+1;+1, +1?, -1;;;;;;;;Rising Sun/Alley.jpg
-Change;Rising Sun;Action;$4;If you have any D, +$3. Otherwise, trash a card from your hand, and gain a card costing more $ than it. + D equal to the difference in $.;;;;!+$3, !+ XD;!1;;;!1;;Rising Sun/Change.jpg
-Ninja;Rising Sun;Action - Attack - Shadow;$4;+1 Card Each other player discards down to 3 cards in hand.You can play this from your deck as if in your hand.;;+1;;;;;;;;Rising Sun/Ninja.jpg
-Poet;Rising Sun;Action - Omen;$4;+1Sun.png +1 Card +1 Action Reveal the top card of your deck. If it costs $3 or less, put it into your hand.;+1;+1, !+1;;;;;;;;Rising Sun/Poet.jpg
-River Shrine;Rising Sun;Action - Omen;$4;+1Sun.png Trash up to 2 cards from your hand. At the start of Clean-up, if you didn't gain any cards during your Buy phase this turn, gain a card costing up to $4.;;;;;0-2;;;!1;;Rising Sun/River_Shrine.jpg
-Rustic Village;Rising Sun;Action - Omen;$4;+1Sun.png +1 Card +2 Actions You may discard 2 cards for +1 Card.;+2;+1,-2?,!+1;;;;;;;;Rising Sun/Rustic_Village.jpg
-Gold Mine;Rising Sun;Action;$5;+1 Card +1 Action +1 Buy You may gain a Gold and get + 4D.;+1;+1;+1;+ 4D?;;;;1?;;Rising Sun/Gold_Mine.jpg
-Imperial Envoy;Rising Sun;Action;$5;+5 Cards +1 Buy + 2D;;+5;+1;+ 2D;;;;;;Rising Sun/Imperial_Envoy.jpg
-Kitsune;Rising Sun;Action - Attack - Omen;$5;"+1Sun.png Choose two different options: +2 Actions; +$2; each other player gains a Curse; gain a Silver.";+2?;;;+$2?;;;1?;1?;;Rising Sun/Kitsune.jpg
-Litter;Rising Sun;Action;$5;+2 Cards +2 Actions + 1D;+2;+2;;+ 1D;;;;;;Rising Sun/Litter.jpg
-Rice Broker;Rising Sun;Action;$5;+1 Action Trash a card from your hand. If it's a Treasure, +2 Cards. If it's an Action, +5 Cards.;+1;!+2,!+5;;;1;;;;;Rising Sun/Rice_Broker.jpg
-Ronin;Rising Sun;Action - Shadow;$5;Draw until you have 7 cards in hand.You can play this from your deck as if in your hand.;;=7;;;;;;;;Rising Sun/Ronin.jpg
-Tanuki;Rising Sun;Action - Shadow;$5;Trash a card from your hand. Gain a card costing up to $2 more than it.You can play this from your deck as if in your hand.;;;;;1;;;1;;Rising Sun/Tanuki.jpg
-Tea House;Rising Sun;Action - Omen;$5;+1Sun.png +1 Card +1 Action +$2;+1;+1;;+$2;;;;;;Rising Sun/Tea_House.jpg
-Samurai;Rising Sun;Action - Duration - Attack;$6;Each other player discards down to 3 cards in hand (once). At the start of each of your turns this game, +$1. (This stays in play.);;;;N... +$1;;;;;;Rising Sun/Samurai.jpg
-Rice;Rising Sun;Treasure;$7;+1 Buy +$1 per different type among cards you have in play.;;;+1;+$X;;;;;;Rising Sun/Rice.jpg
-Continue;Rising Sun;Event;8D;Once per turn: Gain a non-Attack Action card costing up to $4. Return to your Action phase and play it. +1 Action and +1 Buy.;+1;;+1;;;;;1;;Rising Sun/Continue.jpg
-Amass;Rising Sun;Event;$2;If you have no Action cards in play, gain an Action card costing up to $5.;;;;;;;;!1;;Rising Sun/Amass.jpg
-Asceticism;Rising Sun;Event;$2;Pay any amount of $ to trash that many cards from your hand.;;;;-$X;X;;;;;Rising Sun/Asceticism.jpg
-Credit;Rising Sun;Event;$2;Gain an Action or Treasure costing up to $8. + D equal to its cost.;;;;+ XD;;;;1;;Rising Sun/Credit.jpg
-Foresight;Rising Sun;Event;$2;Reveal cards from your deck until revealing an Action. Set it aside and discard the rest. Put it into your hand at end of turn.;;(N+1);;;;;;;;Rising Sun/Foresight.jpg
-Kintsugi;Rising Sun;Event;$3;Trash a card from your hand. If you've gained a Gold this game, gain a card costing up to $2 more than the trashed card.;;;;;1;;;!1;;Rising Sun/Kintsugi.jpg
-Practice;Rising Sun;Event;$3;You may play an Action card from your hand twice.;P2?;;;;;;;;;Rising Sun/Practice.jpg
-Sea Trade;Rising Sun;Event;$4;+1 Card per Action card you have in play. Trash up to that many cards from your hand.;;+X;;;;;;X;;Rising Sun/Sea_Trade.jpg
-Receive Tribute;Rising Sun;Event;$5;If you've gained at least 3 cards this turn, gain up to 3 differently named Action cards you don't have copies of in play.;;;;;;;;0-3;;Rising Sun/Receive_Tribute.jpg
-Gather;Rising Sun;Event;$7;Gain a card costing exactly $3, a card costing exactly $4, and a card costing exactly $5.;;;;;;;;3;;Rising Sun/Gather.jpg
-Approaching Army;Rising Sun;Prophecy;;After you play an Attack card, +$1.Setup: Add an Attack kingdom card pile to the Supply.;;;;**+$1;;;;;;Rising Sun/Approaching_Army.jpg
-Biding Time;Rising Sun;Prophecy;;At the start of your Clean-up, set aside your hand face down. At the start of your next turn, put those cards into your hand.;;(-X,N+X);;;;;;;;Rising Sun/Biding_Time.jpg
-Bureaucracy;Rising Sun;Prophecy;;When you gain a card that doesn't cost $0, gain a Copper.;;;;;;;;**1;;Rising Sun/Bureaucracy.jpg
-Divine Wind;Rising Sun;Prophecy;;When you remove the last Sun.png, remove all Kingdom card piles from the Supply, and set up 10 new random piles.;;;;;;;;;;Rising Sun/Divine_Wind.jpg
-Enlightenment;Rising Sun;Prophecy;;Treasures are also Actions. When you play a Treasure in an Action phase, instead of following its instructions, +1 Card and +1 Action.;**+1;**+1;;;;;;;;Rising Sun/Enlightenment.jpg
-Flourishing Trade;Rising Sun;Prophecy;;Cards cost $1 less. You may use Action plays as Buys.;;;+X;R1, N... R1;;;;;;Rising Sun/Flourishing_Trade.jpg
-Good Harvest;Rising Sun;Prophecy;;The first time you play each differently named Treasure each turn, first, +1 Buy and +$1.;;;**+1;**+$1;;;;;;Rising Sun/Good_Harvest.jpg
-Great Leader;Rising Sun;Prophecy;;After each Action card you play, +1 Action.;**+1;;;;;;;;;Rising Sun/Great_Leader.jpg
-Growth;Rising Sun;Prophecy;;When you gain a Treasure, gain a cheaper card.;;;;;;;;**1;;Rising Sun/Growth.jpg
-Harsh Winter;Rising Sun;Prophecy;;"When you gain a card on your turn, if there's D on its pile, take it; otherwise put 2D on its pile.";;;;**+ XD;;;;;;Rising Sun/Harsh_Winter.jpg
-Kind Emperor;Rising Sun;Prophecy;;At the start of your turn, and when you remove the last Sun.png: Gain an Action to your hand.;;**+1;;;;;;**1;;Rising Sun/Kind_Emperor.jpg
-Panic;Rising Sun;Prophecy;;When you play a treasure, +2 Buys, and when you discard one from play, return it to its pile.;;;**+2;;**1;;;;;Rising Sun/Panic.jpg
-Progress;Rising Sun;Prophecy;;When you gain a card, put it onto your deck.;;;;;;;;;;Rising Sun/Progress.jpg
-Rapid Expansion;Rising Sun;Prophecy;;When you gain an Action or Treasure, set it aside, and play it at the start of your next turn.;;;;;;;;;;Rising Sun/Rapid_Expansion.jpg
-Sickness;Rising Sun;Prophecy;;"At the start of your turn, choose one: Gain a Curse onto your deck; or discard 3 cards.";;**-3?;;;;;**Self?;**1?;;Rising Sun/Sickness.jpg
+Mountain Shrine;Rising Sun;Action - Omen;5D;+1Sun.png +$2 You may trash a card from your hand. Then if there are any Action cards in the trash, +2 Cards.;;!+2;;+$2;1?;;;;;Rising_Sun/Mountain_Shrine.jpg
+Daimyo;Rising Sun;Action - Command;6D;+1 Card +1 Action The next time you play a non-Command Action card this turn, replay it afterwards.;+1,(P1);+1;;;;;;;;Rising_Sun/Daimyo.jpg
+Artist;Rising Sun;Action;8D;+1 Action +1 Card per card you have exactly one copy of in play.;+1;+X;;;;;;;;Rising_Sun/Artist.jpg
+Fishmonger;Rising Sun;Action - Shadow;$2;+1 Buy +$1You can play this from your deck as if in your hand.;;;+1;+$1;;;;;;Rising_Sun/Fishmonger.jpg
+Snake Witch;Rising Sun;Action - Attack;$2;+1 Card +1 Action If your hand has no duplicate cards, you may reveal it and return this to its pile, to have each other play gain a Curse.;+1;+1;;;!Self;;!1;;;Rising_Sun/Snake_Witch.jpg
+Aristocrat;Rising Sun;Action;$3;"If the number of Aristrocrats you have in play is: 1 or 5: +3 Actions; 2 or 6: +3 Cards; 3 or 7: +$3; 4 or 8: +3 Buys.";!+3;!+3;!+3;!+$3;;;;;;Rising_Sun/Aristocrat.jpg
+Craftsman;Rising Sun;Action;$3;+ 2D Gain a card costing up to $5.;;;;+ 2D;;;;1;;Rising_Sun/Craftsman.jpg
+Riverboat;Rising Sun;Action - Duration;$3;At the start of your next turn, play the set aside card, leaving it there.Setup: Set-aside an unused non-Duration Action card costing $5.;;;;;;;;;;Rising_Sun/Riverboat.jpg
+Root Cellar;Rising Sun;Action;$3;+3 Cards +1 Action + 3D;+1;+3;;+ 3D;;;;;;Rising_Sun/Root_Cellar.jpg
+Alley;Rising Sun;Action - Shadow;$4;+1 Card +1 Action Discard a card.You can play this from your deck as if in your hand.;+1;+1, +1?, -1;;;;;;;;Rising_Sun/Alley.jpg
+Change;Rising Sun;Action;$4;If you have any D, +$3. Otherwise, trash a card from your hand, and gain a card costing more $ than it. + D equal to the difference in $.;;;;!+$3, !+ XD;!1;;;!1;;Rising_Sun/Change.jpg
+Ninja;Rising Sun;Action - Attack - Shadow;$4;+1 Card Each other player discards down to 3 cards in hand.You can play this from your deck as if in your hand.;;+1;;;;;;;;Rising_Sun/Ninja.jpg
+Poet;Rising Sun;Action - Omen;$4;+1Sun.png +1 Card +1 Action Reveal the top card of your deck. If it costs $3 or less, put it into your hand.;+1;+1, !+1;;;;;;;;Rising_Sun/Poet.jpg
+River Shrine;Rising Sun;Action - Omen;$4;+1Sun.png Trash up to 2 cards from your hand. At the start of Clean-up, if you didn't gain any cards during your Buy phase this turn, gain a card costing up to $4.;;;;;0-2;;;!1;;Rising_Sun/River_Shrine.jpg
+Rustic Village;Rising Sun;Action - Omen;$4;+1Sun.png +1 Card +2 Actions You may discard 2 cards for +1 Card.;+2;+1,-2?,!+1;;;;;;;;Rising_Sun/Rustic_Village.jpg
+Gold Mine;Rising Sun;Action;$5;+1 Card +1 Action +1 Buy You may gain a Gold and get + 4D.;+1;+1;+1;+ 4D?;;;;1?;;Rising_Sun/Gold_Mine.jpg
+Imperial Envoy;Rising Sun;Action;$5;+5 Cards +1 Buy + 2D;;+5;+1;+ 2D;;;;;;Rising_Sun/Imperial_Envoy.jpg
+Kitsune;Rising Sun;Action - Attack - Omen;$5;"+1Sun.png Choose two different options: +2 Actions; +$2; each other player gains a Curse; gain a Silver.";+2?;;;+$2?;;;1?;1?;;Rising_Sun/Kitsune.jpg
+Litter;Rising Sun;Action;$5;+2 Cards +2 Actions + 1D;+2;+2;;+ 1D;;;;;;Rising_Sun/Litter.jpg
+Rice Broker;Rising Sun;Action;$5;+1 Action Trash a card from your hand. If it's a Treasure, +2 Cards. If it's an Action, +5 Cards.;+1;!+2,!+5;;;1;;;;;Rising_Sun/Rice_Broker.jpg
+Ronin;Rising Sun;Action - Shadow;$5;Draw until you have 7 cards in hand.You can play this from your deck as if in your hand.;;=7;;;;;;;;Rising_Sun/Ronin.jpg
+Tanuki;Rising Sun;Action - Shadow;$5;Trash a card from your hand. Gain a card costing up to $2 more than it.You can play this from your deck as if in your hand.;;;;;1;;;1;;Rising_Sun/Tanuki.jpg
+Tea House;Rising Sun;Action - Omen;$5;+1Sun.png +1 Card +1 Action +$2;+1;+1;;+$2;;;;;;Rising_Sun/Tea_House.jpg
+Samurai;Rising Sun;Action - Duration - Attack;$6;Each other player discards down to 3 cards in hand (once). At the start of each of your turns this game, +$1. (This stays in play.);;;;N... +$1;;;;;;Rising_Sun/Samurai.jpg
+Rice;Rising Sun;Treasure;$7;+1 Buy +$1 per different type among cards you have in play.;;;+1;+$X;;;;;;Rising_Sun/Rice.jpg
+Continue;Rising Sun;Event;8D;Once per turn: Gain a non-Attack Action card costing up to $4. Return to your Action phase and play it. +1 Action and +1 Buy.;+1;;+1;;;;;1;;Rising_Sun/Continue.jpg
+Amass;Rising Sun;Event;$2;If you have no Action cards in play, gain an Action card costing up to $5.;;;;;;;;!1;;Rising_Sun/Amass.jpg
+Asceticism;Rising Sun;Event;$2;Pay any amount of $ to trash that many cards from your hand.;;;;-$X;X;;;;;Rising_Sun/Asceticism.jpg
+Credit;Rising Sun;Event;$2;Gain an Action or Treasure costing up to $8. + D equal to its cost.;;;;+ XD;;;;1;;Rising_Sun/Credit.jpg
+Foresight;Rising Sun;Event;$2;Reveal cards from your deck until revealing an Action. Set it aside and discard the rest. Put it into your hand at end of turn.;;(N+1);;;;;;;;Rising_Sun/Foresight.jpg
+Kintsugi;Rising Sun;Event;$3;Trash a card from your hand. If you've gained a Gold this game, gain a card costing up to $2 more than the trashed card.;;;;;1;;;!1;;Rising_Sun/Kintsugi.jpg
+Practice;Rising Sun;Event;$3;You may play an Action card from your hand twice.;P2?;;;;;;;;;Rising_Sun/Practice.jpg
+Sea Trade;Rising Sun;Event;$4;+1 Card per Action card you have in play. Trash up to that many cards from your hand.;;+X;;;;;;X;;Rising_Sun/Sea_Trade.jpg
+Receive Tribute;Rising Sun;Event;$5;If you've gained at least 3 cards this turn, gain up to 3 differently named Action cards you don't have copies of in play.;;;;;;;;0-3;;Rising_Sun/Receive_Tribute.jpg
+Gather;Rising Sun;Event;$7;Gain a card costing exactly $3, a card costing exactly $4, and a card costing exactly $5.;;;;;;;;3;;Rising_Sun/Gather.jpg
+Approaching Army;Rising Sun;Prophecy;;After you play an Attack card, +$1.Setup: Add an Attack kingdom card pile to the Supply.;;;;**+$1;;;;;;Rising_Sun/Approaching_Army.jpg
+Biding Time;Rising Sun;Prophecy;;At the start of your Clean-up, set aside your hand face down. At the start of your next turn, put those cards into your hand.;;(-X,N+X);;;;;;;;Rising_Sun/Biding_Time.jpg
+Bureaucracy;Rising Sun;Prophecy;;When you gain a card that doesn't cost $0, gain a Copper.;;;;;;;;**1;;Rising_Sun/Bureaucracy.jpg
+Divine Wind;Rising Sun;Prophecy;;When you remove the last Sun.png, remove all Kingdom card piles from the Supply, and set up 10 new random piles.;;;;;;;;;;Rising_Sun/Divine_Wind.jpg
+Enlightenment;Rising Sun;Prophecy;;Treasures are also Actions. When you play a Treasure in an Action phase, instead of following its instructions, +1 Card and +1 Action.;**+1;**+1;;;;;;;;Rising_Sun/Enlightenment.jpg
+Flourishing Trade;Rising Sun;Prophecy;;Cards cost $1 less. You may use Action plays as Buys.;;;+X;R1, N... R1;;;;;;Rising_Sun/Flourishing_Trade.jpg
+Good Harvest;Rising Sun;Prophecy;;The first time you play each differently named Treasure each turn, first, +1 Buy and +$1.;;;**+1;**+$1;;;;;;Rising_Sun/Good_Harvest.jpg
+Great Leader;Rising Sun;Prophecy;;After each Action card you play, +1 Action.;**+1;;;;;;;;;Rising_Sun/Great_Leader.jpg
+Growth;Rising Sun;Prophecy;;When you gain a Treasure, gain a cheaper card.;;;;;;;;**1;;Rising_Sun/Growth.jpg
+Harsh Winter;Rising Sun;Prophecy;;"When you gain a card on your turn, if there's D on its pile, take it; otherwise put 2D on its pile.";;;;**+ XD;;;;;;Rising_Sun/Harsh_Winter.jpg
+Kind Emperor;Rising Sun;Prophecy;;At the start of your turn, and when you remove the last Sun.png: Gain an Action to your hand.;;**+1;;;;;;**1;;Rising_Sun/Kind_Emperor.jpg
+Panic;Rising Sun;Prophecy;;When you play a treasure, +2 Buys, and when you discard one from play, return it to its pile.;;;**+2;;**1;;;;;Rising_Sun/Panic.jpg
+Progress;Rising Sun;Prophecy;;When you gain a card, put it onto your deck.;;;;;;;;;;Rising_Sun/Progress.jpg
+Rapid Expansion;Rising Sun;Prophecy;;When you gain an Action or Treasure, set it aside, and play it at the start of your next turn.;;;;;;;;;;Rising_Sun/Rapid_Expansion.jpg
+Sickness;Rising Sun;Prophecy;;"At the start of your turn, choose one: Gain a Curse onto your deck; or discard 3 cards.";;**-3?;;;;;**Self?;**1?;;Rising_Sun/Sickness.jpg
 Black Market;Promo;Action;$3;+$2  Reveal the top 3 cards of the Black Market deck. Play any number of Treasures from your hand. You may buy one of the revealed cards. Put the rest on the bottom of the Black Market deck in any order.Setup: Make a Black Market deck out of different unused Kingdom cards.;;;(+1);+$2;;;;;;Promo/Black_Market.jpg
 Church;Promo;Action - Duration;$3;+1 Action Set aside up to 3 cards from your hand face down. At the start of your next turn, put them into your hand, then you may trash a card from your hand.;+1;- 0-3(X), N +X;;;N 1?;;;;;Promo/Church.jpg
 Dismantle;Promo;Action;$4;Trash a card from your hand. If it costs $1 or more, gain a cheaper card and a Gold.;;;;;1;;;!2;;Promo/Dismantle.jpg
@@ -835,3 +835,13 @@ Marchland;Promo;Victory;$5;Worth 1 per 3 Victory cards you have (round down).Whe
 Summon;Promo;Event;$5;Gain an Action card costing up to $4. Set it aside. If you did, then at the start of your next turn, play it.;N P1;;;;;;;1;;Promo/Summon.jpg
 Captain;Promo;Action - Duration - Command;$6;Now and at the start of your next turn: Play a non-Duration non-Command Action card from the Supply costing up to $4, leaving it there.;(P1), (N P1);;;;;;;;;Promo/Captain.jpg
 Prince;Promo;Action - Duration - Command;$8;You may set aside (on this) a non-Duration non-Command Action card from your hand costing up to $4. At the start of each of your turns, play that card, leaving it set aside.;N... P1;;;;;;;;;Promo/Prince.jpg
+Lab Rats;Arcana;Action;$4;+2 Cards Trash a card from your hand. When you trash this other than in Clean-up, play it.;;;;;;;;;;Arcana/Lab_Rats.jpg
+Scribe;Arcana;Action;$4;+1 Card +1 Action +1 Buy If you've gained any cards this turn, +1 Card.;;;;;;;;;;Arcana/Scribe.jpg
+Settlement;Arcana;Action;$2;+1 Card +1 Action If a Province has been gained this game, +1 Action.;;;;;;;;;;Arcana/Settlement.jpg
+Survey;Arcana;Action;$3;+3 Cards +1 Action Trash this. In games using this, when you gain a Victory card, you may gain a Survey from the trash.;;;;;;;;;;Arcana/Survey.jpg
+Witch's Apprentice;Arcana;Action - Attack;$5;+2 Cards +1 Buy If you have at least 4 cards in play, each other player gains a Curse. In games using this, start with a Witch's Tower and Herb Garden, and hand size is 6 cards.;;;;;;;;;;Arcana/Witch's_Apprentice.jpg
+Herb Garden;Arcana;Victory;$1;Worth 5 if you have no Silver and no Gold (otherwise worth 0).;;;;;;;;;;Arcana/Herb_Garden.jpg
+Witch's Tower;Arcana;Action;$1;+1 Action If you have an Attack card in play, +2 Cards, then discard a card.;;;;;;;;;;Arcana/Witch's_Tower.jpg
+Cairn;Arcana;Project;$4;When you trash a card, +1 Card.;;;;;;;;;;Arcana/Cairn.jpg
+Expertise;Arcana;Project;$7;When you play an Action card from an empty pile, first, +1 Card.;;;;;;;;;;Arcana/Expertise.jpg
+Geology;Arcana;Project;$6;The first time you gain a Treasure each turn, gain a Gold.;;;;;;;;;;Arcana/Geology.jpg

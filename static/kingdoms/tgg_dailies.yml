@@ -1,3 +1,40 @@
+- cards:
+  - artisan
+  - bureaucrat
+  - butcher
+  - candlestick_maker
+  - gardens
+  - laboratory
+  - sentry
+  - smithy
+  - throne_room
+  - vassal
+  expansions:
+  - Base, 2E
+  - Cornucopia & Guilds, 2E
+  idx: 207315873789547738823029163233801968201
+  name: '2026-12-21'
+  notes:
+    crucial_cards: []
+    ending: []
+    link: ''
+    name: ''
+    openings:
+    - grade: ''
+      t1: ''
+      t1_csos: []
+      t2: ''
+      t2_csos: []
+      type: 4/3|3/4
+    - grade: ''
+      t1: ''
+      t1_csos: []
+      t2: ''
+      t2_csos: []
+      type: 5/2|2/5
+    points: []
+    subtitle: ''
+    turns: []
 - campaign_effects:
   - action_way
   - delayed_joy

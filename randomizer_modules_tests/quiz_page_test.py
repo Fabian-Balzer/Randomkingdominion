@@ -179,7 +179,10 @@ def test_last_run_round_leads_to_summary(app: AppTest) -> None:
     # F2: an Easy run doesn't get the hints badge
     assert not any("Quality hints shown" in m.value for m in app.markdown)
     # T1: the pool, as scores from different pools aren't comparable
-    assert any("🎲 Random · 16 expansions" in m.value for m in app.markdown)
+    assert any(
+        f"🎲 Random · {len(QUIZ_DEFAULT_EXPANSIONS)} expansions" in m.value
+        for m in app.markdown
+    )
     assert any(c.value.startswith("Kingdoms drawn from: ") for c in app.caption)
     # F3: round table, tendencies table and the round details
     rounds_df, tendencies_df = (d.value for d in app.dataframe)
@@ -375,7 +378,10 @@ def test_pool_selection_defaults_to_random_kingdoms_from_default_expansions(
         "source": "random",
         "expansions": list(QUIZ_DEFAULT_EXPANSIONS),
     }
-    assert any("🎲 Random · 16 expansions" in m.value for m in app.markdown)
+    assert any(
+        f"🎲 Random · {len(QUIZ_DEFAULT_EXPANSIONS)} expansions" in m.value
+        for m in app.markdown
+    )
 
 
 def test_too_small_pool_is_explained_before_starting(app: AppTest) -> None:
@@ -435,7 +441,10 @@ def test_curated_kingdom_is_named_once_solved(app: AppTest) -> None:
     _button(app, "Show Solution").click().run()
 
     assert not app.exception
-    assert any("⭐ Recommended · 16 expansions" in m.value for m in app.markdown)
+    assert any(
+        f"⭐ Recommended · {len(QUIZ_DEFAULT_EXPANSIONS)} expansions" in m.value
+        for m in app.markdown
+    )
     assert any(m.value.startswith("⭐ Recommended kingdom *") for m in app.markdown)
 
 

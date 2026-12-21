@@ -1,3 +1,4 @@
+2026-12-21---candlestick_maker, vassal, bureaucrat, gardens, smithy, throne_room, butcher, laboratory, sentry, artisan
 2026-12-20---vineyard, druid(the_earths_gift, the_suns_gift, the_moons_gift), tracker, camel_train, guard_dog, carpenter, city, quartermaster, royal_carriage, treasurer, way_of_the_mouse(infirmary), invest -x stamp_action_way(way_of_the_mouse), twist_delayed_joy, stamp_two_for_one(druid)
 2026-12-19---squire, forager, secret_cave, bridge, crucible, duplicate, herald, butcher, crown, upgrade, sea_trade, banish, shelters
 2026-12-18---sheepdog, cardinal, moneylender, village_green, catacombs, displace, kiln, destrier, wayfarer, animal_fair, toil, pursue

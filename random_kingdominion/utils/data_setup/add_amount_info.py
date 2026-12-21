@@ -51,7 +51,8 @@ def _determine_amount(cso: pd.Series) -> str:
         return "1"
     if "Ruin" in cso.Types:
         return "?"
-    if "Heirloom" in cso.Types:
+    # One per player, like Heirlooms: Witch's Apprentice's start cards
+    if "Heirloom" in cso.Types or cso.Name in ["Witch's Tower", "Herb Garden"]:
         return "2*"
     if "Shelter" in cso.Types:
         return "2*"

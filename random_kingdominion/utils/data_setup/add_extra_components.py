@@ -141,6 +141,7 @@ def _determine_extra_components(cso: pd.Series) -> list[str]:
         "Tournament": ["Prizes"],
         "Joust": ["Rewards"],
         "Young Witch": ["Bane indicator"],
+        "Witch's Apprentice": ["Witch's Tower", "Herb Garden"],
         "Urchin": ["Mercenary"],
         "Hermit": ["Madman"],
         "Marauder": ["Spoils"],
