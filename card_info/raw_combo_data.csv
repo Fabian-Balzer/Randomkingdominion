@@ -108,6 +108,8 @@ Bureaucracy/Peddler;Even with Bureaucracy active, you don't gain Coppers off of 
 Bureaucracy/Quarry;With Quarries reducing the cost of Action cards to 0, you can circumvent having to gain Coppers when buying them once Bureaucracy is active.;Weak Synergy;;
 Cabin Boy/Shaman;Playing Cabin Boys becomes very attractive with Shaman around, as you can trash it at the start of your turn to gain another Cabin Boy or stronger Duration, and immediately regain it from the trash (also circumventing having to gain a junk card). Having at least a pair of them is recommended.;Combo;https://youtu.be/CIU-wdDhHEM;Fabi: Daily playthrough
 Cage/Deliver;Don't miss out on the Deliver/Cage  opening, especially powerful on the 4/3 or 5/2 as you'll get to set aside a bunch on t2 already.;Weak Synergy;;
+Cairn/Procession;Drawing extra cards after trashing your Actions can enable powerful chains.;Weak Synergy;;
+Cairn/Survey;With Cairn, you'll draw an extra card for each Survey played, enabling this to be a monolithic rush.;Rush;;
 Canal/Poet;Reducing the cost of cards enables Poets to draw each other, and also other $4 cards.;Synergy;;
 Capital/Crypt;As long as you stash away your Capitals in Crypts, you never have to take the 6D.;Combo;;
 Capital/Herbalist;Even if you topdeck a Capital via Herbalist, you still have to take the debt.;Nombo;;
@@ -156,6 +158,7 @@ City-State/Guildmaster;Strong synergy, especially with gainers. It allows to pla
 City-State/Siren;If you gain a Siren and use City-State to play it, it no longer requires you to trash an Action card from your hand in order to not trash the Siren.;Weak Synergy;;
 Clerk/Piazza;Getting hit by Clerk's attack provides reliable setup for Piazza hitting an Action card.;Counter;;
 Cobbler/Haunted Woods;Night cards are heavily disincentivized with Haunted Woods around, as you will have to topdeck your hand whenever buying cards, which happens before you would be able to play any Night cards.;Counter;;
+Cobbler/Scribe;Gaining a card at the beginning of your turn immediately triggers Scribes' conditional +Card, turning them into strong Laboratories you can gain to hand.;Synergy;;
 Cobbler/Shepherd;Cobblers are great flexible start-of-turn gainers that allow you to pick up Shepherds or Estates as needed to kick off your turns.;Synergy;https://youtu.be/iKT1IgYlqrw;Fabi: Daily playthrough
 Collection/Enlightenment;As soon as Enlightenment is active, it becomes even more attractive to get more Collections, as all Treasures will also be Actions. Don't forget to then use your spare buys for Coppers as they'll yield points and are neutral within your deck.;Combo;;
 Collection/Stampede;Securing at least 5 Collections should be a priority, as you can indefinitely rack up 50 VP/turn by just playing those, and double Stampeding.;Rush;;
@@ -338,7 +341,7 @@ Herald/Secret Passage;With SP, you can set up reliable Herald reveals.;Weak Syne
 Herbalist/Panic;With Herbalist, you may save Treasures from Panic. This can be relevant with kingdom Treasures or Loot you might want to keep in deck.;Weak Synergy;;
 Hermit/Market Square;Used to be even more potent, but building for a megaturn after stashing a bunch of Gold, Market Squares and Madmen into your deck is still a viable strategy.;Combo;https://www.youtube.com/watch?v=CX_BPab6Ydw & https://www.youtube.com/watch?v=BK1NUq82CDc&t=1129;tracer: Showcase video & VRSmith vs catstealer DOC match
 Hideout/Watchtower;Hideout trashing Estates would gain you Curses which you may trash with Watchtower in hand. On top of that, Hideout also is a handsize-decreasing Village, nice for playing Watchtower afterwards.;Weak Synergy;;
-Highway/Poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Weak Synergy;;
+Highway/Poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Synergy;;
 Horse/Monkey;With Monkey around, gaining Horses with {Horse} will usually be much less attractive.;Counter;;
 Horse/Procession;Horses are insane Procession targets. Whatever you do, using {Horse} to stuff Horses and Processions into the deck as soon as possible is usually a winning move.;Combo;;
 Hunter/Patron;Minor reveal synergy - revealing Patrons from your deck generates Coffers, and when revealing multiple, you can even discard them and reveal them again.;Weak Synergy;;
@@ -364,6 +367,7 @@ Keep/Panic;Once Panic is active, thinking about which Treasures to keep in your 
 Keep/Search;Even if no pile empties during the game, having a few Searches in play at the end (when the last Province is bought) can be game-deciding.;Weak Synergy;;
 King's Court/Way of the Rat;Pairing two KCs with a draw card (at least Moat-like) and two Treasures in hand while having an empty deck/discard will allow you to pile out KCs and the draw card by KC/KC, Rat the first KC play, KC the draw card, ratting its first play and then drawing those four cards, and then repeating that.;Combo;https://www.youtube.com/watch?v=qlhmye5vg8E;ceviri: Showcase video
 Knights/Trail;Having a Trail trashed from the top of your deck will allow you to draw a card.;Counter;;
+Lab Rats/Cathedral;Trashing Lab Rats at the start of your turn allows you to play them non-terminally, and with a few of them in deck get a chain going. Just be careful to leave a bit of junk in your deck.;Combo;;
 Landing Party/Launch;You get to play Treasures to topdeck the Landing Parties, and can then Launch.;Combo;;
 Landing Party/Patient;[Only if Patient is on a Treasure] - By setting aside a Patient Treasure, you can ensure that you topdeck Landing Parties at the beginning of the next turn.;Synergy;;
 Landing Party/Reap;By buying Reap, you can ensure that you topdeck Landing Parties at the beginning of the next turn.;Synergy;;
@@ -379,8 +383,10 @@ Loot/Museum;Any unique Loot you manage to pull will be worth 2 VP at the end of 
 Loot/Panic;Once Panic is active, Loots will return to the top of their pile (so the next Loot gain will pick them up) when discarded from play, so unless you pull Endless Chalice, Spell Scroll or Jewels, they are usually not worth going for if Panic is likely to activate.;Nombo;;
 Loot/Siren;If you pull Insignia from the Loots pile, you can use it to topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
 Loot/Treasurer;Pulling Spell Scroll from the Loots can autopile Treasurers.;Combo;https://youtu.be/ZJHwaJ_8iQ4?si=3rFcZQnULMDg1rbg&t=2618;JNails: DOC 2025 match
+Lurker/Lab Rats;You can trash Lab Rats from the supply to instantly play it (which also pseudo-gains it), turning Lurker into a flexible Laboratory variant. However, be careful not to over-Rats.;Synergy;;
 Lurker/Mountain Shrine;Lurker allows you to put Actions into the trash (and remove them), enabling to activate or deactivate MS's draw effect;Weak Synergy;;
 Lurker/Necromancer;You can add or remove targets for Necromancer from the trash using Lurker, even denying your opponent of the use of certain Zombies.;Weak Synergy;;
+Lurker/Survey;You can play Survey and then gain it back from the trash via Lurker, which turns Survey into Laboratory in terms of draw/deck size. Also, if there are no Surveys in the trash and you are likely to gain a Victory card this turn, you can Lurk one into the trash to gain it for free later.;Synergy;;
 Lurker/Trail;"Allows to play Lurker as a Village while stuffing a Trail into your deck; especially nice if you can benefit from the Trails otherwise.";Synergy;;
 Magnate/Patron;Minor synergy, as playing Magnate with Patrons in hand can potentially yield a bunch of Coffers, but on the other hand won't draw you any cards.;Weak Synergy;;
 Mapmaker/Quartermaster;With one or two Quartermasters in play, you can gain an Estate at the start of your turn to kick off your Mapmakers, and even put other ones into your hand first. Just make sure you don't react too many on your opponents turn to cause Mapmakerless shuffles.;Weak Synergy;;
@@ -546,6 +552,10 @@ Way of the Turtle/Wizards;Playing Conjurer as Way of the Turtle will make you un
 Weaver/Night Watchman;Sometimes, this can enable a rush as Weavers can gain more Night Watchmen to your hand. Look for cost reduction (like Canal or Flourishing Trade) or cheap Victory cards to go along with it, otherwise it's usually not that impressive.;Weak Synergy;;
 Weaver/Rebuild;Clearing your deck of green can sometimes enable you to discard lots of Weavers, gaining lots of cards in the process.;Weak Synergy;;
 Weaver/Way of the Mole;Discarding a Weaver with Way of the Mole allows you to play it either for its usual effects, or as another Mole, allowing you to draw 6 cards in total, and giving you an extra Action.;Combo;https://www.youtube.com/watch?v=r7SIq4upuFg;JNails: League match
+Witch's Apprentice/Clerk;Both Witch's Apprentice and Witch's Tower mildly benefit from playing Clerk at the start of your turn.;Weak Synergy;;
+Witch's Apprentice/Duration Attack;Both Witch's Apprentice and Witch's Tower mildly benefit from having {Duration Attack} in play at the start of your turn.;Weak Synergy;;
+Witch's Apprentice/Quest;With starting handsize of 6, Quest can be activated more easily, and you may even open double Gold.;Weak Synergy;;
+Witch's Apprentice/Tragic Hero;With starting handsize of 6, Tragic Heroes played at the start of your turn will be popped immediately.;Weak Synergy;;
 band_of_nomads/siren;If you gain a Siren and somehow trigger a shuffle (e.g. on t2) by drawing a card using Band of Nomads, you are no longer required to trash an Action card for the Siren to stay in your deck.;Weak Synergy;;
 crown/landing_party;Playing Crown as the first card will allow you to topdeck your Landing Parties each turn, which is especially powerful if you can pair it with a cantrip to draw into those.;Synergy;;
 farmhands/landing_party;Setting aside Treasures to play them at the start of your turn might sometimes be worth it to trigger the Landing Party topdecking.;Weak Synergy;;
@@ -564,11 +574,3 @@ sailor/siren;If you gain a Siren and use Sailor to play the Siren, Siren no long
 siren/trappers_lodge;If you gain a Siren and topdeck it using Trapper's Lodge, you don't need to trash an Action card in order for it to stay in your deck.;Weak Synergy;;
 siren/travelling_fair;If you gain a Siren and topdeck it using Travelling Fair, you don't need to trash an Action card in order for it to stay in your deck.;Weak Synergy;;
 siren/way_of_the_seal;If you gain a Siren and topdeck it using Way of the Seal, you don't need to trash an Action card in order for it to stay in your deck.;Weak Synergy;;
-Cobbler/Scribe;Gaining a card at the beginning of your turn immediately triggers Scribes' conditional +Card, turning them into strong Laboratories you can gain to hand.;Synergy;;
-Cairn/Procession;Drawing extra cards after trashing your Actions can enable powerful chains.;Weak Synergy;;
-Witch's Apprentice/Duration Attack;Both Witch's Apprentice and Witch's Tower mildly benefit from having {Duration Attack} in play at the start of your turn.;Weak Synergy;;
-Witch's Apprentice/Clerk;Both Witch's Apprentice and Witch's Tower mildly benefit from playing Clerk at the start of your turn.;Weak Synergy;;
-Cairn/Survey;With Cairn, you'll draw an extra card for each Survey played, enabling this to be a monolithic rush.;Rush;;
-Lurker/Lab Rats;You can trash Lab Rats from the supply to instantly play it (which also pseudo-gains it), turning Lurker into a flexible Laboratory variant. However, be careful not to over-Rats.;Synergy;;
-Lurker/Survey;You can play Survey and then gain it back from the trash via Lurker, which turns Survey into Laboratory in terms of draw/deck size. Also, if there are no Surveys in the trash and you are likely to gain a Victory card this turn, you can Lurk one into the trash to gain it for free later.;Synergy;;
-Lab Rats/Cathedral;Trashing Lab Rats at the start of your turn allows you to play them non-terminally, and with a few of them in deck get a chain going. Just be careful to leave a bit of junk in your deck.;Combo;;

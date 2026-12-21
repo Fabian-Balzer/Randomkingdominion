@@ -71,15 +71,15 @@ def _log_combo_or_inter_changes(
         return comb_str
 
     for _, row in added.iterrows():
-        changelog_text += f"#### {_get_comb_str(row)}\n{row[rule_colname]}\n"
+        changelog_text += f"+ {_get_comb_str(row)}\n{row[rule_colname]}\n"
     if len(changed) > 0:
         changelog_text += f"\n### Changed {num_changed} {change_type.capitalize()}s\n\n"
     for _, row in changed.iterrows():
-        changelog_text += f"#### {_get_comb_str(row, '_new')}\n{row[rule_colname + '_old']}\n*HAS BEEN CHANGED TO*\n{row[rule_colname + '_new']}\n"
+        changelog_text += f"= {_get_comb_str(row, '_new')}\n{row[rule_colname + '_old']}\n*HAS BEEN CHANGED TO*\n{row[rule_colname + '_new']}\n"
     if len(removed) > 0:
         changelog_text += f"\n### Removed {num_removed} {change_type.capitalize()}s\n\n"
     for _, row in removed.iterrows():
-        changelog_text += f"#### {_get_comb_str(row)}\n{row[rule_colname]}\n"
+        changelog_text += f"- {_get_comb_str(row)}\n{row[rule_colname]}\n"
     # Write to changelog file
     fpath_changelog = PATH_CARD_INFO.joinpath(f"{change_type}_changelog.md")
     fpath_changelog.touch(exist_ok=True)

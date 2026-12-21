@@ -99,6 +99,7 @@ black_market;haunted_woods;Haunted Woods can shut down Black Market, as you are 
 black_market;keep;Keep heavily incentivizes going for Treasures from the Black Market deck, as each will give you uncontested 5 VP.;Combo;;
 black_market;museum;Each unique card from the Black Market will be worth an additional 2 VP with Museum around.;Synergy;;
 black_market;tactician;Playing Black Market before Tactician allows you to get your Treasures into play before discarding your hand. Just remember to keep a card in hand to discard for Tactician.;Synergy;;
+blockade;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Blockade in play at the start of your turn.;Weak Synergy;;
 bonfire;jack_of_all_trades;Bonfire can trash your Coppers rather quickly while Jack of all Trades can take care of the Estates while adding Silver payload, making for a fast moneyish strategy. You might want to supplement it with other kingdom cards though.;Synergy;;
 bridge;capitalism;With Capitalism active, you can play Bridges nonterminally, which quickly scales up.;Weak Synergy;;
 bridge;flagship;Monolithically just getting 6 Flagships in play and then playing a single Bridge will enable you to pile Provinces in about 12 turns if uncontested.;Combo;;
@@ -107,6 +108,7 @@ bridge;practice;With lots of draw, it might be worth gunning for just having 4 B
 bridge;royal_carriage;Getting 6 Royal Carriages on the mat an pairing that with a single Bridge will enable you to pile Provinces in about 12 turns if uncontested.;Combo;;
 bridge;way_of_the_turtle;Playing Bridges as Way of the Turtle can lead to a megaturn, but might take a while to set up, so usually some support is needed.;Weak Synergy;;
 bridge_troll;poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Synergy;;
+bridge_troll;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Bridge Troll in play at the start of your turn.;Weak Synergy;;
 broker;league_of_shopkeepers;Racking up 10 Favors can make Brokers pretty strong, providing Actions, Buys, and flexibility when trashing stuff.;Weak Synergy;Fabi: Daily playthrough;https://youtu.be/Nfj0YxBQ8Tg
 bureaucracy;cavalry;Horse gainers such as Cavalry are much worse with Bureaucracy active, as each Horse gain comes with a Copper (bar cost reduction active).;Nombo;;
 bureaucracy;demand;Horse gainers such as Demand are much worse with Bureaucracy active, as each Horse gain comes with a Copper (bar cost reduction active).;Nombo;;
@@ -123,6 +125,8 @@ bureaucracy;stampede;Horse gainers such as Stampede are much worse with Bureaucr
 bureaucracy;supplies;Horse gainers such as Supplies are much worse with Bureaucracy active, as each Horse gain comes with a Copper (bar cost reduction active).;Nombo;;
 cabin_boy;shaman;Playing Cabin Boys becomes very attractive with Shaman around, as you can trash it at the start of your turn to gain another Cabin Boy or stronger Duration, and immediately regain it from the trash (also circumventing having to gain a junk card). Having at least a pair of them is recommended.;Combo;Fabi: Daily playthrough;https://youtu.be/CIU-wdDhHEM
 cage;deliver;Don't miss out on the Deliver/Cage  opening, especially powerful on the 4/3 or 5/2 as you'll get to set aside a bunch on t2 already.;Weak Synergy;;
+cairn;procession;Drawing extra cards after trashing your Actions can enable powerful chains.;Weak Synergy;;
+cairn;survey;With Cairn, you'll draw an extra card for each Survey played, enabling this to be a monolithic rush.;Rush;;
 canal;poet;Reducing the cost of cards enables Poets to draw each other, and also other $4 cards.;Synergy;;
 capital;crypt;As long as you stash away your Capitals in Crypts, you never have to take the 6D.;Combo;;
 capital;herbalist;Even if you topdeck a Capital via Herbalist, you still have to take the debt.;Nombo;;
@@ -138,6 +142,7 @@ captain;ferry;Reducing the cost of Captain with Ferry enables you to pick them u
 carpenter;footpad;With Footpad around, Carpenter becomes pretty strong, and with an empty deck and discard pile, Carpenter can even autopile as long as on other piles are empty.;Synergy;;
 castles;keep;With Keep around, Humble Castle will be worth 5 extra VP, sometimes even making it worth opening.;Weak Synergy;;
 castles;museum;Castles are worth an extra 2 VP with Museum around.;Weak Synergy;;
+cathedral;lab_rats;Trashing Lab Rats at the start of your turn allows you to play them non-terminally, and with a few of them in deck get a chain going. Just be careful to leave a bit of junk in your deck.;Combo;;
 cavalry;collection;Getting Collections in play before returning to your Action phase and gaining more cards (such as Horses from Cavalry plays) is a good way to rack up VP quickly.;Synergy;;
 cavalry;conclave;Horses are great targets for Conclave as they will leave play.;Weak Synergy;;
 cavalry;harsh_winter;Since Harsh Winter puts debt on any pile (including Horses), gaining a bunch of Horses with Cavalry is usually pretty punishing.;Nombo;;
@@ -175,8 +180,10 @@ city_quarter;enlightenment;As soon as Enlightenment is active, City Quarter can 
 city_quarter;mirror;With Mirror, you can gain additional City Quarters for $3 each without the need for extra buys.;Synergy;;
 city_quarter;patron;Revealing your hand with a few Patrons in it generates Coffers while drawing you cards.;Combo;;
 clerk;piazza;Getting hit by Clerk's attack provides reliable setup for Piazza hitting an Action card.;Counter;;
+clerk;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from playing Clerk at the start of your turn.;Weak Synergy;;
 cobbler;haunted_woods;Night cards are heavily disincentivized with Haunted Woods around, as you will have to topdeck your hand whenever buying cards, which happens before you would be able to play any Night cards.;Counter;;
 cobbler;prepare;Preparing a Night card such as Cobbler will prevent you from being able to play it during your Night phase, and at the start of your next turn, it will just be discarded.;Nombo;;
+cobbler;scribe;Gaining a card at the beginning of your turn immediately triggers Scribes' conditional +Card, turning them into strong Laboratories you can gain to hand.;Synergy;;
 cobbler;shepherd;Cobblers are great flexible start-of-turn gainers that allow you to pick up Shepherds or Estates as needed to kick off your turns.;Synergy;Fabi: Daily playthrough;https://youtu.be/iKT1IgYlqrw
 collection;enlightenment;As soon as Enlightenment is active, it becomes even more attractive to get more Collections, as all Treasures will also be Actions. Don't forget to then use your spare buys for Coppers as they'll yield points and are neutral within your deck.;Combo;;
 collection;stampede;Securing at least 5 Collections should be a priority, as you can indefinitely rack up 50 VP/turn by just playing those, and double Stampeding.;Rush;;
@@ -196,6 +203,7 @@ conclave;way_of_the_chameleon;With Way of the Chameleon, Conclaves become flexib
 continue;hermit;"Continuing for Hermit lets you gain Madman rather easily, as you exchange Hermits after *any* buy phase; if you don't buy any cards in your last one, you are set.";Combo;;
 continue;landing_party;You get to play Treasures to topdeck the Landing Parties, and can then Continue.;Combo;;
 continue;treasure_map;Good way to get loads of Golds into your deck quickly.;Weak Synergy;;
+corsair;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Corsair in play at the start of your turn.;Weak Synergy;;
 courtier;patron;Minor reveal synergy to generate Coffers while revealing Patron to Courtier, and Patron is also a dual-type card.;Weak Synergy;;
 crafters_guild;piazza;Crafter's Guild provides reliable setup to immediately play Action cards you gain onto the top of your deck.;Synergy;;
 crew;piazza;Crew topdecking itself at the start of your turn provides reliable setup for Piazza, letting you start with three extra cards in hand reliably.;Synergy;;
@@ -233,6 +241,7 @@ cutthroat;museum;Any unique Loot you manage to pull will be worth 2 VP at the en
 cutthroat;panic;Once Panic is active, Loots will return to the top of their pile (so the next Loot gain will pick them up) when discarded from play, so unless you pull Endless Chalice, Spell Scroll or Jewels, they are usually not worth going for if Panic is likely to activate.;Nombo;;
 cutthroat;siren;If you pull Insignia from the Loots pile, you can use it to topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
 cutthroat;treasurer;Pulling Spell Scroll from the Loots can autopile Treasurers.;Combo;;
+cutthroat;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Cutthroat in play at the start of your turn.;Weak Synergy;;
 daimyo;enlightenment;As soon as Enlightenment is active, playing a Daimyo before ending your Action phase will let you double-play Treasures for their Treasure effect.;Synergy;Fabi: Daily playthrough;https://youtu.be/eJEdtWTF01g
 daimyo;joust;Being able to combine Renown with a couple of Daimyos is usually game-winning;Combo;Fabi: Daily playthrough;https://youtu.be/eJEdtWTF01g?si=Yg0H_9P1F0xeeKbI&t=1240
 daimyo;kings_court;Very loopy replays of King's Court are possible here.;Synergy;Fabi: Daily playthrough;https://youtu.be/eDWcrB-qDFU?t=1298
@@ -274,6 +283,7 @@ enchantress;fishmonger;When under the Enchantress attack, playing Fishmonger fro
 enchantress;ninja;When under the Enchantress attack, playing Ninja from your deck is essentially a Laboratory.;Counter;;
 enchantress;ronin;When under the Enchantress attack, playing Ronin from your deck is essentially a Laboratory.;Counter;;
 enchantress;tanuki;When under the Enchantress attack, playing Tanuki from your deck is essentially a Laboratory.;Counter;Fabi: Daily playthrough;https://youtu.be/w3CiNnrfKCk
+enchantress;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Enchantress in play at the start of your turn.;Weak Synergy;;
 enlarge;shaman;With Shaman around, you can trash a valuable card at the start of your turn with Enlarge, regaining it immediately (also circumventing having to gain a junk card).;Synergy;;
 enlightenment;falconer;As soon as Enlightenment is active, Falconer can be activated by any Treasure gain.;Weak Synergy;;
 enlightenment;fellowship_of_scribes;With Enlightenment active, Scribes might allow you to draw during your Buy phase.;Weak Synergy;;
@@ -365,6 +375,7 @@ forum;quarry;With two or three Quarries, you can threaten to immediately pile Fo
 forum;trail;Forum discards, Trail activates on discard, effectively turning Forum into a drawing Village.;Synergy;;
 forum;village_green;Forum discards, VG activates on discard, effectively turning Forum into a drawing Village.;Synergy;;
 fountain;panic;What at first sounds like a nombo as you'll probably get rid of your Coppers early on with Panic active, the extra buys from Panic can threaten to finish the game with buying 10 Coppers for a nice Boost in VP.;Synergy;;
+frigate;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Frigate in play at the start of your turn.;Weak Synergy;;
 gamble;souk;"Can quickly generate a lot of money. The goal is to have an empty hand during your buy phase and Gamble into a bunch of Souks, which will autopile at that point. One should focus on trashing out the Estates; opening double Silver should be a good way to get going.";Rush;tracer: Showcase video;https://www.youtube.com/watch?v=rhAnK12c-Zg
 gamble;stockpile;Buying Stockpiles with an empty deck and discard pile and Gambling back into them can generate a lot of money and Buys.;Synergy;;
 gardens;groom;A rush out of the books - stock up on Grooms, then nail the Gardens, and finish up on Estates.;Rush;Fabi: Campaign playthrough;https://youtu.be/x6PCwHq2Fyk
@@ -377,6 +388,7 @@ gatekeeper;prosper;Playing Gatekeeper before your opponent gains Loot via Prospe
 gatekeeper;sack_of_loot;Playing Gatekeeper before your opponent gains Loot via Sack of Loot will usually prevent them from getting the Loot into their deck.;Counter;;
 gatekeeper;search;Playing Gatekeeper before your opponent gains Loot via Search will usually prevent them from getting the Loot into their deck.;Counter;;
 gatekeeper;wealthy_village;Playing Gatekeeper before your opponent gains Loot via Wealthy Village will usually prevent them from getting the Loot into their deck.;Counter;;
+gatekeeper;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Gatekeeper in play at the start of your turn.;Weak Synergy;;
 gear;trade;By opening double Gear, aiming to Trade away Estates ASAP, and going for a third Gear and some Treasures soon, you are in for a fast-paced money strategy.;Synergy;;
 ghost;prepare;Preparing a Night card such as Ghost will prevent you from being able to play it during your Night phase, and at the start of your next turn, it will just be discarded.;Nombo;;
 ghost_town;haunted_woods;Night cards are heavily disincentivized with Haunted Woods around, as you will have to topdeck your hand whenever buying cards, which happens before you would be able to play any Night cards. When buying Ghost Town while under the HW attack, it even topdecked immediately instead of gained to your hand.;Counter;;
@@ -417,12 +429,14 @@ haunted_woods;night_watchman;Night cards are heavily disincentivized with Haunte
 haunted_woods;raider;Night cards are heavily disincentivized with Haunted Woods around, as you will have to topdeck your hand whenever buying cards, which happens before you would be able to play any Night cards.;Counter;;
 haunted_woods;summon;Summon gets around Haunted Woods' attack, which is great as long as you don't mind only picking up cards that cost $4 or less.;Counter;;
 haunted_woods;vampire;Night cards are heavily disincentivized with Haunted Woods around, as you will have to topdeck your hand whenever buying cards, which happens before you would be able to play any Night cards.;Counter;;
+haunted_woods;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Haunted Woods in play at the start of your turn.;Weak Synergy;;
 herald;secret_passage;With SP, you can set up reliable Herald reveals.;Weak Synergy;;
 herbalist;panic;With Herbalist, you may save Treasures from Panic. This can be relevant with kingdom Treasures or Loot you might want to keep in deck.;Weak Synergy;;
 hermit;launch;"Launching after having played a Hermit lets you gain Madman rather easily, as you exchange Hermits after *any* buy phase; if you don't buy any cards before Launching, you are set.";Combo;;
 hermit;market_square;Used to be even more potent, but building for a megaturn after stashing a bunch of Gold, Market Squares and Madmen into your deck is still a viable strategy.;Combo;tracer: Showcase video;https://www.youtube.com/watch?v=CX_BPab6Ydw
 hideout;watchtower;Hideout trashing Estates would gain you Curses which you may trash with Watchtower in hand. On top of that, Hideout also is a handsize-decreasing Village, nice for playing Watchtower afterwards.;Weak Synergy;;
-highway;poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Weak Synergy;;
+highway;poet;Reducing the cost of cards enables Poets to draw each other, and also other expensive cards.;Synergy;;
+highwayman;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Highwayman in play at the start of your turn.;Weak Synergy;;
 hostelry;monkey;With Monkey around, gaining Horses with Hostelry will usually be much less attractive.;Counter;;
 hostelry;procession;Horses are insane Procession targets. Whatever you do, using Hostelry to stuff Horses and Processions into the deck as soon as possible is usually a winning move.;Combo;;
 hunter;patron;Minor reveal synergy - revealing Patrons from your deck generates Coffers, and when revealing multiple, you can even discard them and reveal them again.;Weak Synergy;;
@@ -466,6 +480,7 @@ keep;search;Even if no pile empties during the game, having a few Searches in pl
 keep;wealthy_village;Keep heavily incentivizes going for Loot, as each unique one will represent at least 5 VP over your opponent.;Combo;;
 kings_court;way_of_the_rat;Pairing two KCs with a draw card (at least Moat-like) and two Treasures in hand while having an empty deck/discard will allow you to pile out KCs and the draw card by KC/KC, Rat the first KC play, KC the draw card, ratting its first play and then drawing those four cards, and then repeating that.;Combo;ceviri: Showcase video;https://www.youtube.com/watch?v=qlhmye5vg8E
 knights;trail;Having a Trail trashed from the top of your deck will allow you to draw a card.;Counter;;
+lab_rats;lurker;You can trash Lab Rats from the supply to instantly play it (which also pseudo-gains it), turning Lurker into a flexible Laboratory variant. However, be careful not to over-Rats.;Synergy;;
 landing_party;launch;You get to play Treasures to topdeck the Landing Parties, and can then Launch. First playing Treasures to topdeck your Landing Parties each turn and then Launching into them can be a neat boost for consistency.;Combo;;
 landing_party;patient;[Only if Patient is on a Treasure] - By setting aside a Patient Treasure, you can ensure that you topdeck Landing Parties at the beginning of the next turn.;Synergy;;
 landing_party;prepare;Preparing Treasures will enable you to topdeck your Landing Parties each turn, which is especially powerful if you can pair it with a cantrip to draw into those.;Synergy;;
@@ -487,6 +502,7 @@ looting;siren;If you pull Insignia from the Loots pile, you can use it to topdec
 looting;treasurer;Pulling Spell Scroll from the Loots can autopile Treasurers.;Combo;;
 lurker;mountain_shrine;Lurker allows you to put Actions into the trash (and remove them), enabling to activate or deactivate MS's draw effect;Weak Synergy;;
 lurker;necromancer;You can add or remove targets for Necromancer from the trash using Lurker, even denying your opponent of the use of certain Zombies.;Weak Synergy;;
+lurker;survey;You can play Survey and then gain it back from the trash via Lurker, which turns Survey into Laboratory in terms of draw/deck size. Also, if there are no Surveys in the trash and you are likely to gain a Victory card this turn, you can Lurk one into the trash to gain it for free later.;Synergy;;
 lurker;trail;"Allows to play Lurker as a Village while stuffing a Trail into your deck; especially nice if you can benefit from the Trails otherwise.";Synergy;;
 magnate;patron;Minor synergy, as playing Magnate with Patrons in hand can potentially yield a bunch of Coffers, but on the other hand won't draw you any cards.;Weak Synergy;;
 mapmaker;quartermaster;With one or two Quartermasters in play, you can gain an Estate at the start of your turn to kick off your Mapmakers, and even put other ones into your hand first. Just make sure you don't react too many on your opponents turn to cause Mapmakerless shuffles.;Weak Synergy;;
@@ -623,6 +639,8 @@ quartermaster;sheepdog;Quartermaster is a great way to both gain Sheepdogs and t
 quartermaster;sleigh;With Sleigh in hand, you can immediately gain the card you would gain onto Quartermaster to your hand by discarding Sleigh.;Weak Synergy;;
 quartermaster;tools;With Tools, you can easily snatch Quartermasters once your opponent has put one in play.;Weak Synergy;;
 quartermaster;watchtower;With Watchtower in hand, you can immediately gain the card you would gain onto Quartermaster onto your deck.;Weak Synergy;;
+quest;witchs_apprentice;With starting handsize of 6, Quest can be activated more easily, and you may even open double Gold.;Weak Synergy;;
+raider;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Raider in play at the start of your turn.;Weak Synergy;;
 rapid_expansion;siren;If you gain a Siren and set it aside using Rapid Expansion, since it's set aside after being gained, it will stay there even if you fail to trash an Action.;Weak Synergy;;
 rebuild;road_network;The presence of Road Network should slightly disincentivize going for a Rebuild strategy.;Counter;;
 rebuild;scrounge;With Scrounge, you can get Rebuilds into deck quickly, but it also heavily depends on your opponent leaving Estates in the trash for you.;Weak Synergy;;
@@ -651,11 +669,13 @@ rush;snake_witch;By Rushing Snake Witch with an empty hand, you are guaranteed t
 sack_of_loot;siren;If you pull Insignia from the Loots pile, you can use it to topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
 sack_of_loot;treasurer;Pulling Spell Scroll from the Loots can autopile Treasurers.;Combo;;
 sailor;siren;If you gain a Siren and use Sailor to play the Siren, Siren no longer requires you to trash an Action card from your hand in order to not trash the Siren.;Weak Synergy;;
+samurai;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Samurai in play at the start of your turn.;Weak Synergy;;
 scepter;sculptor;[Only if there is cost reduction (e.g., Canal, Inventor, Bridge)] With cost reduction, playing Scepter on Sculptor to gain Scepters autopiles Scepters while generating Villagers.;Synergy;;
 scheme;shepherd;Triggering a shuffle full of green and then topdecking Shepherds can feel great! Just watch out for those discard attacks.;Weak Synergy;;
 scrying_pool;woodworkers_guild;With Woodworkers' Guild, you can trash an Action card into a Scrying Pool without having to gain a Potion.;Weak Synergy;;
 sculptor;sheepdog;Gaining Sheepdogs to hand allows you to immediately play them for draw.;Synergy;;
 sea_chart;secret_passage;With SP, you can set up reliable Sea Chart draws.;Weak Synergy;;
+sea_witch;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Sea Witch in play at the start of your turn.;Weak Synergy;;
 search;siren;If you pull Insignia from the Loots pile, you can use it to topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
 search;treasurer;Pulling Spell Scroll from the Loots can autopile Treasurers.;Combo;;
 secret_cave;treasurer;With Treasurer, you can regain Magic Lamps from the trash in order to gain more Wishes.;Synergy;;
@@ -680,6 +700,7 @@ siren;travelling_fair;If you gain a Siren and topdeck it using Travelling Fair, 
 siren;watchtower;With Watchtower in hand, you can topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
 siren;way_of_the_seal;If you gain a Siren and topdeck it using Way of the Seal, you don't need to trash an Action card in order for it to stay in your deck.;Weak Synergy;;
 siren;wealthy_village;If you pull Insignia from the Loots pile, you can use it to topdeck Sirens without the need for trashing an Action.;Weak Synergy;;
+siren;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Siren in play at the start of your turn.;Weak Synergy;;
 souk;way_of_the_chameleon;With Way of the Chameleon, Souks become +7 Cards, +1 Buy, but deplete any $ you have racked up so far.;Combo;;
 squire;watchtower;[Only if there is an Attack card in the kingdom] With Watchtower in hand, you can immediately trash any Squires you gain and even topdeck the Attack card gained that way if you so want it.;Weak Synergy;;
 stampede;storeroom;Opening Storeroom and Silver, then getting a few Stampedes, pairing this with a Silver and Gold buy when possible can achieve 4 Provinces by turn 9, and 6 Provinces by ~t13, although the deck becomes inconsistent at that point. A second Storeroom can help with consistency, but it's not clear whether it's worth it.;Combo; ;
@@ -687,6 +708,7 @@ stockpile;treasurer;Trashing and regaining Stockpiles with Treasurer can un-exil
 stockpile;villa;Buying Stockpiles, discarding copies from Exile, returning to your Action phase with a Villa buy, and redrawing them can generate a lot of money.;Synergy;;
 storeroom;tactician;Playing Storeroom before Tactician allows you to get some value out of your Treasures and handsize in general. Just remember that you need to keep at least one card in hand to discard.;Weak Synergy;;
 summon;swamp_hag;Summon gets around Swamp Hag's attack, which is great as long as you don't mind only picking up cards that cost $4 or less.;Counter;;
+swamp_hag;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Swamp Hag in play at the start of your turn.;Weak Synergy;;
 swindler;trail;Having a Trail trashed from the top of your deck will allow you to draw a card, and gain you another $4-cost card.;Counter;;
 tactician;toil;Toil is a great way to play Tactician after having played your Treasures.;Combo;;
 tactician;vault;Playing Vault before Tactician allows you to get some value out of your Treasures and handsize in general. Just remember that you need to keep at least one card in hand to discard.;Weak Synergy;;
@@ -694,6 +716,7 @@ tanuki;way_of_the_mule;Playing Tanukis from your deck using Way of the Mule esse
 tanuki;way_of_the_otter;Playing Tanukis from your deck using Way of the Otter essentially turns them into flexible, reliable Smithies that are available whenever you shuffle.;Synergy;;
 tanuki;way_of_the_ox;Playing Tanukis from your deck using Way of the Ox essentially turns them into flexible, reliable Villages that are available whenever you shuffle.;Combo;;
 tanuki;way_of_the_pig;Playing Tanukis from your deck using Way of the Pig essentially turns them into flexible, reliable Laboratories that are available whenever you shuffle.;Combo;;
+tragic_hero;witchs_apprentice;With starting handsize of 6, Tragic Heroes played at the start of your turn will be popped immediately.;Weak Synergy;;
 trail;warrior;Having a Trail trashed from the top of your deck will allow you to draw a card.;Counter;;
 trail;way_of_the_butterfly;With Trail and Butterfly around, by buying Trail with $4, you can immediately Butterfly it to open with a $5 cost card instead.;Weak Synergy;;
 trail;way_of_the_mole;Discarding a Trail with Way of the Mole allows you to play it either for its usual effects, or as another Mole, allowing you to draw 6 cards in total, and giving you an extra Action.;Combo;;
@@ -703,6 +726,7 @@ university;woodworkers_guild;With Woodworkers' Guild, you can trash an Action ca
 villa;way_of_the_butterfly;With Villa and Butterfly around, by buying Villa with $4, you can immediately Butterfly it to open with a $5 cost card instead.;Weak Synergy;;
 villa;way_of_the_owl;Buying a Villa after playing all of your Treasures and then Owling it offers a great way to draw. Just be careful you account for the extra Buy you might need :);Synergy;;
 village_green;way_of_the_mole;Discarding a Village Green with Way of the Mole allows you to play it either for its usual effects, or as another Mole, allowing you to draw 6 cards in total, and giving you an extra Action.;Combo;;
+warlord;witchs_apprentice;Both Witch's Apprentice and Witch's Tower mildly benefit from having Warlord in play at the start of your turn.;Weak Synergy;;
 way_of_the_mole;weaver;Discarding a Weaver with Way of the Mole allows you to play it either for its usual effects, or as another Mole, allowing you to draw 6 cards in total, and giving you an extra Action.;Combo;JNails: League match;https://www.youtube.com/watch?v=r7SIq4upuFg
 way_of_the_turtle;werewolf;You can play Werewolf as Way of the Turtle in your Night phase to set it aside for the next turn without needing to spend an Action.;Weak Synergy;;
 way_of_the_turtle;wizards;Playing Conjurer as Way of the Turtle will make you unable to play it normally again (as Duration cards that leave play will cease to function on future turns).;Nombo;;

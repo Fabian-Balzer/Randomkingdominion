@@ -12,14 +12,15 @@ def _set_up_replacements_for_combos(
 ) -> pd.DataFrame:
     """For combos involving a replacement_str (like 'Loot', 'Shadow', or 'Horse'), create new entries for each possible replacement."""
     new_rows = []
+    # CSO1 and CSO2 are sanitized, so a placeholder of several words like
+    # 'Duration Attack' is 'duration_attack' there, not 'duration attack'
+    placeholder_key = sanitize_cso_name(replacement_str)
     for _, row in df.iterrows():
         if replacement_str not in row["CSO1/CSO2"].split("/"):
             continue
         for replacement in replacements:
             other = [
-                cso
-                for cso in (row["CSO1"], row["CSO2"])
-                if cso.lower() != replacement_str.lower()
+                cso for cso in (row["CSO1"], row["CSO2"]) if cso != placeholder_key
             ][0]
             new_csos = sorted([replacement, other])
             repl_name = get_cso_name(replacement)
