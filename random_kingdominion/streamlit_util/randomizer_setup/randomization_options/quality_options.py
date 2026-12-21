@@ -25,12 +25,11 @@ def _build_qual_desc(qual: str):
 
 def _build_qual_exclusion_checkbox(qual: str, config: CustomConfigParser):
     key = f"forbid_{qual}"
-    default: bool = st.session_state.get(
-        key, default=config.getboolean("Qualities", key, fallback=0)
+    st.session_state.setdefault(
+        key, config.getboolean("Qualities", key, fallback=False)
     )
     st.checkbox(
         f"No {qual.capitalize()} quality",
-        value=default,
         key=key,
         help=f"If enabled, the randomizer will exclude all cards with any {qual} quality.",
     )
@@ -38,12 +37,11 @@ def _build_qual_exclusion_checkbox(qual: str, config: CustomConfigParser):
 
 def _build_qual_strength_slider(qual: str, config: CustomConfigParser):
     key = f"requested_{qual}"
-    default = config.getint("Qualities", key, fallback=0)
+    st.session_state.setdefault(key, config.getint("Qualities", key, fallback=0))
     st.slider(
         f"Minimum {qual} quality",
         0,
         3,
-        value=default,
         key=key,
         disabled=st.session_state[f"forbid_{qual}"],
         help=f"Select the minimum amount of {qual} quality you desire to have in the kingdom.",
@@ -52,14 +50,11 @@ def _build_qual_strength_slider(qual: str, config: CustomConfigParser):
 
 def _build_qual_type_exclusion_select(qual: str, config: CustomConfigParser):
     key = f"forbidden_{qual}_types"
-    default = st.session_state.get(
-        key, default=config.getlist("Qualities", key, fallback=[])
-    )
+    st.session_state.setdefault(key, config.getlist("Qualities", key, fallback=[]))
     avail_types = SPECIAL_QUAL_TYPES_AVAILABLE[qual]
     st.multiselect(
         f"Excluded {qual} types",
         avail_types,
-        default=default,
         key=key,
         help=f"Select the {qual} types you want to exclude from the randomization. These are: {', '.join(avail_types)}.",
     )

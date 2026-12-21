@@ -8,6 +8,14 @@ import pytest
 from streamlit.testing.v1 import AppTest
 
 from random_kingdominion.kingdom import Kingdom
+from random_kingdominion.streamlit_util.common_widgets.kingdom_display.kingdom_as_images import (
+    get_cso_image_html_without_overlays,
+)
+from random_kingdominion.streamlit_util.quiz_setup.explanations import (
+    EXPLANATIONS,
+    QUIZ_FEEDBACK_VIDEO_URL,
+    VIDEO_TAB,
+)
 from random_kingdominion.streamlit_util.quiz_setup.kingdom_pool import (
     QUIZ_DEFAULT_EXPANSIONS,
     QUIZ_EXPANSION_OPTIONS,
@@ -341,6 +349,99 @@ def test_explanations_move_into_a_popover_during_a_round(app: AppTest) -> None:
 
     assert not any("How good can you read" in m.value for m in app.markdown)
     assert any(p.proto.popover.label == "❓ Rules & Tips" for p in app.get("popover"))
+
+
+def _explanations(at: AppTest):
+    return next(s for s in at.get("button_group") if s.label == "Explanations")
+
+
+@pytest.mark.parametrize("during_round", [False, True], ids=["start", "round"])
+def test_each_explanation_tab_shows_its_text(app: AppTest, during_round: bool) -> None:
+    """T2: the same tabs on the start screen and in the popover of a round."""
+    if during_round:
+        _button(app, "Start Practice").click().run()
+    tabs = list(EXPLANATIONS)
+    # AppTest lists the labels without their emojis
+    labels = [tab.split(" ", 1)[1] for tab in [*tabs, VIDEO_TAB]]
+    assert _explanations(app).options == labels
+    assert _explanations(app).value is None
+    assert not {m.value for m in app.markdown} & {
+        t.strip() for t in EXPLANATIONS.values()
+    }
+
+    for tab in tabs:
+        _explanations(app).set_value(tab).run()
+        assert not app.exception
+        shown = {m.value.strip() for m in app.markdown}
+        assert [t for t in tabs if EXPLANATIONS[t].strip() in shown] == [tab]
+        assert not app.get("video")
+
+    _explanations(app).set_value(VIDEO_TAB).run()
+    assert not app.exception
+    (video,) = app.get("video")
+    assert QUIZ_FEEDBACK_VIDEO_URL.rsplit("/", 1)[-1] in video.proto.url
+
+
+# T2: what each difficulty hides while answering
+
+
+def _get_shown_csos(at: AppTest) -> dict[str, bool | None]:
+    """For a card and a landscape of the kingdom, whether they're shown with (True) or
+    without (False) their text, or not at all (None)."""
+    html = "".join(m.value for m in at.markdown)
+    with_text = {
+        "village": get_cso_image_html_without_overlays("village", True, False),
+        "mission": get_cso_image_html_without_overlays("mission", False, False),
+    }
+    without_text = {
+        "village": get_cso_image_html_without_overlays("village", False, False),
+        "mission": get_cso_image_html_without_overlays("mission", False, True),
+    }
+    return {
+        cso: (
+            True
+            if with_text[cso] in html
+            else False if without_text[cso] in html else None
+        )
+        for cso in with_text
+    }
+
+
+def _has_quality_tooltips(at: AppTest) -> bool:
+    return any("<b>Qualities:</b>" in m.value for m in at.markdown)
+
+
+@pytest.mark.parametrize(
+    ("difficulty", "shows_hints", "shows_text"),
+    [
+        (QuizDifficulty.OPEN_BOOK, True, True),
+        (QuizDifficulty.EASY, False, True),
+        (QuizDifficulty.HARD, False, False),
+    ],
+)
+def test_difficulty_hides_hints_and_card_texts_until_solved(
+    app: AppTest, difficulty: QuizDifficulty, shows_hints: bool, shows_text: bool
+) -> None:
+    run_state = QuizRunState.start(
+        1, difficulty, f"{TEST_KINGDOM}, Mission", QuizMode.PRACTICE
+    )
+    app.session_state[QUIZ_RUN_RECORD_KEY] = serialize_quiz_run(run_state)
+    app.run()
+
+    assert _get_shown_csos(app) == {"village": shows_text, "mission": shows_text}
+    assert _has_quality_tooltips(app) is shows_hints
+    has_hints_badge = any("Quality hints shown" in m.value for m in app.markdown)
+    assert has_hints_badge is shows_hints
+
+    _answer_everything(app)
+    # Still hidden with everything answered, but not submitted
+    assert _get_shown_csos(app) == {"village": shows_text, "mission": shows_text}
+    assert _has_quality_tooltips(app) is shows_hints
+
+    _button(app, "Show Solution").click().run()
+    assert not app.exception
+    assert _get_shown_csos(app) == {"village": True, "mission": True}
+    assert _has_quality_tooltips(app)
 
 
 def test_timer_is_one_fixed_button_that_toggles(app: AppTest) -> None:

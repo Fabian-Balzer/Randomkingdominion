@@ -15,26 +15,26 @@
   idx: 207315873789547738823029163233801968201
   name: '2026-12-21'
   notes:
-    crucial_cards: []
-    ending: []
-    link: ''
-    name: ''
+    crucial_cards: [Artisan, Throne Room, Laboratory, Sentry]
+    ending: [Throne Room, Laboratory, Vassal]
+    link: 'https://youtu.be/JcQymPbPjAc'
+    name: 'Artisanal Throning'
     openings:
-    - grade: ''
-      t1: ''
-      t1_csos: []
-      t2: ''
-      t2_csos: []
+    - grade: 'D'
+      t1: 'Vassal, or Smithy'
+      t1_csos: [vassal]
+      t2: 'Silver'
+      t2_csos: [silver]
       type: 4/3|3/4
-    - grade: ''
-      t1: ''
-      t1_csos: []
-      t2: ''
-      t2_csos: []
+    - grade: 'B+'
+      t1: 'Sentry'
+      t1_csos: [sentry]
+      t2: 'Skip turn, or Candlestick Maker'
+      t2_csos: [tragic_hero]
       type: 5/2|2/5
-    points: []
-    subtitle: ''
-    turns: []
+    points: [12, 6]
+    subtitle: 'Struggling Through A Complicated Last Turn'
+    turns: [11, 10]
 - campaign_effects:
   - action_way
   - delayed_joy

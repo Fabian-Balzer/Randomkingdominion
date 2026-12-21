@@ -18,4 +18,3 @@ paddingBottom = "2rem"
 
 [global]
 showWarningOnDirectExecution = false
-disableWidgetStateDuplicationWarning = true

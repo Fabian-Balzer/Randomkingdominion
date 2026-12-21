@@ -21,9 +21,9 @@ def build_combo_inter_filter_expansion(
     flex = st.container(horizontal=True, horizontal_alignment="left")
     name = get_name(pair_type)
     key_in_exp = f"{pair_type}_require_same_exp"
+    st.session_state.setdefault(key_in_exp, False)
     req_same_exp = flex.checkbox(
         "Req. Same Expansion",
-        value=st.session_state.get(key_in_exp, False),
         key=key_in_exp,
         help=f"Limit to {name}s where both CSOs are from the same expansion",
     )
@@ -36,21 +36,18 @@ def build_combo_inter_filter_expansion(
         if exp in df["exp_1"].unique() or exp in df["exp_2"].unique()
     ]
     key = f"{pair_type}_expansion_filter"
-    exp_defaults = [
-        e for e in st.session_state.get(key, []) if e in relevant_expansions
-    ]
+    st.session_state.setdefault(key, [])
     expansions = flex.multiselect(
         "Expansions",
         relevant_expansions,
-        default=exp_defaults,
         key=key,
         help=f"Filter for {name}s from the selected expansions. If left empty, all expansions are included.",
         placeholder="Select expansions to filter for",
     )
     key = f"{pair_type}_require_all_exps"
+    st.session_state.setdefault(key, False)
     require_all = flex.checkbox(
         "Req. All Expansions",
-        value=st.session_state.get(key, False),
         key=key,
         help=f"If checked, only {name}s that include all Expansions provided here are shown.",
     )
@@ -71,18 +68,18 @@ def build_combo_inter_filter_other(
     st.write(f"Here you might apply additional filters for the {name}s to display.")
     cols = st.columns(3)
     key_ways = f"{pair_type}_exclude_ways"
+    st.session_state.setdefault(key_ways, False)
     exclude_ways = cols[0].checkbox(
         "Exclude Ways",
-        value=st.session_state.get(key_ways, False),
         key=key_ways,
         help=f"Exclude {name}s that include Ways as these include a lot of similar ones.",
     )
     if exclude_ways:
         df = df[~df.index.str.contains("way_of_the_")]
     key_1e = f"{pair_type}_exclude_first_edition"
+    st.session_state.setdefault(key_1e, True)
     exclude_first_edition = cols[1].checkbox(
         "Exclude 1E CSOs",
-        value=st.session_state.get(key_1e, True),
         key=key_1e,
         help=f"Exclude {name}s revolving around CSOs from first editions.",
     )
@@ -90,9 +87,9 @@ def build_combo_inter_filter_other(
         df = df[~df["exp_1"].str.contains("1E") & ~df["exp_2"].str.contains("1E")]
     if pair_type == "combo":
         yt_key = "combo_yt_link_only"
+        st.session_state.setdefault(yt_key, False)
         yt_link_only = cols[2].checkbox(
             f"{ST_ICONS['video']}Only show combos with YouTube links",
-            value=st.session_state.get(yt_key, False),
             key=yt_key,
             help=f"Only show {name}s that have a YouTube link associated with them.",
         )
@@ -100,9 +97,9 @@ def build_combo_inter_filter_other(
             df = df[df["YTLink"] != ""]
     elif pair_type == "inter":
         self_inter_key = "inter_exclude_self_interactions"
+        st.session_state.setdefault(self_inter_key, False)
         exclude_self_interactions = cols[2].checkbox(
             "Exclude self-interactions",
-            value=st.session_state.get(self_inter_key, False),
             key=self_inter_key,
             help=f"Exclude {name}s which describe self-interactions of CSOs that are also covered within the FAQs of those CSOs.",
         )
@@ -124,18 +121,18 @@ def build_combo_inter_filter_for_csos(
     cso_container = flex.container()
     with flex:
         key_req = f"{pair_type}_require_all_csos"
+        st.session_state.setdefault(key_req, True)
         require_all = st.checkbox(
             "Require all CSOs",
-            value=st.session_state.get(key_req, True),
             key=key_req,
             help=f"If checked, only {name}s that include all CSOs provided here are shown (unless you only input one).",
         )
     with cso_container:
         logic = "AND" if require_all else "OR"
         key_filt_logic = f"{pair_type}_cso_filtering_input"
+        st.session_state.setdefault(key_filt_logic, "")
         csv_input = st.text_input(
             f"Enter CSOs you want the {name}s to be filtered for with a logical {logic}. Separate using commas. Split pile parts will redirect to their parent pile.",
-            value=st.session_state.get(key_filt_logic, ""),
             help=f"Enter a kingdom string to filter for {pair_type}s. The kingdom string should be formatted as a comma-separated list of CSO names.",
             key=key_filt_logic,
             placeholder="e.g. Siren, Sailor, Stonemason, Elder, Destrier, ...",

@@ -11,9 +11,7 @@ scripts/data/stamp_arrangements.pptm
 # Local agent instructions and planning files
 CLAUDE.md
 .claude/
-maintenance_plan.md
-maintenance_done.md
-quiz_implementation_plan.md
+docs/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]

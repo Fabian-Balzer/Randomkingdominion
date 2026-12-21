@@ -20,10 +20,10 @@ def _build_card_level_filter_widget() -> list[int]:
     st.text(
         "Select card levels to allow in the filtering, as provided by dominion.games."
     )
+    st.session_state.setdefault("allowed_card_level_filtering", list(range(11)))
     res = st.segmented_control(
         "Allowed card levels",
         options=list(range(11)),
-        default=list(range(11)),
         selection_mode="multi",
         key="allowed_card_level_filtering",
         help="Which card levels to show.",

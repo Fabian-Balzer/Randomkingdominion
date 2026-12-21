@@ -62,10 +62,10 @@ def st_build_kingdom_text_input(
     with flex:
         input_container = st.container()
         _build_clear_text_button(key)
+    st.session_state.setdefault(key, initial_value)
     with input_container:
         kingdom_input = st.text_input(
             description_text,
-            value=initial_value,
             key=key,
             placeholder="e.g. Chapel, Village, Young Witch (Moat), Pious (Poet), Swindler, Growth, ...",
         )

@@ -81,10 +81,10 @@ def st_build_combo_type_filter(
         default_vals = [t for t in val_dict if "Weak" not in t]
     else:  # default == "all"
         default_vals = list(val_dict.keys())
+    st.session_state.setdefault(key, default_vals)
     selected = st.segmented_control(
         label,
         val_dict.keys(),
-        default=default_vals,
         selection_mode="multi",
         help="Which Combo Types to filter for.",
         width="stretch",
