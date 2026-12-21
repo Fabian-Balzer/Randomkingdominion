@@ -294,11 +294,11 @@ def test_no_reroll_in_hard_practice_or_runs(
 
 def test_kingdom_string_is_only_shown_with_the_solution(app: AppTest) -> None:
     _button(app, "Start Practice").click().run()
-    assert not any(e.label == "Kingdom string to copy" for e in app.expander)
+    assert not any(e.label == "Kingdom string and link to copy" for e in app.expander)
 
     _answer_everything(app)
     _button(app, "Show Solution").click().run()
-    assert any(e.label == "Kingdom string to copy" for e in app.expander)
+    assert any(e.label == "Kingdom string and link to copy" for e in app.expander)
 
 
 def test_random_answers_button_only_in_debug_mode(

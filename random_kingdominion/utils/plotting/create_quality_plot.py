@@ -7,7 +7,7 @@ from matplotlib.axes import Axes
 from matplotlib.figure import Figure
 from PIL import Image
 
-from ...constants import PATH_ASSETS
+from ...constants import APP_DOMAIN, PATH_ASSETS
 from ..utils import get_version
 from .constants import DOM_BEIGE, XKCD_FONT
 from .quality_plot_helper import plot_kingdom_qualities
@@ -63,9 +63,7 @@ def _annotate_qualities(ax: Axes, k: "Kingdom", text_args: dict):
         **text_args,
     )
     yoffset -= offset_dist
-    watermark = (
-        "Generated with randomkingdominion.streamlit.app/oracle, v. " + get_version()
-    )
+    watermark = f"Generated with {APP_DOMAIN}/oracle, v. {get_version()}"
     ax.text(
         0,
         yoffset,

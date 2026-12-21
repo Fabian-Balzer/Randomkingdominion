@@ -13,7 +13,7 @@ from matplotlib.figure import Figure
 from matplotlib.patches import FancyBboxPatch
 from PIL import Image, ImageDraw, ImageOps
 
-from ...constants import QUALITIES_AVAILABLE
+from ...constants import APP_DOMAIN, QUALITIES_AVAILABLE
 from ...kingdom import Kingdom
 from ...utils import get_version
 from ...utils.plotting import (
@@ -36,7 +36,7 @@ from .scoring import (
     get_score_band,
 )
 
-QUIZ_SHARE_URL = "randomkingdominion.streamlit.app/quiz"
+QUIZ_SHARE_URL = f"{APP_DOMAIN}/quiz"
 MAX_PLAYER_NAME_LENGTH = 30
 
 # The order of the kingdom plots elsewhere

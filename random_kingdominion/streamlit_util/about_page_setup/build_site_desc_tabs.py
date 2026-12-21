@@ -37,7 +37,11 @@ In addition to letting you input your own kingdoms, the Oracle can also display 
 - The Reddit Kingdom of the Week kingdoms
 - And some recommendations by myself.
 
-You can select these kingdoms from a simple dropdown menu, and even filter them via several fun criteria."""
+You can select these kingdoms from a simple dropdown menu, and even filter them via several fun criteria.
+
+### Sharing kingdoms
+
+The address in your browser always belongs to the kingdom you're looking at, so you can bookmark it or send it to someone. You'll also find a link to copy below the kingdom string, including for randomized kingdoms. For a TGG Daily, its date is enough, e.g. [/oracle?daily=2025-01-01](/oracle?daily=2025-01-01)."""
     return oracle_desc_text
 
 

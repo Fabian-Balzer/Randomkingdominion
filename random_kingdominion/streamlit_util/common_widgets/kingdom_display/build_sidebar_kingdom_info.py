@@ -6,6 +6,7 @@ import streamlit as st
 
 from ....kingdom import Kingdom
 from ....utils import filter_combo_or_inter_df_for_csos
+from ....utils.kingdom_links import get_kingdom_link
 from ....utils.plotting import get_video_title, plot_kingdom_qualities
 from ...constants import ST_ICONS, get_cached_combo_df, get_cached_inter_df
 from .. import st_display_combo_md, st_display_inter_md
@@ -29,10 +30,12 @@ def _build_kingdom_csv_display(k: Kingdom, wrap_lines: bool = True):
     st.code(code, wrap_lines=wrap_lines)
     text = "You can copy this to your clipboard and paste it into the interface of your preferred digital Dominion client.\\\nShould work both for [Dominion Online](https://dominion.games/) and the [TGG implementation](https://store.steampowered.com/app/1131620/Dominion/)."
     _display_more_info_tt(text)
+    st.write("Link to this kingdom:")
+    st.code(get_kingdom_link(code, k.name), language=None, wrap_lines=wrap_lines)
 
 
 def st_build_kingdom_csv_display(k: Kingdom, wrap_lines: bool = True):
-    with st.expander("Kingdom string to copy", expanded=False, icon="📋"):
+    with st.expander("Kingdom string and link to copy", expanded=False, icon="📋"):
         _build_kingdom_csv_display(k, wrap_lines=wrap_lines)
     st.container(height=2, border=False)
 

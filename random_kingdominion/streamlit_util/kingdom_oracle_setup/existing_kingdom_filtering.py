@@ -11,6 +11,7 @@ from ...utils import sanitize_cso_list, sanitize_cso_name
 from ..combo_and_inter_setup.df_filtering import st_build_combo_type_filter
 from ..constants import ST_ICONS
 from .constants import OracleSelectionType
+from .util import show_stored_kingdom
 
 
 def _build_exps_filter_widget(df: pd.DataFrame) -> pd.DataFrame:
@@ -225,14 +226,7 @@ def _st_build_random_selection_button(df: pd.DataFrame, name_extra: str = ""):
         if len(df) > 0:
             series = df.sample().iloc[0]
             kingdom = Kingdom.from_dict(cast(dict[str, Any], series.to_dict()))
-            st.session_state["oracle_kingdom_input"] = kingdom.get_dombot_csv_string()
-            if name_extra != "":
-                kingdom.name += f" [{name_extra}]"
-            st.session_state["kingdom_name"] = kingdom.name
-            st.session_state["kingdom_notes"] = kingdom.notes
-            st.session_state["existing_selected_kingdom_str"] = (
-                kingdom.get_dombot_csv_string()
-            )
+            show_stored_kingdom(kingdom, name_extra)
 
 
 def st_build_existing_kingdom_filter_widget(

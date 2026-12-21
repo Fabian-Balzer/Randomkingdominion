@@ -7,7 +7,7 @@ from matplotlib.figure import Figure
 from matplotlib.offsetbox import AnnotationBbox, OffsetImage
 from PIL import Image
 
-from ...constants import PATH_ASSETS, QUALITIES_AVAILABLE
+from ...constants import APP_DOMAIN, PATH_ASSETS, QUALITIES_AVAILABLE
 from ..utils import get_quality_icon_fpath, get_version
 from .constants import DOM_BEIGE, DOM_BLUE, XKCD_FONT
 from .util import annotate_icon
@@ -237,9 +237,7 @@ def add_kingdom_info_to_plot(ax: Axes, kingdom: "Kingdom"):
         fontdict=dict(font="monospace"),
         bbox=bbox,
     )
-    watermark = (
-        "Generated with randomkingdominion.streamlit.app/oracle, v. " + get_version()
-    )
+    watermark = f"Generated with {APP_DOMAIN}/oracle, v. {get_version()}"
     ax.text(
         0,
         -0.05 - offset - 0.05,

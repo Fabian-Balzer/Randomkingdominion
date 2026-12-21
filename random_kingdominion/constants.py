@@ -126,6 +126,9 @@ PATH_CARD_INFO = PATH_MAIN.joinpath("card_info")
 PATH_CARD_PICS = PATH_MAIN.joinpath("static/card_pictures")
 PATH_ASSETS = PATH_MAIN.joinpath("static")
 
+APP_DOMAIN = "randomkingdominion.streamlit.app"
+"""Where the app is deployed, for links and watermarks."""
+
 FPATH_RAW_DATA = PATH_CARD_INFO.joinpath("raw_card_data.csv")
 FPATH_CARD_DATA = PATH_CARD_INFO.joinpath("good_card_data.csv")
 FPATH_RANDOMIZER_CONFIG = PATH_ASSETS.joinpath("randomization_config.ini")

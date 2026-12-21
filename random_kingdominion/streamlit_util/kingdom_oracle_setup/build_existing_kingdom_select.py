@@ -10,6 +10,7 @@ from .constants import (
 )
 from .data_preparation import get_existing_kingdoms
 from .existing_kingdom_filtering import st_build_existing_kingdom_filter_widget
+from .util import show_stored_kingdom
 
 
 def _build_kingdom_select_box(
@@ -32,14 +33,7 @@ def _build_kingdom_select_box(
     elif sel != "" and isinstance(sel, str):
         series = df[df["name_with_exps"] == sel].iloc[0]
         kingdom = Kingdom.from_dict(series.to_dict())
-        st.session_state["oracle_kingdom_input"] = kingdom.get_dombot_csv_string()
-        if name_extra != "":
-            kingdom.name += f" [{name_extra}]"
-        st.session_state["kingdom_name"] = kingdom.name
-        st.session_state["kingdom_notes"] = kingdom.notes
-        st.session_state["existing_selected_kingdom_str"] = (
-            kingdom.get_dombot_csv_string()
-        )
+        show_stored_kingdom(kingdom, name_extra)
     else:
         st.session_state["kingdom_name"] = ""
         st.session_state["kingdom_notes"] = ""

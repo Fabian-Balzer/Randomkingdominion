@@ -1,5 +1,6 @@
 - 1.6.0 (2026-12-21):
   - Added Arcana Preview Day 1 to the card database (Lab Rats, Scribe, Settlement, Survey, Witch's Apprentice with Witch's Tower and Herb Garden, and the Projects Cairn, Expertise and Geology); more follow as they are previewed. In the randomizer, Arcana is off by default, and first Combos are in.
+  - Kingdoms can be shared as links: the Kingdom Oracle's address now always belongs to the kingdom shown, and there's a link to copy next to the kingdom string (also for randomized kingdoms). TGG Dailies have short links, e.g. "/oracle?daily=2025-01-01", which also show the name and videos.
 - 1.5.4 (2026-11-01):
   - Fixed Traits, Stamps and start effects that were missing or wrong in some Dailies and campaigns (e.g. a Trait on only one of its two piles, or the Ruins pile instead of the specific Ruins in the starting deck)
   - Sunday Dailies since February 2025 count as campaign kingdoms, as they use campaign rules, so multi-Traits can be parsed accordingly
