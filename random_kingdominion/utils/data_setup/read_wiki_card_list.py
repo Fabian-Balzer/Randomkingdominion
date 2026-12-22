@@ -1,10 +1,13 @@
-"""Read the card table from a saved copy of the wiki's List of cards page.
+"""Read the card table from a saved copy of the wiki's List of cards page, or from
+a JSON export of the wiki's card data.
 
-The wiki sits behind a bot check, so the page is saved by hand in a browser
+The wiki sits behind a bot check, so either file is saved by hand in a browser
 (https://wiki.dominionstrategy.com/index.php/List_of_cards, "Save page as").
 """
 
+import json
 import re
+from html import unescape
 from pathlib import Path
 
 import pandas as pd
@@ -64,13 +67,61 @@ def _cell_name(cell: Tag) -> str:
     return WIKI_CARD_NAMES.get(name, name)
 
 
-def read_wiki_card_list(html_path: str | Path) -> pd.DataFrame:
-    """Read the card table from a saved List of cards page.
+def _wikitext_to_text(wikitext: str) -> str:
+    """Return the plain text of an escaped wikitext entry of the JSON export, with
+    icons as their alt texts, like `_cell_text` for the rendered page.
+
+    Examples
+    --------
+    >>> _wikitext_to_text("&#039;&#039;&#039;+1&amp;nbsp;Buy&#039;&#039;&#039;&lt;p&gt;Trash this.")
+    '+1 Buy Trash this.'
+    """
+    html = unescape(wikitext)
+    html = re.sub(r"\[\[File:[^\]]*?\balt=([^|\]]*)[^\]]*\]\]", r"\1", html)
+    html = re.sub(r"\[\[(?:[^|\]]*\|)?([^|\]]*)\]\]", r"\1", html)  # Links
+    html = re.sub(r"'{2,}", "", html)  # Bold and italics
+    return _cell_text(BeautifulSoup(html, "html.parser"))
+
+
+def _json_cost(card: dict) -> str:
+    """Return the cost of a card of the JSON export, e.g. ``$4`` (empty for e.g.
+    Studies, which have none)."""
+    cost = "" if card["Cost Coin"] is None else f"${card['Cost Coin']}"
+    extra = card["Cost Extra"]
+    if not extra:
+        return cost
+    # None of the exports so far had one, so how it's written is a guess
+    cost += f" {extra}" if cost and "D" in str(extra) else str(extra)
+    LOGGER.warning(f"Check the cost of {unescape(card['Name'])}: '{cost}'")
+    return cost
+
+
+def _read_json_records(json_path: str | Path) -> list[dict[str, str]]:
+    """Read the cards of a JSON export. The editions aren't used: new cards are from
+    sets with a single one."""
+    cards = json.loads(Path(json_path).read_text(encoding="utf-8"))
+    records = []
+    for card in cards:
+        name, expansion = unescape(card["Name"]), unescape(card["Expansion"])
+        records.append(
+            {
+                "Name": WIKI_CARD_NAMES.get(name, name),
+                "Expansion": WIKI_SET_NAMES.get(expansion, expansion),
+                "Types": " - ".join(card["Types"]),
+                "Cost": _json_cost(card),
+                "Text": _wikitext_to_text(card["Instructions"] or ""),
+            }
+        )
+    return records
+
+
+def read_wiki_card_list(path: str | Path) -> pd.DataFrame:
+    """Read the card table from a saved List of cards page or a JSON export.
 
     Parameters
     ----------
-    html_path : str | Path
-        The saved page.
+    path : str | Path
+        The saved page, or the export (``.json``).
 
     Returns
     -------
@@ -79,6 +130,16 @@ def read_wiki_card_list(html_path: str | Path) -> pd.DataFrame:
         ``Cost`` and ``Text``, formatted like ``raw_card_data.csv`` (e.g.
         ``Action - Attack``, ``$4P``, ``$8 8D``).
     """
+    if Path(path).suffix.lower() == ".json":
+        records = _read_json_records(path)
+    else:
+        records = _read_html_records(path)
+    LOGGER.info(f"Read {len(records)} cards from '{path}'.")
+    return pd.DataFrame(records)
+
+
+def _read_html_records(html_path: str | Path) -> list[dict[str, str]]:
+    """Read the cards of a saved List of cards page."""
     html = Path(html_path).read_text(encoding="utf-8")
     soup = BeautifulSoup(html, "html.parser")
     card_table = soup.find("table", class_="wikitable")
@@ -108,8 +169,7 @@ def read_wiki_card_list(html_path: str | Path) -> pd.DataFrame:
                 "Text": _cell_text(cells[col["Text"]]),
             }
         )
-    LOGGER.info(f"Read {len(records)} cards from '{html_path}'.")
-    return pd.DataFrame(records)
+    return records
 
 
 def find_new_wiki_cards(raw_df: pd.DataFrame, wiki_df: pd.DataFrame) -> pd.DataFrame:

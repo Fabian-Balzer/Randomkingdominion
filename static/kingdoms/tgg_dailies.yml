@@ -1,4 +1,55 @@
 - cards:
+  - animal_fair
+  - bounty_hunter
+  - camel_train
+  - displace
+  - falconer
+  - gatekeeper
+  - hunting_lodge
+  - paddock
+  - supplies
+  - wayfarer
+  expansions:
+  - Menagerie
+  idx: 4184847567219011531853840210702260365
+  landscapes:
+  - gamble
+  - way_of_the_sheep
+  name: '2026-12-22'
+  notes:
+    crucial_cards: [Animal Fair, Supplies, Hunting Lodge, Displace]
+    ending: [Province, Supplies]
+    link: 'https://youtu.be/9knOIHVRxIM'
+    name: 'Fair Supplies'
+    openings:
+    - grade: 'B+'
+      t1: 'Bounty Hunter'
+      t1_csos: [bounty_hunter]
+      t2: 'Gamble'
+      t2_csos: [gamble]
+      type: 4/3
+    - grade: 'B'
+      t1: 'Supplies'
+      t1_csos: [supplies]
+      t2: 'Bounty Hunter'
+      t2_csos: [bounty_hunter]
+      type: 3/4
+    - grade: 'B'
+      t1: 'Bounty Hunter, or Displace'
+      t1_csos: [bounty_hunter]
+      t2: 'Gamble, or Supplies'
+      t2_csos: [gamble]
+      type: 5/2
+    - grade: 'B'
+      t1: 'Supplies'
+      t1_csos: [supplies]
+      t2: 'Bounty Hunter, or Displace'
+      t2_csos: [bounty_hunter]
+      type: 2/5
+    points: [40, 21]
+    subtitle: 'Fun, Well-Rounded Menagerie Action'
+    turns: [13, 12]
+- cards:
   - artisan
   - bureaucrat
   - butcher
@@ -15,26 +66,41 @@
   idx: 207315873789547738823029163233801968201
   name: '2026-12-21'
   notes:
-    crucial_cards: [Artisan, Throne Room, Laboratory, Sentry]
-    ending: [Throne Room, Laboratory, Vassal]
-    link: 'https://youtu.be/JcQymPbPjAc'
-    name: 'Artisanal Throning'
+    crucial_cards:
+    - Artisan
+    - Throne Room
+    - Laboratory
+    - Sentry
+    ending:
+    - Throne Room
+    - Laboratory
+    - Vassal
+    link: https://youtu.be/JcQymPbPjAc
+    name: Artisanal Throning
     openings:
-    - grade: 'D'
-      t1: 'Vassal, or Smithy'
-      t1_csos: [vassal]
-      t2: 'Silver'
-      t2_csos: [silver]
+    - grade: D
+      t1: Vassal, or Smithy
+      t1_csos:
+      - vassal
+      t2: Silver
+      t2_csos:
+      - silver
       type: 4/3|3/4
-    - grade: 'B+'
-      t1: 'Sentry'
-      t1_csos: [sentry]
-      t2: 'Skip turn, or Candlestick Maker'
-      t2_csos: [tragic_hero]
+    - grade: B+
+      t1: Sentry
+      t1_csos:
+      - sentry
+      t2: Skip turn, or Candlestick Maker
+      t2_csos:
+      - tragic_hero
       type: 5/2|2/5
-    points: [12, 6]
-    subtitle: 'Struggling Through A Complicated Last Turn'
-    turns: [11, 10]
+    points:
+    - 12
+    - 6
+    subtitle: Struggling Through A Complicated Last Turn
+    turns:
+    - 11
+    - 10
 - campaign_effects:
   - action_way
   - delayed_joy

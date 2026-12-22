@@ -22,7 +22,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import yaml
 from matplotlib.axes import Axes
-from matplotlib.patches import FancyBboxPatch
+from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from matplotlib.text import Text
 from PIL import Image
 
@@ -39,13 +39,17 @@ AXES_ASPECT = (FIG_W * (_RC["figure.subplot.right"] - _RC["figure.subplot.left"]
     FIG_H * (_RC["figure.subplot.top"] - _RC["figure.subplot.bottom"])
 )
 MIN_GAP = 0.02  # Between the pictures of a row, in axes units
+MIN_STUDY_GAP = 0.05  # The same between a card and its Study, for the arrow
+MIN_V_GAP = 0.05  # Between the rows; the highest ones are shrunk to keep it
+FRAME_PAD = 0.006  # Width of the pictures' white frame, in axes units
 BOX_PAD = 0.3  # Padding of the title boxes, as a fraction of the font size
 TITLE_TOP = 1.0  # Upper edge of the title box, in axes units
 TITLE_MAX_RIGHT = 0.985  # Longer titles are set smaller to end before this
 MAX_TITLE_FONTSIZE = 28
 SUBTITLE_FONTSIZE = 15
 SUBTITLE_OVERLAP = 0.012  # How far the subtitle box reaches under the title box
-TAG_COLORS = {"card": rk.DOM_BEIGE, "project": "#F2B8C0"}
+TAG_COLORS = {"card": rk.DOM_BEIGE, "project": "#F2B8C0", "study": "#C3B5EA"}
+STUDY_BAND_COLOR = "#7465A8"  # Behind a Learning card and its Study
 
 
 @dataclass(frozen=True)
@@ -70,6 +74,7 @@ class PreviewConfig:
     color: str = "#9FD3E0"
     title_fontsize: float | None = None  # None: as large as fits, at most 28
     banner: str = "New Expansion!"
+    box_art_side: str = "right"  # The illustrations go on the other side
 
     @classmethod
     def from_yaml(cls, fpath: Path) -> "PreviewConfig":
@@ -89,10 +94,20 @@ class PreviewConfig:
         return config
 
     def validate(self):
+        assert self.box_art_side in ("left", "right"), "box_art_side: left or right"
         for crop in self.art_crops.values():
             assert crop.kind in TAG_COLORS, f"Unknown kind '{crop.kind}'"
         missing = {n for row in self.rows for n in row} - set(self.art_crops)
         assert not missing, f"No art_crops entry for {sorted(missing)}"
+        for row in self.rows:
+            assert not self.is_study(row[0]), f"No Learning card left of {row[0]}"
+
+    def is_study(self, name: str) -> bool:
+        return self.art_crops[name].kind == "study"
+
+    def min_gaps(self, names: list[str]) -> float:
+        """Least total width of the gaps between the illustrations of a row."""
+        return sum(MIN_STUDY_GAP if self.is_study(n) else MIN_GAP for n in names[1:])
 
     def load_art(self, name: str) -> np.ndarray:
         crop = self.art_crops[name]
@@ -111,7 +126,7 @@ def add_image(
     """Draw ``img`` in a white frame with its lower left corner at (x0, y0)."""
     width = _width(img, height)
     ax.imshow(img, extent=(x0, x0 + width, y0, y0 + height), aspect="auto", zorder=2)
-    pad = 0.006
+    pad = FRAME_PAD
     frame = FancyBboxPatch(
         (x0 - pad, y0 - pad * AXES_ASPECT),
         width + 2 * pad,
@@ -139,6 +154,38 @@ def add_name_tag(ax: Axes, name: str, x: float, y: float, color: str):
     )
 
 
+def add_study_link(
+    ax: Axes, x0: float, x1: float, y0: float, height: float, gap: tuple[float, float]
+):
+    """Mark the pictures between x0 and x1 as a Learning card and its Study: a
+    purple band behind both, and an arrow in the gap between them."""
+    pad = 1.7 * FRAME_PAD
+    band = FancyBboxPatch(
+        (x0 - pad, y0 - pad * AXES_ASPECT),
+        x1 - x0 + 2 * pad,
+        height + 2 * pad * AXES_ASPECT,
+        boxstyle="round,pad=0,rounding_size=0.01",
+        facecolor=STUDY_BAND_COLOR,
+        edgecolor="black",
+        lw=2,
+        zorder=0.5,
+    )
+    ax.add_patch(band)
+    y = y0 + height / 2
+    arrow = FancyArrowPatch(
+        (gap[0] + 1.5 * FRAME_PAD, y),
+        (gap[1] - 1.5 * FRAME_PAD, y),
+        arrowstyle="simple,head_length=14,head_width=26,tail_width=11",
+        shrinkA=0,
+        shrinkB=0,
+        facecolor="white",
+        edgecolor="black",
+        lw=1.5,
+        zorder=2,
+    )
+    ax.add_patch(arrow)
+
+
 def add_art_row(
     ax: Axes,
     config: PreviewConfig,
@@ -149,23 +196,48 @@ def add_art_row(
     y0: float,
     height: float,
 ):
-    """Spread the illustrations evenly between x_left and x_right."""
+    """Spread the illustrations evenly between x_left and x_right. A Study is
+    linked to the Learning card on its left."""
     widths = [_width(img, height) for img in imgs]
     gap = (x_right - x_left - sum(widths)) / max(len(imgs) - 1, 1)
     x = x_left
-    for name, img, w in zip(names, imgs, widths):
+    for i, (name, img, w) in enumerate(zip(names, imgs, widths)):
+        if config.is_study(name):
+            x_card = x - gap - widths[i - 1]
+            add_study_link(ax, x_card, x + w, y0, height, (x - gap, x))
         add_image(ax, img, x, y0, height)
         color = TAG_COLORS[config.art_crops[name].kind]
         add_name_tag(ax, name, x + w / 2, y0 + 0.005, color)
         x += w + gap
 
 
-def add_art_panel(ax: Axes, config: PreviewConfig, x_right: float, top: float):
+def _cap_heights(heights: list[float], max_total: float) -> list[float]:
+    """Lower the highest ``heights`` to a common value so that all of them add up
+    to at most ``max_total``.
+
+    Examples
+    --------
+    >>> _cap_heights([5, 1, 4], 7)
+    [3.0, 1, 3.0]
+    """
+    remaining = max_total
+    for i, h in enumerate(sorted(heights)):
+        cap = remaining / (len(heights) - i)
+        if h > cap:
+            return [min(h, cap) for h in heights]
+        remaining -= h
+    return heights
+
+
+def add_art_panel(
+    ax: Axes, config: PreviewConfig, x_left: float, x_right: float, top: float
+):
     """Beige panel with one row of illustrations per entry of ``config.rows``,
-    each row as large as fits the panel's width, spread evenly over its height."""
+    each row as large as fits the panel's width, spread evenly over its height.
+    If the rows are too high together, the highest ones are shrunk."""
     panel = FancyBboxPatch(
-        (0.0, 0.0),
-        x_right,
+        (x_left, 0.0),
+        x_right - x_left,
         top,
         boxstyle="round,pad=0.0,rounding_size=0.015",
         edgecolor="black",
@@ -175,20 +247,21 @@ def add_art_panel(ax: Axes, config: PreviewConfig, x_right: float, top: float):
     )
     ax.add_patch(panel)
     margin = 0.02
-    row_width = x_right - 2 * margin
+    row_width = x_right - x_left - 2 * margin
     rows = [(names, [config.load_art(n) for n in names]) for names in config.rows]
     heights = [
         min(
             0.4,
-            (row_width - MIN_GAP * (len(imgs) - 1)) / sum(_width(i, 1) for i in imgs),
+            (row_width - config.min_gaps(names)) / sum(_width(i, 1) for i in imgs),
         )
-        for _, imgs in rows
+        for names, imgs in rows
     ]
+    heights = _cap_heights(heights, top - MIN_V_GAP * (len(rows) + 1))
     v_gap = (top - sum(heights)) / (len(rows) + 1)
     y = top
     for (names, imgs), h in zip(rows, heights):
         y -= v_gap + h
-        add_art_row(ax, config, names, imgs, margin, x_right - margin, y, h)
+        add_art_row(ax, config, names, imgs, x_left + margin, x_right - margin, y, h)
 
 
 def _pad_in_axes(ax: Axes, fontsize: float, horizontal: bool = False) -> float:
@@ -256,11 +329,12 @@ def create_preview_thumbnail(config: PreviewConfig) -> Path:
     add_titles(ax, config)
     # annotate_dominion_logo(ax, 0.995, 0.845, 0.36)
 
-    # Box art on the right, with the banner on its upper edge
+    # Box art on one side, with the banner on its upper edge
     box_art = np.asarray(Image.open(config.picture_dir / config.box_art).convert("RGB"))
     box_h = 0.74
     box_w = _width(box_art, box_h)
-    box_x = 1 - box_w - 0.008
+    on_left = config.box_art_side == "left"
+    box_x = 0.008 if on_left else 1 - box_w - 0.008
     add_image(ax, box_art, box_x, 0.015, box_h, frame_lw=4)
     ax.text(
         box_x + box_w / 2,
@@ -274,7 +348,10 @@ def create_preview_thumbnail(config: PreviewConfig) -> Path:
         zorder=5,
     )
 
-    add_art_panel(ax, config, box_x - 0.017, 0.76)
+    if on_left:
+        add_art_panel(ax, config, box_x + box_w + 0.017, 1.0, 0.76)
+    else:
+        add_art_panel(ax, config, 0.0, box_x - 0.017, 0.76)
 
     fig.savefig(config.output, pad_inches=0.2, bbox_inches="tight", dpi=200)
     plt.close(fig)

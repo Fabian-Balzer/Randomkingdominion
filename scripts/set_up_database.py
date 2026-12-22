@@ -55,18 +55,19 @@ from random_kingdominion.utils.interaction_setup import (
 def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument(
+        "--wiki_file",
         "--wiki_html",
         "-w",
         type=str,
         default=None,
-        help="Path to a copy of the wiki's List of cards page saved in a browser (https://wiki.dominionstrategy.com/index.php/List_of_cards, 'Save page as'). Cards that aren't in the raw data file yet are appended to it (existing rows stay as they are); missing card images are listed, they have to be added by hand.",
+        help="Path to a copy of the wiki's List of cards page saved in a browser (https://wiki.dominionstrategy.com/index.php/List_of_cards, 'Save page as'), or to a JSON export of the wiki's card data (.json). Cards that aren't in the raw data file yet are appended to it (existing rows stay as they are); missing card images are listed, they have to be added by hand.",
     )
     parser.add_argument(
         "--overwrite",
         "-o",
         action="store_true",
         default=False,
-        help="If set, the script will overwrite the existing data files (e.g. the processed one, and, with --wiki_html, the raw data one). Otherwise, you'll be prompted to confirm overwriting.",
+        help="If set, the script will overwrite the existing data files (e.g. the processed one, and, with --wiki_file, the raw data one). Otherwise, you'll be prompted to confirm overwriting.",
     )
     parser.add_argument(
         "--main_db",
@@ -106,13 +107,13 @@ def parse_args():
     return parser.parse_args()
 
 
-def add_new_wiki_cards(html_path: str):
-    """Append the cards of the saved wiki page that aren't in the raw data file yet.
+def add_new_wiki_cards(path: str):
+    """Append the cards of the saved wiki page or JSON export that aren't in the raw data file yet.
     Only the new rows are written, so the existing ones stay byte for byte.
     """
     # As strings, so that the comparison doesn't depend on guessed column types
     raw_df = pd.read_csv(rk.FPATH_RAW_DATA, sep=";", dtype=str)
-    new = find_new_wiki_cards(raw_df, read_wiki_card_list(html_path))
+    new = find_new_wiki_cards(raw_df, read_wiki_card_list(path))
     if new.empty:
         rk.LOGGER.info("No new cards on the wiki.")
         return
@@ -131,19 +132,19 @@ def main():
     """
     args = parse_args()
     if not (
-        args.wiki_html
+        args.wiki_file
         or args.main_db
         or args.interactions
         or args.combos
         or args.youtube
     ):
         rk.LOGGER.warning(
-            "No action specified. Use --wiki_html, --main_db, --youtube, --interactions, or --combos, or -w, -m, -y, -i, -c flags to run any mode."
+            "No action specified. Use --wiki_file, --main_db, --youtube, --interactions, or --combos, or -w, -m, -y, -i, -c flags to run any mode."
         )
         return
     overwrite, verbose = args.overwrite, args.verbose
-    if args.wiki_html:
-        add_new_wiki_cards(args.wiki_html)
+    if args.wiki_file:
+        add_new_wiki_cards(args.wiki_file)
     if args.main_db:
         rk.write_dataframe_to_file(
             build_card_df(), rk.FPATH_CARD_DATA, overwrite=overwrite, verbose=verbose

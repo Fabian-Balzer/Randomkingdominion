@@ -1,0 +1,29 @@
+# Thumbnail config for scripts/create_preview_thumbnail.py
+picture_dir: other/youtube/one_shots/Arcana previews # relative to static/
+output: arcana_previews_day2_thumbnail.png # saved in picture_dir
+title: "Dominion - Arcana: Previews Day 2"
+# title_fontsize: 28 # optional; by default as large as fits, at most 28
+subtitle: Studies And Learnings - Can You Predict Correctly?
+color: "#9FD3E0" # title boxes; light teal, after the banner on the box art
+box_art: arcana.jpg
+box_art_side: left # switches every day: right on Mon/Wed/Fri, left on Tue/Thu
+banner: New Expansion!
+
+# The illustrations shown, row by row. A Study is linked to the Learning card
+# on its left.
+rows:
+  - [Potter, Pottery]
+  - [Archivist, Art of Memory]
+  - [Coinage, Quadrangle]
+
+# Pixel boxes [left, upper, right, lower] of the illustrations in the
+# screenshots; kind (card, project or study) sets the colour of the name tag.
+art_crops:
+  Potter: { file: A_TUE_1.PNG, box: [31, 56, 226, 182] }
+  Pottery: { file: A_TUE_1.PNG, box: [284, 127, 588, 250], kind: study }
+  Archivist: { file: A_TUE_2.PNG, box: [31, 58, 226, 184] }
+  Art of Memory: { file: A_TUE_2.PNG, box: [286, 128, 588, 251], kind: study }
+  Footman: { file: A_TUE_3.PNG, box: [31, 62, 226, 188] }
+  Hunting: { file: A_TUE_3.PNG, box: [342, 151, 618, 250], kind: study }
+  Coinage: { file: A_TUE_4.PNG, box: [40, 50, 322, 170], kind: project }
+  Quadrangle: { file: A_TUE_4.PNG, box: [436, 50, 716, 169], kind: project }

@@ -61,7 +61,7 @@ The files in `card_info/` are built by `scripts/set_up_database.py`; never edit 
 New cards come from the wiki's [List of cards](https://wiki.dominionstrategy.com/index.php/List_of_cards), which has to be saved by hand (the wiki is protected by a bot check):
 
 1. Open the page in a browser and save it ("Save page as", HTML only).
-2. `python scripts/set_up_database.py --wiki_html <saved page>.html` appends the cards that aren't in `card_info/raw_card_data.csv` yet (existing rows stay as they are) and lists the card images that are missing in `static/card_pictures/`; add those by hand.
+2. `python scripts/set_up_database.py --wiki_file <saved page>.html` (or a `.json` export of the wiki's card data) appends the cards that aren't in `card_info/raw_card_data.csv` yet (existing rows stay as they are) and lists the card images that are missing in `static/card_pictures/`; add those by hand.
 3. Add the new cards' qualities and types in `card_info/specifics/*.json`, then rebuild the card table with `python scripts/set_up_database.py -m -o`.
 
 Interactions (`-i`, from `random_kingdominion/utils/interaction_setup/specifics/`) and combos (`-c`, from `card_info/raw_combo_data.csv`) are rebuilt the same way.

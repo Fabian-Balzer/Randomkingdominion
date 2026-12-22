@@ -1,4 +1,6 @@
-"""Tests for reading a saved copy of the wiki's List of cards page."""
+"""Tests for reading the wiki's cards (saved List of cards page or JSON export)."""
+
+import json
 
 import pandas as pd
 import pytest
@@ -86,6 +88,57 @@ def test_saved_card_list_is_parsed(tmp_path):
         "+2 Cards Trash a card from your hand. When you trash this, +1 Card."
     )
     assert df.loc["Fortune", "Text"] == "When you discard this, +6D."
+
+
+def _json_card(name: str, types: list[str], cost: int | None, text: str) -> dict:
+    return {
+        "Name": name,
+        "Expansion": "Arcana",
+        "Types": types,
+        "Cost Coin": cost,
+        "Cost Extra": None,
+        "Instructions": text,
+    }
+
+
+def test_json_export_is_parsed(tmp_path):
+    """The export has escaped wikitext instead of the rendered page's HTML."""
+    coin = (
+        "&lt;span class=&quot;coin-icon&quot;&gt;[[File:Coin4.png|16px|link=|alt=$4]]"
+        "&lt;/span&gt;&lt;span style=&quot;font-size: 0&quot;&gt;$4&lt;/span&gt;"
+    )
+    bold = "&#039;&#039;&#039;"
+    cards = [
+        _json_card(
+            "Potter",
+            ["Action", "Learning"],
+            4,
+            f"Gain a card costing up to {coin}. If you already have, "
+            "[[File:Book.png|16px|alt=\U0001f56e]].&lt;p&gt;"
+            "&#039;&#039;Study: Pottery&#039;&#039;",
+        ),
+        _json_card("Pottery", ["Study"], None, "Cards cost less."),
+        _json_card(
+            "Witch&#039;s Tower",
+            ["Action"],
+            1,
+            f"{bold}+1&amp;nbsp;Action{bold}&lt;p&gt;Trash this.&lt;hr "
+            "style=&quot;width:66%;&quot; /&gt;Worth 5&amp;#x200A;"
+            "[[File:VP.png | 14px |  | link=Victory point | alt=VP]].",
+        ),
+    ]
+    path = tmp_path / "cards.json"
+    path.write_text(json.dumps(cards), encoding="utf-8")
+    df = read_wiki_card_list(path).set_index("Name")
+
+    assert df.index.tolist() == ["Potter", "Pottery", "Witch's Tower"]
+    assert df["Types"].tolist() == ["Action - Learning", "Study", "Action"]
+    assert df["Cost"].tolist() == ["$4", "", "$1"]
+    assert df["Text"].tolist() == [
+        "Gain a card costing up to $4. If you already have, \U0001f56e. Study: Pottery",
+        "Cards cost less.",
+        "+1 Action Trash this. Worth 5 VP.",
+    ]
 
 
 def test_only_cards_missing_in_the_raw_data_are_new():
