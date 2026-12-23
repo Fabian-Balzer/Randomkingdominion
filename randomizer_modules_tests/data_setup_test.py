@@ -141,6 +141,13 @@ def test_json_export_is_parsed(tmp_path):
     ]
 
 
+def test_json_export_marks_the_cost_of_non_supply_cards(tmp_path):
+    card = _json_card("Cart", ["Action"], 4, "+1 Card") | {"Cost Extra": "*"}
+    path = tmp_path / "cards.json"
+    path.write_text(json.dumps([card]), encoding="utf-8")
+    assert read_wiki_card_list(path)["Cost"].tolist() == ["$4*"]
+
+
 def test_only_cards_missing_in_the_raw_data_are_new():
     raw_df = pd.DataFrame(
         {

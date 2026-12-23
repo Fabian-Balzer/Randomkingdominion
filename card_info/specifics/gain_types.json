@@ -347,5 +347,9 @@
 "Witch's Apprentice": ["Buys"],
 "Coinage": ["Buys"],
 "Footman": ["Buys"],
-"Potter": ["Workshop"]
+"Potter": ["Workshop"],
+"Bourg": ["Specific", "Carts"],
+"Carriage House":  ["Specific", "Carts"],
+"Transportation":  ["Specific", "Carts"],
+"Trinkets": ["Specific", "Carts"]
 }

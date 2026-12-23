@@ -853,3 +853,9 @@ Hunting;Arcana;Study;;When you play an Action costing up to $2, first, +1 Card.;
 Potter;Arcana;Action - Learning;$4;Gain a card costing up to $4. When you gain your third card this turn, or if you already have, 🕮. Study: Pottery;;;;;;;;;;Arcana/Potter.jpg
 Pottery;Arcana;Study;;Cards cost $2 less in your Action phase.;;;;;;;;;;Arcana/Pottery.jpg
 Quadrangle;Arcana;Project;$4;At the start of your turn, either set aside an Action or Treasure from your hand (face up), or play the set-aside cards in any order.;;;;;;;;;;Arcana/Quadrangle.jpg
+Bourg;Arcana;Action;$4;"+1 Card Choose one: +2 Actions; or gain a Cart.";;;;;;;;;;Arcana/Bourg.jpg
+Carriage House;Arcana;Action;$5;+1 Action Trash a card from your hand. If it's a Cart, +4 Cards. Otherwise, gain a Cart.;;;;;;;;;;Arcana/Carriage_House.jpg
+Cart;Arcana;Action;$4*;+1 Card +1 Action +$1 (This is not in the Supply.);;;;;;;;;;Arcana/Cart.jpg
+Chemistry;Arcana;Project;$6;At the start of your turn, you may trash a Treasure from your hand for +1 Card.;;;;;;;;;;Arcana/Chemistry.jpg
+Transportation;Arcana;Project;$5;When you gain a card costing $5 or more, gain a Cart.;;;;;;;;;;Arcana/Transportation.jpg
+Trinkets;Arcana;Treasure;$4;$1 When you gain or trash this, gain a Cart.;;;;;;;;;;Arcana/Trinkets.jpg

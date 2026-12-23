@@ -3,6 +3,19 @@ import pandas as pd
 
 from ...constants import COFFER_GIVERS, DEBT_INDUCERS, STUDY_DICT
 
+# They thin by setting cards aside, discarding or doing other things with them, so nothing gets trashed
+THINNERS_WITHOUT_TRASHING = [
+    "Archivist",
+    "Art of Memory",
+    "Biding Time",
+    "Enlightenment",
+    "Ambassador",
+    "Quadrangle",
+    "Avoid",
+    "Panic",
+    "Inheritance",
+]
+
 
 def _determine_extra_components(cso: pd.Series) -> list[str]:
     """Determines which CSOs are associated with the given card."""
@@ -99,6 +112,8 @@ def _determine_extra_components(cso: pd.Series) -> list[str]:
     # Extra piles that are added:
     if "Horses" in cso["gain_types"] or name in ["Ride", "Bargain"]:
         extra_components.append("Horses")
+    if "Carts" in cso["gain_types"]:
+        extra_components.append("Carts")
     if "Loot" in cso["gain_types"]:
         extra_components.append("Loots")
     if "Looter" in cso_types:
@@ -191,6 +206,7 @@ def _determine_extra_components(cso: pd.Series) -> list[str]:
     if (
         ("Exile" not in cso["thinning_types"])
         and (cso["thinning_quality"] > 0)
+        and name not in THINNERS_WITHOUT_TRASHING
         or name in other_trashers
         or "Trashing" in cso["attack_types"]
         or "Fate" in cso_types

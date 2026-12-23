@@ -42,7 +42,7 @@ def test_in_supply(df):
     """Creates a mask of all cards that are not kingdom cards.
     These things are:
         spirits, heirlooms, prizes, Spoils, Ruins, Shelters, Knights,
-        Mercenary, Bat, Wish, Horse, Witch's Tower, Herb Garden,
+        Mercenary, Bat, Wish, Horse, Cart, Witch's Tower, Herb Garden,
         Travellers (except page and peasant), Zombies, Allies, Split Piles,
         Rotating split piles, Prophecies, Studies
     """
@@ -65,6 +65,7 @@ def test_in_supply(df):
         "Bat",
         "Wish",
         "Horse",
+        "Cart",
         "Spoils",
         "Mercenary",
         "Madman",

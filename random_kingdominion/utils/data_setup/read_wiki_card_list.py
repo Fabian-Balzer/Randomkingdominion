@@ -84,13 +84,15 @@ def _wikitext_to_text(wikitext: str) -> str:
 
 
 def _json_cost(card: dict) -> str:
-    """Return the cost of a card of the JSON export, e.g. ``$4`` (empty for e.g.
-    Studies, which have none)."""
+    """Return the cost of a card of the JSON export, e.g. ``$4``, or ``$4*`` for
+    non-supply cards like Cart (empty for e.g. Studies, which have none)."""
     cost = "" if card["Cost Coin"] is None else f"${card['Cost Coin']}"
     extra = card["Cost Extra"]
     if not extra:
         return cost
-    # None of the exports so far had one, so how it's written is a guess
+    if extra == "*":
+        return cost + extra
+    # None of the exports so far had another one, so how it's written is a guess
     cost += f" {extra}" if cost and "D" in str(extra) else str(extra)
     LOGGER.warning(f"Check the cost of {unescape(card['Name'])}: '{cost}'")
     return cost

@@ -147,5 +147,6 @@
   "10 Villagers": ["Villagers"],
   "Patron": ["Villagers"],
 "Settlement": ["Special", "Handsize-neutral"],
-"Quadrangle": ["Special", "Handsize-decreasing"]
+"Quadrangle": ["Special", "Handsize-decreasing"],
+"Bourg": ["Handsize-neutral"]
 }

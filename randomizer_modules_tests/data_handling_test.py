@@ -64,6 +64,19 @@ def test_expansion_availability(df: pd.DataFrame):
             assert exp + ", 2E" in expansions
 
 
+@pytest.mark.parametrize("name", ["Archivist", "Art of Memory", "Biding Time"])
+def test_thinners_that_do_not_trash_need_no_trash_mat(df: pd.DataFrame, name: str):
+    cso = df.loc[rk.sanitize_cso_name(name)]
+    assert cso["thinning_quality"] > 0
+    assert "Trash mat" not in cso["Extra Components"]
+
+
+def test_carts_come_with_the_cards_gaining_them(df: pd.DataFrame):
+    assert not df.loc["cart", "IsInSupply"] and not df.loc["cart", "IsRealSupplyCard"]
+    for key in ["bourg", "carriage_house", "trinkets", "transportation"]:
+        assert "Carts" in df.loc[key, "Extra Components"]
+
+
 # Stamps whose images haven't been added to static/card_pictures yet; remove an entry
 # once its image is there (the second test below fails until then)
 _STAMP_IMAGES_TO_ADD = {

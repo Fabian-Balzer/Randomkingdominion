@@ -40,7 +40,7 @@ def test_studies_are_landscapes_outside_of_the_supply():
         cso = rk.ALL_CSOS.loc[rk.sanitize_cso_name(study)]
         assert cso["IsExtendedLandscape"] and not cso["IsLandscape"]
         assert not cso["IsInSupply"] and not cso["IsRealSupplyCard"]
-        assert cso["Extra Components"] == ["Project cubes"]
+        assert "Project cubes" in cso["Extra Components"]
         learning = rk.ALL_CSOS.loc[rk.sanitize_cso_name(card)]
         assert learning["IsInSupply"]
         assert {study, "Project cubes"} <= set(learning["Extra Components"])

@@ -1,4 +1,43 @@
 - cards:
+  - altar
+  - bandit_camp
+  - counterfeit
+  - ferryman
+  - hunting_grounds
+  - hunting_party
+  - ironmonger
+  - market_square
+  - pillage
+  - scavenger
+  expansions:
+  - Cornucopia & Guilds, 2E
+  - Dark Ages
+  ferryman_pile: sage
+  idx: 84406941111739808655644238737847509727
+  name: '2026-12-23'
+  notes:
+    crucial_cards: []
+    ending: []
+    link: ''
+    name: ''
+    openings:
+    - grade: ''
+      t1: ''
+      t1_csos: []
+      t2: ''
+      t2_csos: []
+      type: 4/3|3/4
+    - grade: ''
+      t1: ''
+      t1_csos: []
+      t2: ''
+      t2_csos: []
+      type: 5/2|2/5
+    points: []
+    subtitle: ''
+    turns: []
+  use_shelters: true
+- cards:
   - animal_fair
   - bounty_hunter
   - camel_train
@@ -17,38 +56,56 @@
   - way_of_the_sheep
   name: '2026-12-22'
   notes:
-    crucial_cards: [Animal Fair, Supplies, Hunting Lodge, Displace]
-    ending: [Province, Supplies]
-    link: 'https://youtu.be/9knOIHVRxIM'
-    name: 'Fair Supplies'
+    crucial_cards:
+    - Animal Fair
+    - Supplies
+    - Hunting Lodge
+    - Displace
+    ending:
+    - Province
+    - Supplies
+    link: https://youtu.be/9knOIHVRxIM
+    name: Fair Supplies
     openings:
-    - grade: 'B+'
-      t1: 'Bounty Hunter'
-      t1_csos: [bounty_hunter]
-      t2: 'Gamble'
-      t2_csos: [gamble]
+    - grade: B+
+      t1: Bounty Hunter
+      t1_csos:
+      - bounty_hunter
+      t2: Gamble
+      t2_csos:
+      - gamble
       type: 4/3
-    - grade: 'B'
-      t1: 'Supplies'
-      t1_csos: [supplies]
-      t2: 'Bounty Hunter'
-      t2_csos: [bounty_hunter]
+    - grade: B
+      t1: Supplies
+      t1_csos:
+      - supplies
+      t2: Bounty Hunter
+      t2_csos:
+      - bounty_hunter
       type: 3/4
-    - grade: 'B'
-      t1: 'Bounty Hunter, or Displace'
-      t1_csos: [bounty_hunter]
-      t2: 'Gamble, or Supplies'
-      t2_csos: [gamble]
+    - grade: B
+      t1: Bounty Hunter, or Displace
+      t1_csos:
+      - bounty_hunter
+      t2: Gamble, or Supplies
+      t2_csos:
+      - gamble
       type: 5/2
-    - grade: 'B'
-      t1: 'Supplies'
-      t1_csos: [supplies]
-      t2: 'Bounty Hunter, or Displace'
-      t2_csos: [bounty_hunter]
+    - grade: B
+      t1: Supplies
+      t1_csos:
+      - supplies
+      t2: Bounty Hunter, or Displace
+      t2_csos:
+      - bounty_hunter
       type: 2/5
-    points: [40, 21]
-    subtitle: 'Fun, Well-Rounded Menagerie Action'
-    turns: [13, 12]
+    points:
+    - 40
+    - 21
+    subtitle: Fun, Well-Rounded Menagerie Action
+    turns:
+    - 13
+    - 12
 - cards:
   - artisan
   - bureaucrat

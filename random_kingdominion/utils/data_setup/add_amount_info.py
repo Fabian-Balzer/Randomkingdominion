@@ -64,6 +64,7 @@ def _determine_amount(cso: pd.Series) -> str:
         "Platinum": 12,
         "Ruins": "10*",
         "Horse": 30,
+        "Cart": 40,
         "Potion": 16,
         "Teacher": 5,
         "Peasant": "10*",

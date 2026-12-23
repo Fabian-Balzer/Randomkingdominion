@@ -26,3 +26,4 @@ I have decided to label each gainer with one or multiple of the following catego
 - **Loot**: Gains you Loot. If the card itself gives buys, then that's also indicated (e.g. Jewelled Egg), and otherwise, I indicate **Buys\*** (e.g. Search or Wealthy Village).
 - **Boons**: Stuff that provides extra gains via Boons.
 - **Horses**: Gains you Horses.
+- **Carts**: Gains you Carts.

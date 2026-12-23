@@ -45,7 +45,6 @@
   "Goat": ["Any"],
   "Goatherd": ["Any"],
   "Governor": ["Any", "Remodel"],
-  "Graverobber": ["Action", "Remodel"],
   "Hermit": ["Non-Treasure", "Remodel*"],
   "Hideout": ["Any"],
   "Inheritance": ["Victory", "Remodel*"],
@@ -139,5 +138,7 @@
 "Art of Memory": ["Any"],
 "Biding Time": ["Any"],
 "Footman": ["Any"],
-"Quadrangle": ["Treasure", "Action"]
+"Quadrangle": ["Treasure", "Action"],
+"Carriage House": ["Any"],
+"Chemistry": ["Treasure"]
 }
