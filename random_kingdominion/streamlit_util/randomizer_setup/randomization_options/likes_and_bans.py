@@ -10,8 +10,10 @@ def _build_like_ban_option(option: str):
     default_transl = [ALL_CACHED_CSOS.loc[name]["Name"] for name in default]
     st.multiselect(
         f"{option} CSOs",
+        # Studies always come with their Learning card
         ALL_CACHED_CSOS[
-            ALL_CACHED_CSOS["IsInSupply"] | ALL_CACHED_CSOS["IsExtendedLandscape"]
+            (ALL_CACHED_CSOS["IsInSupply"] | ALL_CACHED_CSOS["IsExtendedLandscape"])
+            & ~ALL_CACHED_CSOS["IsStudy"]
         ]["Name"].tolist(),
         default=default_transl,
         key=f"{option.lower()}_csos",

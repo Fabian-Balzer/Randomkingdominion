@@ -1,3 +1,6 @@
+- 1.6.1 (2026-12-22):
+  - Added Arcana Preview Day 2 to the card database (the Learning cards Archivist, Footman and Potter with their Studies Art of Memory, Hunting and Pottery, and the Projects Coinage and Quadrangle).
+  - Studies are supported in kingdoms: each comes along with its Learning card and is shown among the landscapes, with the card on it. To keep them out of randomized kingdoms, exclude the Learning type in the randomizer's mechanics options.
 - 1.6.0 (2026-12-21):
   - Added Arcana Preview Day 1 to the card database (Lab Rats, Scribe, Settlement, Survey, Witch's Apprentice with Witch's Tower and Herb Garden, and the Projects Cairn, Expertise and Geology); more follow as they are previewed. In the randomizer, Arcana is off by default, and first Combos are in.
   - Kingdoms can be shared as links: the Kingdom Oracle's address now always belongs to the kingdom shown, and there's a link to copy next to the kingdom string (also for randomized kingdoms). TGG Dailies have short links, e.g. "/oracle?daily=2025-01-01", which also show the name and videos.

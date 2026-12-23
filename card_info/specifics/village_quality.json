@@ -82,6 +82,7 @@
   "Paddock": 1,
   "Page": 2,
   "Patient": 1,
+  "Patron": 1,
   "Peasant": 2,
   "Piazza": 1,
   "Plaza": 2,
@@ -145,5 +146,6 @@
   "Fast Track": 1,
   "From the Throne": 2,
   "10 Villagers": 1,
-"Settlement": 2
+"Settlement": 2,
+"Quadrangle": 1
 }

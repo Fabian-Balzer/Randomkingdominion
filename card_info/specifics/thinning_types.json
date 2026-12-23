@@ -134,5 +134,10 @@
   "Asceticism": ["Any"],
   "Sea Trade": ["Any"],
   "Garbage Heap": ["Any"],
-"Lab Rats": ["Any"]
+"Lab Rats": ["Any"],
+"Archivist": ["Any"],
+"Art of Memory": ["Any"],
+"Biding Time": ["Any"],
+"Footman": ["Any"],
+"Quadrangle": ["Treasure", "Action"]
 }

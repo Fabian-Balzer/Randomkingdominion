@@ -219,5 +219,10 @@
 "Lab Rats": ["Lab*"],
 "Scribe": ["Lab*"],
 "Survey": ["Lab"],
-"Witch's Apprentice": ["Moat", "Special"]
+"Witch's Apprentice": ["Moat", "Special"],
+"Archivist": ["Special"],
+"Art of Memory": ["Special"],
+"Footman": ["Special"],
+"Hunting": ["Special"],
+"Quadrangle": ["Special"]
 }

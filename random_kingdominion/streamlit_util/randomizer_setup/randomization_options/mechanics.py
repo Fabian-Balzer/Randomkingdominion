@@ -100,7 +100,7 @@ def _get_excluded_types() -> list[str]:
 @st.fragment
 def build_mechanics_options():
     st.write(
-        "Select certain card types <s>or mechanics</s> you want to be excluded from <s>or included in</s> your kingdoms.\\\nYou can e.g. disable Allies or Prophecies by excluding Liaisons or Omens, and likewise Boons or Hexes by excluding Fate or Doom cards.\\\nNote that Looters are cards that deal with Ruins and not the ones providing Loot.\\\nExcluding Attacks is not the same as disallowing the attack quality as this obviously doesn't remove indirect attacks that don't share the type.",
+        "Select certain card types <s>or mechanics</s> you want to be excluded from <s>or included in</s> your kingdoms.\\\nYou can e.g. disable Allies, Prophecies or Studies by excluding Liaisons, Omens or Learnings, and likewise Boons or Hexes by excluding Fate or Doom cards.\\\nNote that Looters are cards that deal with Ruins and not the ones providing Loot.\\\nExcluding Attacks is not the same as disallowing the attack quality as this obviously doesn't remove indirect attacks that don't share the type.",
         unsafe_allow_html=True,
     )
     excluded_types = _get_excluded_types()

@@ -846,7 +846,7 @@ Cairn;Arcana;Project;$4;When you trash a card, +1 Card.;;;;;;;;;;Arcana/Cairn.jp
 Expertise;Arcana;Project;$7;When you play an Action card from an empty pile, first, +1 Card.;;;;;;;;;;Arcana/Expertise.jpg
 Geology;Arcana;Project;$6;The first time you gain a Treasure each turn, gain a Gold.;;;;;;;;;;Arcana/Geology.jpg
 Archivist;Arcana;Action - Learning;$4;+1 Action Discard a card. +2 Cards. If you discarded a Gold, 🕮. Study: Art of Memory;;;;;;;;;;Arcana/Archivist.jpg
-Art of Memory;Arcana;Study;;When you discard a card in your Action phase, set is aside, and put it into your hand at the start of your next turn.;;;;;;;;;;Arcana/Art_of_Memory.jpg
+Art of Memory;Arcana;Study;;When you discard a card in your Action phase, set it aside, and put it into your hand at the start of your next turn.;;;;;;;;;;Arcana/Art_of_Memory.jpg
 Coinage;Arcana;Project;$3;When you play a Silver, +1 Buy.;;;;;;;;;;Arcana/Coinage.jpg
 Footman;Arcana;Action - Learning;$2;"+1 Action Choose one: +1 Buy; or trash a card from your hand; or gain a Silver. If you have at least 5 cards in play, 🕮. Study: Hunting";;;;;;;;;;Arcana/Footman.jpg
 Hunting;Arcana;Study;;When you play an Action costing up to $2, first, +1 Card.;;;;;;;;;;Arcana/Hunting.jpg

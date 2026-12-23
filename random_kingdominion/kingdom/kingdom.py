@@ -18,6 +18,7 @@ from ..constants import (
     HEIRLOOM_DICT,
     QUALITIES_AVAILABLE,
     RENEWED_EXPANSIONS,
+    STUDY_DICT,
 )
 from ..logger import LOGGER
 from ..utils import (
@@ -105,11 +106,19 @@ def _normalize_divine_wind_str(divine_wind_str: str) -> str:
         return ""  # Also a missing value (NaN) in a DataFrame row
     canonical = get_canonical_dombot_string(divine_wind_str)
     entries, _ = tokenize_dombot_string(canonical)
-    entered = {get_parent_piles().get(entry.name, entry.name) for entry in entries}
+    studies = _get_studies().values()  # Printed next to their Learning cards
+    entered = {
+        (
+            entry.name
+            if entry.name in studies
+            else get_parent_piles().get(entry.name, entry.name)
+        )
+        for entry in entries
+    }
     divine_wind = _get_divine_wind_kingdom(canonical)
     added = [
         pile
-        for pile in divine_wind.cards + divine_wind.landscapes
+        for pile in divine_wind.cards + divine_wind.landscapes + [*divine_wind.studies]
         if pile not in entered
     ]
     if not added:
@@ -129,6 +138,16 @@ def _get_heirlooms() -> dict[str, str]:
     return {
         sanitize_cso_name(card): sanitize_cso_name(heirloom)
         for heirloom, card in HEIRLOOM_DICT.items()
+    }
+
+
+@lru_cache(maxsize=1)
+def _get_studies() -> dict[str, str]:
+    """The Study of each Learning card (Potter → Pottery)."""
+    return {
+        sanitize_cso_name(card): key
+        for study, card in STUDY_DICT.items()
+        if (key := sanitize_cso_name(study)) in ALL_CSOS.index
     }
 
 
@@ -378,7 +397,12 @@ class Kingdom:
 
     def __post_init__(self):
         self.cards = sanitize_cso_list(self.cards)
-        self.landscapes = sanitize_cso_list(self.landscapes)
+        # Studies follow from the cards, see `studies`
+        self.landscapes = [
+            landscape
+            for landscape in sanitize_cso_list(self.landscapes)
+            if landscape not in _get_studies().values()
+        ]
         self.campaign_effects = sanitize_cso_list(self.campaign_effects)
         self.mouse_card = sanitize_cso_name(self.mouse_card)
         self.bane_pile = sanitize_cso_name(self.bane_pile)
@@ -457,6 +481,22 @@ class Kingdom:
         """Check whether this kingdom is empty."""
         return len(self.expansions) == 0
 
+    @cached_property
+    def studies(self) -> dict[str, str]:
+        """The Studies in this kingdom, mapped to the Learning cards they come with
+        (Pottery → Potter), also for extra piles like Ferryman's.
+
+        Like with Heirlooms, they are derived from the cards and aren't stored in
+        `landscapes`, don't count towards the number of landscapes, and their
+        qualities don't count, as the Learning cards include them."""
+        piles = self.cards + [self.ferryman_pile, self.riverboat_card, self.mouse_card]
+        cards = {
+            study: card
+            for card in piles
+            if (study := _get_studies().get(card)) is not None
+        }
+        return {study: cards[study] for study in _sort_like_kingdom(cards)}
+
     @property
     def trait_targets(self) -> dict[str, list[str]]:
         """Mapping of the Traits to their targets (several only in campaigns)."""
@@ -482,9 +522,11 @@ class Kingdom:
     def card_and_landscape_text(self) -> str:
         """A description of all cards and landscapes in this kingdom."""
         card_names = [self.get_cso_name_with_extra(c) for c in self.cards]
-        landscape_names = [self.get_cso_name_with_extra(c) for c in self.landscapes]
+        landscape_names = [
+            self.get_cso_name_with_extra(c) for c in [*self.landscapes, *self.studies]
+        ]
         card_text = "Cards:\n\t" + "\n\t".join(card_names)
-        if len(self.landscapes) > 0:
+        if len(landscape_names) > 0:
             card_text += "\nLandscapes:\n\t" + "\n\t".join(landscape_names)
         if len(self.campaign_effects) > 0:
             effect_names = [
@@ -537,6 +579,8 @@ class Kingdom:
             text += (
                 f" (With: {', '.join(get_cso_name(boon) for boon in self.druid_boons)})"
             )
+        elif cso_key in self.studies:
+            text += f" (From {get_cso_name(self.studies[cso_key])})"
         for targets in [
             self.trait_targets.get(cso_key, []),
             self.effect_targets.get(cso_key, []),
@@ -622,7 +666,7 @@ class Kingdom:
         nested: set[str] = set()
         proper_strings = [
             get_cso_name(cso) + extra
-            for cso in cards + self.landscapes
+            for cso in [*cards, *self.landscapes, *self.studies]
             for extra in self._get_special_extras(
                 cso, special_targets, get_cso_name, nested
             )
@@ -654,7 +698,7 @@ class Kingdom:
         nested: set[str] = set()
         proper_strings = [
             sanitize_cso_name(cso) + extra
-            for cso in self.cards + self.landscapes
+            for cso in [*self.cards, *self.landscapes, *self.studies]
             for extra in self._get_special_extras(
                 cso, special_targets, sanitize_cso_name, nested
             )
@@ -742,7 +786,8 @@ class Kingdom:
 
     @cached_property
     def kingdom_landscape_df(self) -> pd.DataFrame:
-        return self.full_kingdom_df.loc[_sort_like_kingdom(self.landscapes)]
+        """The landscapes, including the Studies (which aren't in `full_kingdom_df`)."""
+        return ALL_CSOS.loc[_sort_like_kingdom([*self.landscapes, *self.studies])]
 
     @cached_property
     def kingdom_campaign_effects_df(self) -> pd.DataFrame:

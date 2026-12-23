@@ -104,6 +104,9 @@ def get_cso_display_image(
     if trait_targets := kingdom.trait_targets.get(cso_key):
         target_img = get_cropped_card_img_without_text(trait_targets[0])
         img = overlay_cutout(img, target_img, 0.45, (0.65, 0.2))
+    if learning_card := kingdom.studies.get(cso_key):
+        learning_img = get_cropped_card_img_without_text(learning_card)
+        img = overlay_cutout(img, learning_img, 0.45, (0.65, 0.2))
     if traits_on_pile := kingdom.get_traits_on(cso_key):
         trait_img = load_cso_img_by_key(traits_on_pile[0])
         trait_img = crop_img_by_percentage(trait_img, [0, 0.12, 0.063, 0.88])
@@ -124,6 +127,7 @@ def has_kingdom_overlay(cso_key: str, kingdom: Kingdom) -> bool:
     return (
         cso_key in marked_piles
         or cso_key in kingdom.trait_targets
+        or cso_key in kingdom.studies
         or bool(kingdom.get_traits_on(cso_key))
     )
 
@@ -292,8 +296,11 @@ def st_display_kingdom_images(
                 exclude_tooltip_qualities=exclude_tooltip_qualities,
                 hide_landscape_text=hide_landscape_text,
             )
-            if single_reroll_callback is not None and st.session_state.get(
-                "show_reroll_buttons", False
+            # Studies only change together with their Learning card
+            if (
+                single_reroll_callback is not None
+                and st.session_state.get("show_reroll_buttons", False)
+                and not ls["IsStudy"]
             ):
                 _build_single_reroll_button(ls["Name"], single_reroll_callback)
     num_extra = np.array([k.use_shelters, k.use_colonies], dtype="bool").sum()

@@ -1,0 +1,28 @@
+# Thumbnail config for scripts/create_preview_thumbnail.py
+picture_dir: other/youtube/one_shots/Arcana previews # relative to static/
+output: arcana_previews_day3_thumbnail.png # saved in picture_dir
+title: "Dominion - Arcana: Previews Day 3"
+# title_fontsize: 28 # optional; by default as large as fits, at most 28
+subtitle: "Unravelling What This Cart Business Is About"
+color: "#9FD3E0" # title boxes; light teal, after the banner on the box art
+box_art: arcana.jpg
+box_art_side: right # switches every day: right on Mon/Wed/Fri, left on Tue/Thu
+banner: New Expansion!
+
+# The illustrations shown, row by row. The hub sits between the two rows, with a
+# branch to each of their pictures (all of them gain Carts).
+hub: Cart
+rows:
+  - [Bourg, Carriage House]
+  - [Trinkets, Transportation]
+
+# Pixel boxes [left, upper, right, lower] of the illustrations in the
+# screenshots; kind (card, project or study) sets the colour of the name tag.
+art_crops:
+  Cart: { file: A_WED_1.PNG, box: [31, 54, 226, 197] }
+  Bourg: { file: A_WED_2.PNG, box: [35, 56, 226, 202] }
+  Carriage House: { file: A_WED_2.PNG, box: [290, 56, 482, 197] }
+  Trinkets: { file: A_WED_2.PNG, box: [549, 57, 744, 201] }
+  # Only the front horse and wagon; [25, 53, 346, 171] is the whole picture
+  Transportation: { file: A_WED_3.PNG, box: [25, 50, 206, 171], kind: project }
+  Chemistry: { file: A_WED_3.PNG, box: [412, 53, 735, 171], kind: project }

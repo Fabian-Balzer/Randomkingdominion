@@ -145,5 +145,7 @@
   "Fast Track": ["On-gain"],
   "From the Throne": ["Single", "Throne"],
   "10 Villagers": ["Villagers"],
-"Settlement": ["Special", "Handsize-neutral"]
+  "Patron": ["Villagers"],
+"Settlement": ["Special", "Handsize-neutral"],
+"Quadrangle": ["Special", "Handsize-decreasing"]
 }

@@ -44,7 +44,7 @@ def test_in_supply(df):
         spirits, heirlooms, prizes, Spoils, Ruins, Shelters, Knights,
         Mercenary, Bat, Wish, Horse, Witch's Tower, Herb Garden,
         Travellers (except page and peasant), Zombies, Allies, Split Piles,
-        Rotating split piles, Prophecies
+        Rotating split piles, Prophecies, Studies
     """
     typelist = [
         "Traveller",

@@ -9,6 +9,7 @@ from ..logger import LOGGER
 from ..single_cso_utils import is_card, is_cso_in_expansions, is_extended_landscape
 from ..utils import sanitize_cso_list
 from ..utils.config import CustomConfigParser
+from ..utils.kingdom_helper_funcs import get_parent_piles
 from .kingdom import Kingdom
 from .pool_container import PoolContainer
 from .randomized_kingdom import RandomizedKingdom
@@ -241,6 +242,8 @@ class KingdomRandomizer:
         )
         added_cards, added_landscapes = 0, 0
         for cso in sanitize_cso_list(required_csos):
+            if cso in ALL_CSOS.index and ALL_CSOS.loc[cso, "IsStudy"]:
+                cso = get_parent_piles()[cso]  # Comes with its Learning card
             if not allow_required_csos_of_other_exps and not is_cso_in_expansions(
                 cso, expansions
             ):

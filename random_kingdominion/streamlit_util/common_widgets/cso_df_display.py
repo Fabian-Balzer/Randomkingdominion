@@ -85,7 +85,7 @@ def get_col_config() -> dict[str, dict]:
     col_config["IsExtendedLandscape"] = {
         "label": "Landscape",
         "width": 30,
-        "help": "Whether this CSO is an extended landscape (including Allies/Prophecies)",
+        "help": "Whether this CSO is an extended landscape (including Allies/Prophecies/Studies)",
     }
     col_config["IsOtherThing"] = {
         "label": "Other Thing",

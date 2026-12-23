@@ -1,6 +1,6 @@
 import pandas as pd
 
-from ...constants import ROTATOR_DICT, SPLITPILE_DICT, HEIRLOOM_DICT
+from ...constants import HEIRLOOM_DICT, ROTATOR_DICT, SPLITPILE_DICT, STUDY_DICT
 
 
 def _get_single_parent(card_name: str, card_types: list[str]) -> str:
@@ -19,7 +19,7 @@ def _get_single_parent(card_name: str, card_types: list[str]) -> str:
     for heirloom, parent in HEIRLOOM_DICT.items():
         if card_name == heirloom:
             return parent
-    return ""
+    return STUDY_DICT.get(card_name, "")
 
 
 def add_parent_column(df: pd.DataFrame):

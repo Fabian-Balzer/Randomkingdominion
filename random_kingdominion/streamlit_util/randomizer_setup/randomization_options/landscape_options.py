@@ -24,7 +24,7 @@ def _build_landscape_overview():
         exclude_text += "Landscapes disabled."
     else:
         exclude_text += ", ".join(included_types)
-    note_text = "** Allies and Prophecies are not affected here."
+    note_text = "** Allies, Prophecies and Studies are not affected here."
     # note_text = f'<div style="font-size: 8px;">{note_text}</div>'
     with st.expander("🖼️Selected Landscape Options**", expanded=True):
         if len(included_types) != 0:
@@ -39,7 +39,7 @@ def build_landscape_option_selection():
     default_min = config.getint("General", "min_num_landscapes", fallback=0)
     default_max = config.getint("General", "max_num_landscapes", fallback=2)
     st.slider(
-        "Allowed number of landscapes (other than Allies and Prophecies, 1 Way max)",
+        "Allowed number of landscapes (other than Allies, Prophecies and Studies, 1 Way max)",
         0,
         4,
         (default_min, default_max),
@@ -47,7 +47,7 @@ def build_landscape_option_selection():
     )
     st.write("Here you may allow/disable certain landscape types.")
     st.warning(
-        f"To disable Allies or Prophecies, put Liaisons/Omens in the excluded Mechanics {ST_ICONS['mechanics']}.",
+        f"To disable Allies, Prophecies or Studies, put Liaisons/Omens/Learnings in the excluded Mechanics {ST_ICONS['mechanics']}.",
         icon="⚠️",
     )
 
@@ -64,7 +64,7 @@ def build_landscape_option_selection():
     excluded = [x for x in _LANDSCAPE_LIST if x not in incl]
     if len(incl) == 0:
         st.warning(
-            "No landscape types selected, you might only roll Allies and Prophecies."
+            "No landscape types selected, you might only roll Allies, Prophecies and Studies."
         )
     elif len(excluded) > 0:
         st.info(f"Excluded: {'s, '.join(excluded)}s", icon=ST_ICONS["filter"])

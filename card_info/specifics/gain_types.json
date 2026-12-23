@@ -344,5 +344,8 @@
 "Geology": ["Specific"],
 "Scribe": ["Buys"],
 "Survey": ["Specific"],
-"Witch's Apprentice": ["Buys"]
+"Witch's Apprentice": ["Buys"],
+"Coinage": ["Buys"],
+"Footman": ["Buys"],
+"Potter": ["Workshop"]
 }

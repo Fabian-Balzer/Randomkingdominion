@@ -2,7 +2,7 @@
 ## <div style="display: flex; align-items: center;"><img src="../../assets/icons/qualities/village.jpg" alt="Village icon" width="50"> <span style="margin-left: 10px;">Village</span></div>
 
 What is a Village? Well, Village is a Village, we can certainly agree on that. Their nature has always been a heated target of debate [citation needed], but here I've decided to try to include everything that might enable you to play more than one terminal a turn. Throne Room and its variants are of course covered, and so are Necropolis or Prince.\
-I've excluded Patron and Sculptor.
+I've excluded Sculptor.
 
 ### Village Quality
 

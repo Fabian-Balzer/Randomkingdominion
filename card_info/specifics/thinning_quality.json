@@ -46,7 +46,7 @@
   "Goat": 2,
   "Goatherd": 2,
   "Governor": 1,
-  "Graverobber": 1,
+  "Graverobber": 0,
   "Hermit": 1,
   "Hideout": 2,
   "Improve": 0,
@@ -137,6 +137,11 @@
   "Tanuki": 1,
   "Asceticism": 2,
   "Sea Trade": 2,
+  "Biding Time": 2,
   "Garbage Heap": 3,
-"Lab Rats": 2
+"Lab Rats": 2,
+"Archivist": 1,
+"Art of Memory": 2,
+"Footman": 2,
+"Quadrangle": 1
 }

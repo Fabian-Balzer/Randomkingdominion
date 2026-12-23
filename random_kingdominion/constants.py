@@ -75,6 +75,7 @@ def _init_main_df():
         "Hex",
         "Omen",
         "Prophecy",
+        "Study",
     ]
     for type_ in types_of_interest:
         df["Is" + type_] = listlike_contains(df.Types, type_)
@@ -178,9 +179,15 @@ HEIRLOOM_DICT = {
     "Cursed Gold": "Pooka",
     "Lucky Coin": "Fool",
 }
+STUDY_DICT = {
+    "Art of Memory": "Archivist",
+    "Hunting": "Footman",
+    "Pottery": "Potter",
+}
+"""The Learning card each Study comes with."""
 UNIQUEPILE_LIST = ["Castles", "Knights", "Loot", "Ruins"]
 LANDSCAPE_LIST = ["Event", "Project", "Way", "Landmark", "Trait"]
-EXTENDED_LANDSCAPE_LIST = LANDSCAPE_LIST + ["Ally", "Prophecy"]
+EXTENDED_LANDSCAPE_LIST = LANDSCAPE_LIST + ["Ally", "Prophecy", "Study"]
 OTHER_OBJ_LIST = [
     "Hex",
     "Boon",
@@ -233,6 +240,7 @@ CARD_TYPES_AVAILABLE = [
     "Liaison",
     "Omen",
     "Shadow",
+    "Learning",
 ]
 """Most of the available Card Types, excluding special split pile types, zombies and travellers"""
 

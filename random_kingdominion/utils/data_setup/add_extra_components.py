@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from ...constants import COFFER_GIVERS, DEBT_INDUCERS
+from ...constants import COFFER_GIVERS, DEBT_INDUCERS, STUDY_DICT
 
 
 def _determine_extra_components(cso: pd.Series) -> list[str]:
@@ -91,7 +91,10 @@ def _determine_extra_components(cso: pd.Series) -> list[str]:
         ]
     ):
         extra_components.append("Exile mats")
-    if "Project" in cso_types:
+    if "Learning" in cso_types:
+        extra_components += [s for s, card in STUDY_DICT.items() if card == name]
+    # Learning cards put a cube onto their Study
+    if {"Project", "Learning", "Study"}.intersection(cso_types):
         extra_components.append("Project cubes")
     # Extra piles that are added:
     if "Horses" in cso["gain_types"] or name in ["Ride", "Bargain"]:

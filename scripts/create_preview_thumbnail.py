@@ -41,6 +41,8 @@ AXES_ASPECT = (FIG_W * (_RC["figure.subplot.right"] - _RC["figure.subplot.left"]
 MIN_GAP = 0.02  # Between the pictures of a row, in axes units
 MIN_STUDY_GAP = 0.05  # The same between a card and its Study, for the arrow
 MIN_V_GAP = 0.05  # Between the rows; the highest ones are shrunk to keep it
+HUB_HEIGHT = 0.22  # Of the picture in the centre, in axes units
+HUB_V_GAP = 0.04  # Between the rows and the hub; replaces MIN_V_GAP
 FRAME_PAD = 0.006  # Width of the pictures' white frame, in axes units
 BOX_PAD = 0.3  # Padding of the title boxes, as a fraction of the font size
 TITLE_TOP = 1.0  # Upper edge of the title box, in axes units
@@ -75,6 +77,7 @@ class PreviewConfig:
     title_fontsize: float | None = None  # None: as large as fits, at most 28
     banner: str = "New Expansion!"
     box_art_side: str = "right"  # The illustrations go on the other side
+    hub: str | None = None  # Shown between two rows, with a branch to each picture
 
     @classmethod
     def from_yaml(cls, fpath: Path) -> "PreviewConfig":
@@ -97,10 +100,12 @@ class PreviewConfig:
         assert self.box_art_side in ("left", "right"), "box_art_side: left or right"
         for crop in self.art_crops.values():
             assert crop.kind in TAG_COLORS, f"Unknown kind '{crop.kind}'"
-        missing = {n for row in self.rows for n in row} - set(self.art_crops)
+        shown = {n for row in self.rows for n in row} | ({self.hub} - {None})
+        missing = shown - set(self.art_crops)
         assert not missing, f"No art_crops entry for {sorted(missing)}"
         for row in self.rows:
             assert not self.is_study(row[0]), f"No Learning card left of {row[0]}"
+        assert self.hub is None or len(self.rows) == 2, "A hub needs exactly 2 rows"
 
     def is_study(self, name: str) -> bool:
         return self.art_crops[name].kind == "study"
@@ -195,12 +200,13 @@ def add_art_row(
     x_right: float,
     y0: float,
     height: float,
-):
+) -> list[tuple[float, float]]:
     """Spread the illustrations evenly between x_left and x_right. A Study is
-    linked to the Learning card on its left."""
+    linked to the Learning card on its left. Returns the pictures' centres."""
     widths = [_width(img, height) for img in imgs]
     gap = (x_right - x_left - sum(widths)) / max(len(imgs) - 1, 1)
     x = x_left
+    centres = []
     for i, (name, img, w) in enumerate(zip(names, imgs, widths)):
         if config.is_study(name):
             x_card = x - gap - widths[i - 1]
@@ -208,7 +214,28 @@ def add_art_row(
         add_image(ax, img, x, y0, height)
         color = TAG_COLORS[config.art_crops[name].kind]
         add_name_tag(ax, name, x + w / 2, y0 + 0.005, color)
+        centres.append((x + w / 2, y0 + height / 2))
         x += w + gap
+    return centres
+
+
+def add_hub(
+    ax: Axes,
+    config: PreviewConfig,
+    name: str,
+    centre: tuple[float, float],
+    targets: list[tuple[float, float]],
+):
+    """Draw the illustration ``name`` around ``centre``, with a branch to each of
+    the ``targets`` (the centres of the other pictures, which cover its end)."""
+    x, y = centre
+    for x_target, y_target in targets:
+        for color, lw in (("black", 15), ("white", 11)):
+            ax.plot([x, x_target], [y, y_target], color=color, lw=lw, zorder=0.6)
+    img = config.load_art(name)
+    y0 = y - HUB_HEIGHT / 2
+    add_image(ax, img, x - _width(img, HUB_HEIGHT) / 2, y0, HUB_HEIGHT)
+    add_name_tag(ax, name, x, y0 + 0.005, TAG_COLORS[config.art_crops[name].kind])
 
 
 def _cap_heights(heights: list[float], max_total: float) -> list[float]:
@@ -234,7 +261,8 @@ def add_art_panel(
 ):
     """Beige panel with one row of illustrations per entry of ``config.rows``,
     each row as large as fits the panel's width, spread evenly over its height.
-    If the rows are too high together, the highest ones are shrunk."""
+    If the rows are too high together, the highest ones are shrunk. The hub, if
+    there is one, sits between the two rows."""
     panel = FancyBboxPatch(
         (x_left, 0.0),
         x_right - x_left,
@@ -256,12 +284,23 @@ def add_art_panel(
         )
         for names, imgs in rows
     ]
-    heights = _cap_heights(heights, top - MIN_V_GAP * (len(rows) + 1))
-    v_gap = (top - sum(heights)) / (len(rows) + 1)
+    hub_height = HUB_HEIGHT if config.hub else 0
+    n_gaps = len(rows) + (2 if config.hub else 1)
+    min_v_gap = HUB_V_GAP if config.hub else MIN_V_GAP
+    heights = _cap_heights(heights, top - hub_height - min_v_gap * n_gaps)
+    v_gap = (top - hub_height - sum(heights)) / n_gaps
     y = top
-    for (names, imgs), h in zip(rows, heights):
+    centres = []
+    for i, ((names, imgs), h) in enumerate(zip(rows, heights)):
+        if config.hub and i == 1:
+            y -= v_gap + hub_height
+            hub_centre = ((x_left + x_right) / 2, y + hub_height / 2)
         y -= v_gap + h
-        add_art_row(ax, config, names, imgs, x_left + margin, x_right - margin, y, h)
+        centres += add_art_row(
+            ax, config, names, imgs, x_left + margin, x_right - margin, y, h
+        )
+    if config.hub:
+        add_hub(ax, config, config.hub, hub_centre, centres)
 
 
 def _pad_in_axes(ax: Axes, fontsize: float, horizontal: bool = False) -> float:
@@ -284,7 +323,8 @@ def _shrink_to_fit(ax: Axes, text: Text, max_right: float, min_fontsize: float =
 def add_titles(ax: Axes, config: PreviewConfig):
     """Title and subtitle, as in the other thumbnails. The title box hangs from
     the top edge, and the subtitle box sits right below it whatever the title's
-    font size. Both are clipped by the black border."""
+    font size. Both are clipped by the black border. An empty subtitle is left
+    out."""
     fontdict = {"fontproperties": rk.XKCD_FONT, "color": "k"}
     bbox = {"boxstyle": f"round,pad={BOX_PAD}", "facecolor": config.color}
     title = ax.text(
@@ -303,6 +343,8 @@ def add_titles(ax: Axes, config: PreviewConfig):
     fontsize = title.get_fontsize()
     text_top = TITLE_TOP - _pad_in_axes(ax, fontsize)
     title.set_y(text_top)
+    if not config.subtitle:
+        return
     # The title's height is only known once it's laid out
     extent = title.get_window_extent(ax.figure.canvas.get_renderer())
     text_height = extent.height / ax.bbox.height

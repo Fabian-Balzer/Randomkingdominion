@@ -116,7 +116,7 @@ def get_cropped_card_img_without_text(cso_key: str):
     return compose_images_vertically(crop_1, crop_2)
 
 
-# On all landscape types (Events, Projects, Ways, Landmarks, Allies, Prophecies),
+# On all landscape types (Events, Projects, Ways, Landmarks, Allies, Prophecies, Studies),
 # the text box starts below 66 % of the image height. Traits have it a bit lower,
 # and need the extra height for their name on the vertical side banners.
 LANDSCAPE_TEXT_BOX_TOP = 0.65
