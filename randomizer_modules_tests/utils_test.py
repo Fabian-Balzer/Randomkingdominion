@@ -31,6 +31,25 @@ def test_version_comes_from_the_changelog():
     assert rk.get_version() == newest.split(" ")[0]
 
 
+@pytest.mark.parametrize(
+    "change",
+    [
+        "Faster display: images are cached",  # Was read as a dict
+        "Two colons: the first, and: the second",  # Was a YAML error
+        "Fixed issue #3 and # signs",
+        '"Quoted" at the start',
+    ],
+)
+def test_changelog_entries_may_contain_yaml_syntax(change: str):
+    log = utils._parse_changelog(f"- 1.0.0 (2026-01-01):\n  - {change}\n  - Other")
+    assert log == {"1.0.0 (2026-01-01)": [change, "Other"]}
+
+
+def test_all_changelog_entries_are_texts():
+    for version, changes in rk.get_changelog().items():
+        assert all(isinstance(change, str) for change in changes), version
+
+
 @pytest.mark.slow
 def test_the_core_imports_without_streamlit():
     """Scripts and notebooks use `rk` without the Streamlit layer (M18). A fresh

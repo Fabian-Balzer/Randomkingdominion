@@ -10,7 +10,7 @@ from .constants import ALL_DURATION_ATTACKS, ALL_LOOT_GIVERS
 def _set_up_replacements_for_combos(
     df: pd.DataFrame, replacement_str: str, replacements: list, verbose: bool = False
 ) -> pd.DataFrame:
-    """For combos involving a replacement_str (like 'Loot', 'Shadow', or 'Horse'), create new entries for each possible replacement."""
+    """For combos involving a replacement_str (like 'Loot', 'Shadow', 'Horse', or 'Cart'), create new entries for each possible replacement."""
     new_rows = []
     # CSO1 and CSO2 are sanitized, so a placeholder of several words like
     # 'Duration Attack' is 'duration_attack' there, not 'duration attack'
@@ -88,6 +88,10 @@ def set_up_all_replacements(df: pd.DataFrame, verbose: bool = False) -> pd.DataF
         listlike_contains(ALL_CSOS["gain_types"], "Horses")
     ].index.tolist()
     df = _set_up_replacements_for_combos(df, "Horse", horse_gainers, verbose)
+    cart_gainers = ALL_CSOS[
+        listlike_contains(ALL_CSOS["gain_types"], "Carts")
+    ].index.tolist()
+    df = _set_up_replacements_for_combos(df, "Cart", cart_gainers, verbose)
     night_cards = ALL_CSOS[listlike_contains(ALL_CSOS["Types"], "Night")].index.tolist()
     df = _set_up_replacements_for_combos(df, "Night", night_cards, verbose)
     # Remove Werewolf/Prepare as it's not a nombo

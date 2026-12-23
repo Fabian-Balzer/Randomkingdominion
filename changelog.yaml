@@ -1,5 +1,6 @@
 - 1.6.2 (2026-12-23):
   - Added Arcana Preview Day 3 to the card database (Bourg, Carriage House and Trinkets with the Carts they gain, and the Projects Chemistry and Transportation).
+  - Fixed the changelog on the About page, which showed an error instead of the versions.
 - 1.6.1 (2026-12-22):
   - Added Arcana Preview Day 2 to the card database (the Learning cards Archivist, Footman and Potter with their Studies Art of Memory, Hunting and Pottery, and the Projects Coinage and Quadrangle).
   - Studies are supported in kingdoms: each comes along with its Learning card and is shown among the landscapes, with the card on it. To keep them out of randomized kingdoms, exclude the Learning type in the randomizer's mechanics options.

@@ -37,6 +37,13 @@ def test_page_renders_without_exceptions(page: Path):
     assert [e.message for e in at.exception] == []
 
 
+def test_about_page_shows_the_changelog():
+    at = _run(REPO_ROOT / "streamlit_pages" / "about.py")
+    at.get("button_group")[0].set_value("ℹ️ Miscellaneous").run()
+    assert [e.message for e in at.exception] == []
+    assert any(e.label.startswith("Version 1.5.3") for e in at.expander)
+
+
 def test_oracle_shows_an_entered_kingdom():
     at = _run(REPO_ROOT / "streamlit_pages" / "kingdom_oracle.py")
     assert len(at.get("image")) == 0

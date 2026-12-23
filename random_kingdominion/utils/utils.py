@@ -1,4 +1,5 @@
 import os
+import re
 from functools import lru_cache
 from pathlib import Path
 from typing import Collection
@@ -66,8 +67,23 @@ def get_version() -> str:
 
 def get_changelog() -> dict[str, list[str]]:
     """Return the changelog of the package, mapping the version to the changes."""
-    with PATH_ASSETS.parent.joinpath("changelog.yaml").open("r") as f:
-        yaml_data = yaml.safe_load(f.read())
+    return _parse_changelog(
+        PATH_ASSETS.parent.joinpath("changelog.yaml").read_text(encoding="utf-8")
+    )
+
+
+def _parse_changelog(text: str) -> dict[str, list[str]]:
+    """Read the changes as plain text, whatever characters they contain.
+
+    Examples
+    --------
+    >>> _parse_changelog("- 1.0.0:\\n  - Faster display: images are cached")
+    {'1.0.0': ['Faster display: images are cached']}
+    """
+    # As plain YAML, "Faster display: images are cached" would be a dict, which broke
+    # the About page. In a block scalar (>-), colons and the like have no meaning.
+    text = re.sub(r"^  - (?=\S)", "  - >-\n    ", text, flags=re.MULTILINE)
+    yaml_data = yaml.safe_load(text)
     log = {k: v for dict_entry in yaml_data for k, v in dict_entry.items()}
     return {k: v if isinstance(v, list) else [v] for k, v in log.items()}
 
