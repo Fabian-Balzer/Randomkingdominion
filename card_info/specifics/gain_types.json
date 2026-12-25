@@ -351,5 +351,8 @@
 "Bourg": ["Specific", "Carts"],
 "Carriage House":  ["Specific", "Carts"],
 "Transportation":  ["Specific", "Carts"],
-"Trinkets": ["Specific", "Carts"]
+"Trinkets": ["Specific", "Carts"],
+"Gambler": ["Specific", "Carts", "Buys*"],
+"Lecture Hall": ["Specific"],
+"Mathematics": ["Buys*"]
 }

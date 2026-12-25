@@ -182,6 +182,7 @@ HEIRLOOM_DICT = {
 STUDY_DICT = {
     "Art of Memory": "Archivist",
     "Hunting": "Footman",
+    "Mathematics": "Gambler",
     "Pottery": "Potter",
 }
 """The Learning card each Study comes with."""

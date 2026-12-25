@@ -18,12 +18,14 @@ rows:
 
 # Pixel boxes [left, upper, right, lower] of the illustrations in the
 # screenshots; kind (card, project or study) sets the colour of the name tag.
+# outline (optional, white by default) is the colour of the frame, after the card's
+# type; quote it, as # starts a comment.
 art_crops:
   Potter: { file: A_TUE_1.PNG, box: [31, 56, 226, 182] }
-  Pottery: { file: A_TUE_1.PNG, box: [284, 127, 588, 250], kind: study }
+  Pottery: { file: A_TUE_1.PNG, box: [284, 127, 588, 250], kind: study, outline: "#C3B5EA" }
   Archivist: { file: A_TUE_2.PNG, box: [31, 58, 226, 184] }
-  Art of Memory: { file: A_TUE_2.PNG, box: [286, 128, 588, 251], kind: study }
+  Art of Memory: { file: A_TUE_2.PNG, box: [286, 128, 588, 251], kind: study, outline: "#C3B5EA" }
   Footman: { file: A_TUE_3.PNG, box: [31, 62, 226, 188] }
-  Hunting: { file: A_TUE_3.PNG, box: [342, 151, 618, 250], kind: study }
-  Coinage: { file: A_TUE_4.PNG, box: [40, 50, 322, 170], kind: project }
-  Quadrangle: { file: A_TUE_4.PNG, box: [436, 50, 716, 169], kind: project }
+  Hunting: { file: A_TUE_3.PNG, box: [342, 151, 618, 250], kind: study, outline: "#C3B5EA" }
+  Coinage: { file: A_TUE_4.PNG, box: [40, 50, 322, 170], kind: project, outline: "#F2B8C0" }
+  Quadrangle: { file: A_TUE_4.PNG, box: [436, 50, 716, 169], kind: project, outline: "#F2B8C0" }

@@ -840,7 +840,7 @@ Scribe;Arcana;Action;$4;+1 Card +1 Action +1 Buy If you've gained any cards this
 Settlement;Arcana;Action;$2;+1 Card +1 Action If a Province has been gained this game, +1 Action.;;;;;;;;;;Arcana/Settlement.jpg
 Survey;Arcana;Action;$3;+3 Cards +1 Action Trash this. In games using this, when you gain a Victory card, you may gain a Survey from the trash.;;;;;;;;;;Arcana/Survey.jpg
 Witch's Apprentice;Arcana;Action - Attack;$5;+2 Cards +1 Buy If you have at least 4 cards in play, each other player gains a Curse. In games using this, start with a Witch's Tower and Herb Garden, and hand size is 6 cards.;;;;;;;;;;Arcana/Witch's_Apprentice.jpg
-Herb Garden;Arcana;Victory;$1;Worth 5 if you have no Silver and no Gold (otherwise worth 0).;;;;;;;;;;Arcana/Herb_Garden.jpg
+Herb Garden;Arcana;Victory;$1;Worth 5 VP if you have no Silver and no Gold (otherwise worth 0 VP).;;;;;;;;;;Arcana/Herb_Garden.jpg
 Witch's Tower;Arcana;Action;$1;+1 Action If you have an Attack card in play, +2 Cards, then discard a card.;;;;;;;;;;Arcana/Witch's_Tower.jpg
 Cairn;Arcana;Project;$4;When you trash a card, +1 Card.;;;;;;;;;;Arcana/Cairn.jpg
 Expertise;Arcana;Project;$7;When you play an Action card from an empty pile, first, +1 Card.;;;;;;;;;;Arcana/Expertise.jpg
@@ -859,3 +859,14 @@ Cart;Arcana;Action;$4*;+1 Card +1 Action +$1 (This is not in the Supply.);;;;;;;
 Chemistry;Arcana;Project;$6;At the start of your turn, you may trash a Treasure from your hand for +1 Card.;;;;;;;;;;Arcana/Chemistry.jpg
 Transportation;Arcana;Project;$5;When you gain a card costing $5 or more, gain a Cart.;;;;;;;;;;Arcana/Transportation.jpg
 Trinkets;Arcana;Treasure;$4;$1 When you gain or trash this, gain a Cart.;;;;;;;;;;Arcana/Trinkets.jpg
+Forestry;Arcana;Project;$9;When scoring, +1 VP per Victory card you have.;;;;;;;;;;Arcana/Forestry.jpg
+Frontier;Arcana;Victory;$6;Worth 1 VP per 2 types among cards you have (round down). When you trash this, set it aside, and put it into your hand at the start of your next turn.;;;;;;;;;;Arcana/Frontier.jpg
+Gallery;Arcana;Action - Victory - Duration;$5;At the start of each of your turns this game, you may set aside a card from your hand (on this). Worth 1 VP per type among cards set aside on this.;;;;;;;;;;Arcana/Gallery.jpg
+Statue Garden;Arcana;Victory;$4;Worth 1 VP per 4 cards you have costing exactly $4 (round down).;;;;;;;;;;Arcana/Statue_Garden.jpg
+Storage;Arcana;Project;$3;At the start of your Buy phase, you may remove your token from this, for +1 Buy and +$3.;;;;;;;;;;Arcana/Storage.jpg
+Banking;Arcana;Project;$6;At the start of your turn, reveal any number of Coppers from your discard pile and put them into your hand.;;;;;;;;;;Arcana/Banking.jpg
+Gambler;Arcana;Action - Learning;$4;"+1 Action +$2 If the number of cards in your hand is 0, 🕮; if it's 1 or 2, gain a Cart. Study: Mathematics";;;;;;;;;;Arcana/Gambler.jpg
+Lecture Hall;Arcana;Project;$6;At the start of your turn, you may discard down to one card in hand, to gain an Action card.;;;;;;;;;;Arcana/Lecture_Hall.jpg
+Mathematics;Arcana;Study;;Once per turn, at the start of your Buy phase, double your $ and Buys.;;;;;;;;;;Arcana/Mathematics.jpg
+Piper;Arcana;Action;$4;+1 Action Draw cards, revealing them, until you draw one that doesn't cost $4.;;;;;;;;;;Arcana/Piper.jpg
+Retriever;Arcana;Action - Reaction;$3;Look through your discard pile. You may play an Action or Treasure from it. When you gain a card, you may play this from your hand.;;;;;;;;;;Arcana/Retriever.jpg

@@ -1,3 +1,5 @@
+2026-12-25---courtyard, pixie, tracker, scrying_pool, familiar, baron, diplomat, necromancer, replace, torturer
+2026-12-24---stonemason, riverboat(gold_mine), plaza, poet, river_shrine, butcher, imperial_envoy, rice_broker, ronin, soothsayer, continue, panic
 2026-12-23---market_square, ironmonger, scavenger, bandit_camp, counterfeit, ferryman(sage), hunting_party, pillage, altar, hunting_grounds, shelters
 2026-12-22---supplies, camel_train, bounty_hunter, displace, falconer, gatekeeper, hunting_lodge, paddock, wayfarer, animal_fair, way_of_the_sheep, gamble
 2026-12-21---candlestick_maker, vassal, bureaucrat, gardens, smithy, throne_room, butcher, laboratory, sentry, artisan

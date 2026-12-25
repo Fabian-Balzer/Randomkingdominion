@@ -63,7 +63,9 @@ Here are some links to relevant Dominion pages:
 - [Dominion by Temple Gates Games](https://store.steampowered.com/app/1131620/Dominion/)
 - [The Dominion Discord](https://discord.gg/dominiongame)
 - [The Dominion Subreddit](https://www.reddit.com/r/dominion/)
-- [Kieran Millar's Extra Recommended Sets](https://kieranmillar.github.io/extra-recommended-sets/)"""
+- [Extra Recommended Sets by Kieran Millar](https://kieranmillar.github.io/extra-recommended-sets/)
+- [Custom Card Generator by Adam Byle](https://dominion-generator.pages.dev/)
+"""
 
 
 def st_build_more_info_tabs():

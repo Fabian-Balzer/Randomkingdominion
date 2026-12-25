@@ -105,7 +105,7 @@ def test_riverboat():
         )
         root_rotator_pile = rk.ALL_CSOS.loc[rk.sanitize_cso_name(name)]
         assert (
-            root_rotator_pile.index not in kingdom.cards
+            root_rotator_pile.name not in kingdom.cards
         ), "Riverboat card is unexpectedly also part of kingdom"
     assert all([obj["Name"] not in rk.ROTATOR_DICT])
     # Now that we've checked that Riverboat has been correctly added, we can first reroll its card

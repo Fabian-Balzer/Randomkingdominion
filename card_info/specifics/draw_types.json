@@ -225,5 +225,7 @@
 "Footman": ["Special"],
 "Hunting": ["Special"],
 "Quadrangle": ["Special"],
-"Carriage House": ["On-trash"]
+"Carriage House": ["On-trash"],
+"Banking": ["Special"],
+"Piper": ["Lab*", "Special"]
 }

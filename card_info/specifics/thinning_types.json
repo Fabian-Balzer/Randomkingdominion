@@ -140,5 +140,6 @@
 "Footman": ["Any"],
 "Quadrangle": ["Treasure", "Action"],
 "Carriage House": ["Any"],
-"Chemistry": ["Treasure"]
+"Chemistry": ["Treasure"],
+"Gallery": ["Any"]
 }

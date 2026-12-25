@@ -22,6 +22,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import yaml
 from matplotlib.axes import Axes
+from matplotlib.colors import is_color_like
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from matplotlib.text import Text
 from PIL import Image
@@ -43,7 +44,7 @@ MIN_STUDY_GAP = 0.05  # The same between a card and its Study, for the arrow
 MIN_V_GAP = 0.05  # Between the rows; the highest ones are shrunk to keep it
 HUB_HEIGHT = 0.22  # Of the picture in the centre, in axes units
 HUB_V_GAP = 0.04  # Between the rows and the hub; replaces MIN_V_GAP
-FRAME_PAD = 0.006  # Width of the pictures' white frame, in axes units
+FRAME_PAD = 0.006  # Width of the pictures' frame, in axes units
 BOX_PAD = 0.3  # Padding of the title boxes, as a fraction of the font size
 TITLE_TOP = 1.0  # Upper edge of the title box, in axes units
 TITLE_MAX_RIGHT = 0.985  # Longer titles are set smaller to end before this
@@ -52,16 +53,36 @@ SUBTITLE_FONTSIZE = 15
 SUBTITLE_OVERLAP = 0.012  # How far the subtitle box reaches under the title box
 TAG_COLORS = {"card": rk.DOM_BEIGE, "project": "#F2B8C0", "study": "#C3B5EA"}
 STUDY_BAND_COLOR = "#7465A8"  # Behind a Learning card and its Study
+FAN_WIDTH = 0.62  # Between the outer cards' centres, relative to the picture
+FAN_ANGLE = 24  # Tilt of the outer cards, in degrees
+
+
+@dataclass(frozen=True)
+class CardFan:
+    """Small copies of a card picture (relative to static/), fanned out in front of
+    an illustration. ``height`` is relative to that of the illustration."""
+
+    file: str
+    count: int = 10
+    height: float = 0.5
 
 
 @dataclass(frozen=True)
 class ArtCrop:
-    """The illustration of a card: the screenshot it's in and its pixel box
-    (left, upper, right, lower)."""
+    """The illustration of a card: the screenshot it's in, its pixel box
+    (left, upper, right, lower), the colour of the frame around it, and optionally
+    small cards in front of it."""
 
     file: str
     box: tuple[int, int, int, int]
     kind: str = "card"
+    outline: str = "white"
+    fan: CardFan | None = None
+
+    @classmethod
+    def from_dict(cls, data: dict) -> "ArtCrop":
+        fan = CardFan(**data["fan"]) if "fan" in data else None
+        return cls(**{**data, "box": tuple(data["box"]), "fan": fan})
 
 
 @dataclass(frozen=True)
@@ -78,14 +99,14 @@ class PreviewConfig:
     banner: str = "New Expansion!"
     box_art_side: str = "right"  # The illustrations go on the other side
     hub: str | None = None  # Shown between two rows, with a branch to each picture
+    study_band: bool = True  # Purple band behind a Learning card and its Study
 
     @classmethod
     def from_yaml(cls, fpath: Path) -> "PreviewConfig":
         data = yaml.safe_load(fpath.read_text(encoding="utf-8"))
         picture_dir = rk.PATH_ASSETS.joinpath(data.pop("picture_dir"))
         crops = {
-            name: ArtCrop(c["file"], tuple(c["box"]), c.get("kind", "card"))
-            for name, c in data.pop("art_crops").items()
+            name: ArtCrop.from_dict(c) for name, c in data.pop("art_crops").items()
         }
         config = cls(
             picture_dir=picture_dir,
@@ -98,8 +119,9 @@ class PreviewConfig:
 
     def validate(self):
         assert self.box_art_side in ("left", "right"), "box_art_side: left or right"
-        for crop in self.art_crops.values():
+        for name, crop in self.art_crops.items():
             assert crop.kind in TAG_COLORS, f"Unknown kind '{crop.kind}'"
+            assert is_color_like(crop.outline), f"{name}: bad outline '{crop.outline}'"
         shown = {n for row in self.rows for n in row} | ({self.hub} - {None})
         missing = shown - set(self.art_crops)
         assert not missing, f"No art_crops entry for {sorted(missing)}"
@@ -126,9 +148,15 @@ def _width(img: np.ndarray, height: float) -> float:
 
 
 def add_image(
-    ax: Axes, img: np.ndarray, x0: float, y0: float, height: float, frame_lw=3.0
+    ax: Axes,
+    img: np.ndarray,
+    x0: float,
+    y0: float,
+    height: float,
+    frame_lw: float = 3.0,
+    frame_color: str = "white",
 ):
-    """Draw ``img`` in a white frame with its lower left corner at (x0, y0)."""
+    """Draw ``img`` in a coloured frame with its lower left corner at (x0, y0)."""
     width = _width(img, height)
     ax.imshow(img, extent=(x0, x0 + width, y0, y0 + height), aspect="auto", zorder=2)
     pad = FRAME_PAD
@@ -137,7 +165,7 @@ def add_image(
         width + 2 * pad,
         height + 2 * pad * AXES_ASPECT,
         boxstyle="square,pad=0",
-        facecolor="white",
+        facecolor=frame_color,
         edgecolor="black",
         lw=frame_lw / 2,
         zorder=1,
@@ -159,11 +187,28 @@ def add_name_tag(ax: Axes, name: str, x: float, y: float, color: str):
     )
 
 
-def add_study_link(
-    ax: Axes, x0: float, x1: float, y0: float, height: float, gap: tuple[float, float]
-):
-    """Mark the pictures between x0 and x1 as a Learning card and its Study: a
-    purple band behind both, and an arrow in the gap between them."""
+def add_card_fan(ax: Axes, fan: CardFan, x0: float, y0: float, w: float, h: float):
+    """Fan out small cards along the lower edge of the picture of size (w, h) with
+    its lower left corner at (x0, y0), like a hand of cards."""
+    card = Image.open(rk.PATH_ASSETS.joinpath(fan.file)).convert("RGBA")
+    card_h = fan.height * h
+    for t in np.linspace(-1, 1, fan.count):
+        rotated = card.rotate(
+            -t * FAN_ANGLE, expand=True, resample=Image.Resampling.BICUBIC
+        )
+        img = np.asarray(rotated)
+        # The rotated picture's canvas is larger than the card
+        height = card_h * rotated.height / card.height
+        width = _width(img, height)
+        x = x0 + w / 2 * (1 + t * FAN_WIDTH)
+        y = y0 + card_h * (0.62 - 0.2 * t**2)  # The outer cards sit lower
+        extent = (x - width / 2, x + width / 2, y - height / 2, y + height / 2)
+        ax.imshow(img, extent=extent, aspect="auto", zorder=2.5)
+
+
+def add_study_band(ax: Axes, x0: float, x1: float, y0: float, height: float):
+    """Purple band behind the pictures between x0 and x1, a Learning card and its
+    Study."""
     pad = 1.7 * FRAME_PAD
     band = FancyBboxPatch(
         (x0 - pad, y0 - pad * AXES_ASPECT),
@@ -176,7 +221,10 @@ def add_study_link(
         zorder=0.5,
     )
     ax.add_patch(band)
-    y = y0 + height / 2
+
+
+def add_study_arrow(ax: Axes, y: float, gap: tuple[float, float]):
+    """Arrow from a Learning card to its Study, in the gap between them."""
     arrow = FancyArrowPatch(
         (gap[0] + 1.5 * FRAME_PAD, y),
         (gap[1] - 1.5 * FRAME_PAD, y),
@@ -209,11 +257,14 @@ def add_art_row(
     centres = []
     for i, (name, img, w) in enumerate(zip(names, imgs, widths)):
         if config.is_study(name):
-            x_card = x - gap - widths[i - 1]
-            add_study_link(ax, x_card, x + w, y0, height, (x - gap, x))
-        add_image(ax, img, x, y0, height)
-        color = TAG_COLORS[config.art_crops[name].kind]
-        add_name_tag(ax, name, x + w / 2, y0 + 0.005, color)
+            if config.study_band:
+                add_study_band(ax, x - gap - widths[i - 1], x + w, y0, height)
+            add_study_arrow(ax, y0 + height / 2, (x - gap, x))
+        crop = config.art_crops[name]
+        add_image(ax, img, x, y0, height, frame_color=crop.outline)
+        if crop.fan is not None:
+            add_card_fan(ax, crop.fan, x, y0, w, height)
+        add_name_tag(ax, name, x + w / 2, y0 + 0.005, TAG_COLORS[crop.kind])
         centres.append((x + w / 2, y0 + height / 2))
         x += w + gap
     return centres
@@ -232,10 +283,11 @@ def add_hub(
     for x_target, y_target in targets:
         for color, lw in (("black", 15), ("white", 11)):
             ax.plot([x, x_target], [y, y_target], color=color, lw=lw, zorder=0.6)
+    crop = config.art_crops[name]
     img = config.load_art(name)
-    y0 = y - HUB_HEIGHT / 2
-    add_image(ax, img, x - _width(img, HUB_HEIGHT) / 2, y0, HUB_HEIGHT)
-    add_name_tag(ax, name, x, y0 + 0.005, TAG_COLORS[config.art_crops[name].kind])
+    x0, y0 = x - _width(img, HUB_HEIGHT) / 2, y - HUB_HEIGHT / 2
+    add_image(ax, img, x0, y0, HUB_HEIGHT, frame_color=crop.outline)
+    add_name_tag(ax, name, x, y0 + 0.005, TAG_COLORS[crop.kind])
 
 
 def _cap_heights(heights: list[float], max_total: float) -> list[float]:

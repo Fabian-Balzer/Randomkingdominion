@@ -145,5 +145,9 @@
   "Plus 2 VP Tokens": ["VP Chips"],
   "Plus 8 VP Tokens": ["VP Chips"],
 "Herb Garden": ["Plain"],
-"Witch's Apprentice": ["Plain", "Cursing"]
+"Witch's Apprentice": ["Plain", "Cursing"],
+"Forestry": ["Plain"],
+"Frontier": ["Scaling"],
+"Gallery": ["Scaling"],
+"Statue Garden": ["Scaling"]
 }

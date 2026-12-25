@@ -14,6 +14,7 @@ THINNERS_WITHOUT_TRASHING = [
     "Avoid",
     "Panic",
     "Inheritance",
+    "Gallery",
 ]
 
 

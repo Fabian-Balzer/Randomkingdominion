@@ -18,11 +18,13 @@ rows:
 
 # Pixel boxes [left, upper, right, lower] of the illustrations in the
 # screenshots; kind (card, project or study) sets the colour of the name tag.
+# outline (optional, white by default) is the colour of the frame, after the card's
+# type; quote it, as # starts a comment.
 art_crops:
   Cart: { file: A_WED_1.PNG, box: [31, 54, 226, 197] }
   Bourg: { file: A_WED_2.PNG, box: [35, 56, 226, 202] }
   Carriage House: { file: A_WED_2.PNG, box: [290, 56, 482, 197] }
-  Trinkets: { file: A_WED_2.PNG, box: [549, 57, 744, 201] }
+  Trinkets: { file: A_WED_2.PNG, box: [549, 57, 744, 201], outline: "#F2C230" }
   # Only the front horse and wagon; [25, 53, 346, 171] is the whole picture
-  Transportation: { file: A_WED_3.PNG, box: [25, 50, 206, 171], kind: project }
-  Chemistry: { file: A_WED_3.PNG, box: [412, 53, 735, 171], kind: project }
+  Transportation: { file: A_WED_3.PNG, box: [25, 50, 206, 171], kind: project, outline: "#F2B8C0" }
+  Chemistry: { file: A_WED_3.PNG, box: [412, 53, 735, 171], kind: project, outline: "#F2B8C0" }

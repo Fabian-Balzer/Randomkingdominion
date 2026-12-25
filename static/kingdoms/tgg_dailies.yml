@@ -1,4 +1,111 @@
 - cards:
+  - baron
+  - courtyard
+  - diplomat
+  - familiar
+  - necromancer
+  - pixie
+  - replace
+  - scrying_pool
+  - torturer
+  - tracker
+  expansions:
+  - Alchemy
+  - Intrigue, 2E
+  - Nocturne
+  idx: 239462879840872893979029071674276824527
+  name: '2026-12-25'
+  notes:
+    crucial_cards: [Pixie, Scrying Pool, Replace, will-o-wisp]
+    ending: [Pixie, Estate, Curse]
+    link: 'https://youtu.be/VIRY6ZpFln8'
+    name: 'Scrying Pixies'
+    points: [13, 5]
+    subtitle: 'AI Playing A Dangerous Game Lowering Piles'
+    turns: [12, 11]
+- cards:
+  - butcher
+  - imperial_envoy
+  - plaza
+  - poet
+  - rice_broker
+  - river_shrine
+  - riverboat
+  - ronin
+  - soothsayer
+  - stonemason
+  expansions:
+  - Cornucopia & Guilds, 2E
+  - Rising Sun
+  idx: 280060374402448067436664363515156950719
+  landscapes:
+  - continue
+  - panic
+  name: '2026-12-24'
+  notes:
+    crucial_cards:
+    - Plaza
+    - Butcher
+    - Stonemason
+    - Panic
+    ending:
+    - Curse
+    - Butcher
+    - Plaza
+    link: https://youtu.be/N8fQcpT69Q8
+    name: River Panic
+    openings:
+    - grade: B
+      t1: Poet, or Plaza, or Silver
+      t1_csos:
+      - Poet
+      t2: Continue for River Shrine, trashing two Estates
+      t2_csos:
+      - Continue
+      - River Shrine
+      - Estate
+      - Estate
+      type: 4/3
+    - grade: D
+      t1: Continue for River Shrine, trashing two Estates
+      t1_csos:
+      - Continue
+      - River Shrine
+      - Estate
+      - Estate
+      t2: Pay off Debt
+      t2_csos: []
+      type: 3/4
+    - grade: A
+      t1: Butcher
+      t1_csos:
+      - butcher
+      t2: Continue for River Shrine, trashing two Estates
+      t2_csos:
+      - Continue
+      - River Shrine
+      - Estate
+      - Estate
+      type: 5/2
+    - grade: B-
+      t1: Continue for River Shrine, trashing two Estates, or skip turn
+      t1_csos:
+      - Continue
+      - River Shrine
+      - Estate
+      - Estate
+      t2: Pay off Debt, or Butcher
+      t2_csos: []
+      type: 2/5
+    points:
+    - 5
+    - -3
+    subtitle: Christmas Eve Bringing A Really Complicated One
+    turns:
+    - 10
+    - 9
+  riverboat_card: gold_mine
+- cards:
   - altar
   - bandit_camp
   - counterfeit
@@ -16,26 +123,40 @@
   idx: 84406941111739808655644238737847509727
   name: '2026-12-23'
   notes:
-    crucial_cards: []
-    ending: []
-    link: ''
-    name: ''
+    crucial_cards:
+    - Counterfeit
+    - Altar
+    - Hunting Grounds
+    - Bandit Camp
+    ending:
+    - Province
+    - Bandit Camp
+    link: https://youtu.be/bCXek_Tt_vQ
+    name: Hunting Altars
     openings:
-    - grade: ''
-      t1: ''
-      t1_csos: []
-      t2: ''
-      t2_csos: []
+    - grade: C
+      t1: Ironmonger, or Scavenger
+      t1_csos:
+      - ironmonger
+      t2: Silver
+      t2_csos:
+      - silver
       type: 4/3|3/4
-    - grade: ''
-      t1: ''
-      t1_csos: []
-      t2: ''
-      t2_csos: []
+    - grade: B+
+      t1: Counterfeit
+      t1_csos:
+      - counterfeit
+      t2: Skip turn
+      t2_csos:
+      - tragic_hero
       type: 5/2|2/5
-    points: []
-    subtitle: ''
-    turns: []
+    points:
+    - 34
+    - 33
+    subtitle: Playing The Catch-Up Game With A Super Tight Finish
+    turns:
+    - 13
+    - 12
   use_shelters: true
 - cards:
   - animal_fair

@@ -15,6 +15,8 @@ rows:
 
 # Pixel boxes [left, upper, right, lower] of the illustrations in the
 # screenshots; kind (card or project) sets the colour of the name tag.
+# outline (optional, white by default) is the colour of the frame, after the card's
+# type; quote it, as # starts a comment.
 art_crops:
   Lab Rats: { file: A_MON_1.PNG, box: [147, 50, 350, 196] }
   Scribe: { file: A_MON_1.PNG, box: [400, 50, 603, 196] }
@@ -22,7 +24,7 @@ art_crops:
   Settlement: { file: A_MON_1.PNG, box: [276, 432, 482, 578] }
   Witch's Apprentice: { file: A_MON_1.PNG, box: [526, 432, 730, 578] }
   Witch's Tower: { file: A_MON_2.PNG, box: [22, 52, 242, 200] }
-  Herb Garden: { file: A_MON_2.PNG, box: [282, 52, 500, 200] }
-  Cairn: { file: A_MON_3.PNG, box: [48, 42, 318, 168], kind: project }
-  Expertise: { file: A_MON_3.PNG, box: [420, 42, 690, 168], kind: project }
-  Geology: { file: A_MON_3.PNG, box: [234, 276, 504, 402], kind: project }
+  Herb Garden: { file: A_MON_2.PNG, box: [282, 52, 500, 200], outline: "#5DBB63" }
+  Cairn: { file: A_MON_3.PNG, box: [48, 42, 318, 168], kind: project, outline: "#F2B8C0" }
+  Expertise: { file: A_MON_3.PNG, box: [420, 42, 690, 168], kind: project, outline: "#F2B8C0" }
+  Geology: { file: A_MON_3.PNG, box: [234, 276, 504, 402], kind: project, outline: "#F2B8C0" }

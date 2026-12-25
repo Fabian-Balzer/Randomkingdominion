@@ -1,0 +1,28 @@
+# Thumbnail config for scripts/create_preview_thumbnail.py
+picture_dir: other/youtube/one_shots/Arcana previews # relative to static/
+output: arcana_previews_day4_thumbnail.png # saved in picture_dir
+title: "Dominion - Arcana: Previews Day 4"
+# title_fontsize: 28 # optional; by default as large as fits, at most 28
+subtitle: "Trying Not To Be Fooled By Shiny Victory Cards" # no subtitle box is drawn while it's empty
+color: "#9FD3E0" # title boxes; light teal, after the banner on the box art
+box_art: arcana.jpg
+box_art_side: left # switches every day: right on Mon/Wed/Fri, left on Tue/Thu
+banner: New Expansion!
+
+# The illustrations shown, row by row
+rows:
+  - [Statue Garden, Frontier, Gallery]
+  - [Forestry, Storage]
+
+# Pixel boxes [left, upper, right, lower] of the illustrations in the
+# screenshots; kind (card, project or study) sets the colour of the name tag.
+# outline (optional, white by default) is the colour of the frame; quote it, as #
+# starts a comment. Here: green for Victory cards, the tag's pink for Projects.
+art_crops:
+  Statue Garden: { file: A_THU_1.PNG, box: [36, 56, 226, 200], outline: "#5DBB63" }
+  Frontier: { file: A_THU_1.PNG, box: [292, 56, 482, 200], outline: "#5DBB63" }
+  Gallery: { file: A_THU_1.PNG, box: [550, 56, 740, 200], outline: "#5DBB63" }
+  # The Projects are cropped to their right part, which makes the row higher; the
+  # whole pictures are [30, 50, 310, 170] and [418, 50, 698, 170]
+  Forestry: { file: A_THU_2.PNG, box: [112, 50, 310, 170], kind: project, outline: "#F2B8C0" }
+  Storage: { file: A_THU_2.PNG, box: [500, 50, 698, 170], kind: project, outline: "#F2B8C0" }

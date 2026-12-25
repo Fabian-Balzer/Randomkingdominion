@@ -1,0 +1,36 @@
+# Thumbnail config for scripts/create_preview_thumbnail.py
+picture_dir: other/youtube/one_shots/Arcana previews # relative to static/
+output: arcana_previews_day5_thumbnail.png # saved in picture_dir
+title: "Dominion - Arcana: Previews Day 5"
+# title_fontsize: 28 # optional; by default as large as fits, at most 28
+subtitle: "Finishing The Week With Some Bangers!"
+color: "#9FD3E0" # title boxes; light teal, after the banner on the box art
+box_art: arcana.jpg
+box_art_side: right # switches every day: right on Mon/Wed/Fri, left on Tue/Thu
+banner: New Expansion!
+
+# The illustrations shown, row by row. A Study is linked to the Learning card on
+# its left by an arrow; study_band adds the purple background of Day 2.
+study_band: false
+rows:
+  - [Retriever, Banking]
+  - [Gambler, Mathematics]
+
+# Pixel boxes [left, upper, right, lower] of the illustrations in the
+# screenshots; kind (card, project or study) sets the colour of the name tag.
+# outline (optional, white by default) is the colour of the frame, after the card's
+# type; quote it, as # starts a comment.
+# fan (optional) puts small cards in front of the picture: file is relative to
+# static/, count and height (relative to the picture's) are optional.
+art_crops:
+  Retriever: { file: A_FRI_1.PNG, box: [36, 56, 226, 202], outline: "#6FB1E0" }
+  Piper: { file: A_FRI_1.PNG, box: [290, 56, 482, 202] }
+  Gambler: { file: A_FRI_1.PNG, box: [547, 54, 744, 200] }
+  Mathematics: { file: A_FRI_2.PNG, box: [90, 38, 317, 170], kind: study, outline: "#C3B5EA" }
+  Lecture Hall: { file: A_FRI_3.PNG, box: [52, 38, 330, 170], kind: project, outline: "#F2B8C0" }
+  Banking:
+    file: A_FRI_3.PNG
+    box: [437, 38, 714, 170]
+    kind: project
+    outline: "#F2B8C0"
+    fan: { file: card_pictures/Base/Copper.jpg, count: 10, height: 0.5 }
