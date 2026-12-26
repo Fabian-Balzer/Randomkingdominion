@@ -1,4 +1,56 @@
 - cards:
+  - border_guard
+  - cage
+  - capital_city
+  - count
+  - crown
+  - displace
+  - exorcist
+  - fairgrounds
+  - herald
+  - river_shrine
+  divine_wind_cso_str: bounty_hunter, dungeon, enchantress, groom, innkeeper, nomads,
+    poor_house, procession, siren, wharf
+  expansions:
+  - Adventures
+  - Allies
+  - Cornucopia & Guilds, 2E
+  - Dark Ages
+  - Empires
+  - Hinterlands, 2E
+  - Menagerie
+  - Nocturne
+  - Plunder
+  - Renaissance
+  - Rising Sun
+  - Seaside, 2E
+  idx: 147133164572120763084596875622815731010
+  landscapes:
+  - divine_wind
+  - road_network
+  name: '2026-12-26'
+  notes:
+    crucial_cards: [Divine Wind, Border Guard, Exorcist, Herald]
+    ending: [Groom, Procession, Wharf]
+    link: 'https://youtu.be/IsDiUKJBtrs'
+    name: 'Divine Crash'
+    openings:
+    - grade: 'B'
+      t1: 'Exorcist, or River Shrine'
+      t1_csos: [exorcist]
+      t2: 'Border Guard, or Silver, or Cage'
+      t2_csos: [border_guard]
+      type: 4/3|3/4
+    - grade: 'B+'
+      t1: 'Displace'
+      t1_csos: [displace]
+      t2: 'Border Guard, or Cage'
+      t2_csos: [border_guard]
+      type: 5/2|2/5
+    points: [25, 11]
+    subtitle: 'Getting Surprised By An Unrecoverable Crash'
+    turns: [11, 11]
+- cards:
   - baron
   - courtyard
   - diplomat
@@ -16,13 +68,24 @@
   idx: 239462879840872893979029071674276824527
   name: '2026-12-25'
   notes:
-    crucial_cards: [Pixie, Scrying Pool, Replace, will-o-wisp]
-    ending: [Pixie, Estate, Curse]
-    link: 'https://youtu.be/VIRY6ZpFln8'
-    name: 'Scrying Pixies'
-    points: [13, 5]
-    subtitle: 'AI Playing A Dangerous Game Lowering Piles'
-    turns: [12, 11]
+    crucial_cards:
+    - Pixie
+    - Scrying Pool
+    - Replace
+    - will-o-wisp
+    ending:
+    - Pixie
+    - Estate
+    - Curse
+    link: https://youtu.be/VIRY6ZpFln8
+    name: Scrying Pixies
+    points:
+    - 13
+    - 5
+    subtitle: AI Playing A Dangerous Game Lowering Piles
+    turns:
+    - 12
+    - 11
 - cards:
   - butcher
   - imperial_envoy

@@ -1,3 +1,4 @@
+2026-12-26---border_guard, cage, exorcist, river_shrine, herald, capital_city, count, crown, displace, fairgrounds, road_network, divine_wind(bounty_hunter, siren, procession, enchantress, dungeon, poor_house, groom, innkeeper, nomads, wharf)
 2026-12-25---courtyard, pixie, tracker, scrying_pool, familiar, baron, diplomat, necromancer, replace, torturer
 2026-12-24---stonemason, riverboat(gold_mine), plaza, poet, river_shrine, butcher, imperial_envoy, rice_broker, ronin, soothsayer, continue, panic
 2026-12-23---market_square, ironmonger, scavenger, bandit_camp, counterfeit, ferryman(sage), hunting_party, pillage, altar, hunting_grounds, shelters

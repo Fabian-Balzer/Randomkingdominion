@@ -318,7 +318,7 @@
   "Kitsune": ["Specific"],
   "Rice": ["Buys"],
   "Kintsugi": ["Remodel*"],
-  "Divine Wind": ["Special"],
+  "Divine Wind": ["Special", "Buys*"],
   "Aristocrat": ["Buys*"],
   "Craftsman": ["Workshop"],
   "Imperial Envoy": ["Buys"],
